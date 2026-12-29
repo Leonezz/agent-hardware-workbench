@@ -1,0 +1,15 @@
+# Source and release fingerprints must be independent of local Git line endings.
+* text=auto eol=lf
+*.csv -text
+*.kicad_* -text
+*.step -text
+*.stl -text
+*.pdf binary
+*.png binary
+*.blend binary
+*.elf binary
+*.bin binary
+*.g1up binary
+firmware/artifacts/** -text
+hardware/output/** -text
+mechanical/output/** -text
