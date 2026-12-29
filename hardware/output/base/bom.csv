@@ -1,0 +1,847 @@
+ref,value,footprint,lcsc,sheet,fitted,fit_core,fit_io,source,notes
+H1,M2.5,G1:M25,,Assembly,1,1,1,,
+H2,M2.5,G1:M25,,Assembly,1,1,1,,
+H3,M2.5,G1:M25,,Assembly,1,1,1,,
+H4,M2.5,G1:M25,,Assembly,1,1,1,,
+J7,F24,G1:F24,,Mezzanine,1,0,1,,Fit F24 for IO or JR28 for Core. Through-hole. Stack clear height 12 mm. Confirm mating pair and key before release.
+J8,JR28,G1:JR28,,Mezzanine,1,1,0,,Fit F24 for IO or JR28 for Core. Through-hole. Stack clear height 12 mm. Confirm mating pair and key before release.
+J1,E28-N,G1:E28_N,,Perimeter N,1,1,1,,G1 mating pod. Power OFF before assembly.
+J2,E28-E,G1:E28_E,,Perimeter E,1,1,1,,G1 mating pod. Power OFF before assembly.
+J3,E28-S,G1:E28_S,,Perimeter S,1,1,1,,G1 mating pod. Power OFF before assembly.
+J4,E28-W,G1:E28_W,,Perimeter W,1,1,1,,G1 mating pod. Power OFF before assembly.
+U1,CH32V307VCT6,Package_QFP:LQFP-100_14x14mm_P0.5mm,C2943979,Controller,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/3feba115063060d9c6ef679ef3dd19d6.pdf?productCode=C2943979,No 5 V IO. Remap UART5 to UART8 onto PE8..15. Flash SPI1 remap with SWD kept active.
+C1,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C2,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C3,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C4,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C5,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C6,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C7,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Controller,1,1,1,,
+FB1,600R 100MHz 500mA,Inductor_SMD:L_0603_1608Metric,,Controller,1,1,1,,
+C8,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C9,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Controller,1,1,1,,
+Y1,8MHz CL12p,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,Controller,1,1,1,,18p per leg assumes 3p stray. Tune with installed crystal.
+C10,18p C0G,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+C11,18p C0G,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+R1,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R2,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R3,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R4,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R5,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R6,100k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R7,100k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R8,100k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R9,100k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R10,2k2,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R11,2k2,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R12,2k2,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R13,2k2,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R14,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R15,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R16,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R17,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R18,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R19,22R,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R20,22R,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R21,1k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+D1,GREEN,LED_SMD:LED_0603_1608Metric,,Controller,1,1,1,,
+U2,TPS3828-33DBVR,Package_TO_SOT_SMD:SOT-23-5,C20032,Controller,1,1,1,https://www.ti.com/lit/ds/symlink/tps3828.pdf,Open-drain watchdog allows MCU or probe to assert NRST. Pulse WDI only from live control.
+C12,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Controller,1,1,1,,
+R22,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+R23,10k,Resistor_SMD:R_0402_1005Metric,,Controller,1,1,1,,
+TP1,SWDIO,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP2,SWCLK,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP3,MR_N,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP4,AON3V3,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP5,GND,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP6,REC_TX,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP7,REC_RX,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP8,BOOT0,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP9,RESET_OK,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+TP10,MII_RX_ER,TestPoint:TestPoint_Pad_D1.0mm,,Factory access,1,1,1,,
+U31,W25Q64JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,,Recovery storage,1,1,1,,"8 MiB SPI1, 1-1-1 mode only. Application backup and staging occupy separate sectors."
+C31,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Recovery storage,1,1,1,,
+U32,24AA32A-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,Recovery storage,1,1,1,https://www.microchip.com/en-us/product/24aa32a,"BID1 at 0x54, two-byte pointer. Write protect after factory programming."
+C32,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Recovery storage,1,1,1,,
+U50,RTL8367S-CG,Package_QFP:LQFP-128_14x14mm_P0.4mm,C2760849,Gigabit switch,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/a064a88d2e38820182bcf0034d54b71d.pdf?productCode=C2760849,"EXT2 MII PHY. EN_PHY=0 on reset. SMI_SEL=1, no autoload, no 8051. Block and read back every port before enabling."
+Y50,25MHz CL16p,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,Gigabit switch,1,1,1,,
+C50,27p C0G,Capacitor_SMD:C_0402_1005Metric,,Gigabit switch,1,1,1,,
+C51,27p C0G,Capacitor_SMD:C_0402_1005Metric,,Gigabit switch,1,1,1,,
+R50,2k49 1%,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R51,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+TP31,SW_INT,TestPoint:TestPoint_Pad_D1.0mm,,Gigabit switch,1,1,1,,
+R52,1k,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R53,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R54,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R55,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R56,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R57,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R58,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R59,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R60,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R61,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+R62,4k7,Resistor_SMD:R_0402_1005Metric,,Gigabit switch,1,1,1,,
+C80,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C81,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C82,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C83,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C84,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C85,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C86,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C87,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C88,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C89,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C90,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C91,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C92,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C93,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C94,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C95,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C96,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C97,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C98,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C99,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C100,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C101,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C102,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C103,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C104,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C105,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Switch supplies,1,1,1,,
+C106,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Switch supplies,1,1,1,,
+C107,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Switch supplies,1,1,1,,
+C108,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Switch supplies,1,1,1,,
+L80,2u2 3A,Inductor_SMD:L_Changjiang_FNR4020S,,Switch supplies,1,1,1,,
+C109,10u 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Switch supplies,1,1,1,,
+C110,10u 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Switch supplies,1,1,1,,
+U115,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,MII isolation,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,Power-off isolation between AON and switched 3V3. Check clock eye and MCU initialization order.
+C115,100n 10V,Capacitor_SMD:C_0402_1005Metric,,MII isolation,1,1,1,,
+U116,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,MII isolation,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,Power-off isolation between AON and switched 3V3. Check clock eye and MCU initialization order.
+C116,100n 10V,Capacitor_SMD:C_0402_1005Metric,,MII isolation,1,1,1,,
+U117,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,MII isolation,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,Power-off isolation between AON and switched 3V3. Check clock eye and MCU initialization order.
+C117,100n 10V,Capacitor_SMD:C_0402_1005Metric,,MII isolation,1,1,1,,
+U118,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,MII isolation,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,Power-off isolation between AON and switched 3V3. Check clock eye and MCU initialization order.
+C118,100n 10V,Capacitor_SMD:C_0402_1005Metric,,MII isolation,1,1,1,,
+R115,47k,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+R116,47k,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+R117,47k,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+R118,47k,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+R119,47k,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+U119,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,MII isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf,
+R120,47R,Resistor_SMD:R_0402_1005Metric,,MII isolation,1,1,1,,
+C119,100n 10V,Capacitor_SMD:C_0402_1005Metric,,MII isolation,1,1,1,,
+C600,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation N,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R600,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation N,1,1,1,,
+C601,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation N,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R601,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation N,1,1,1,,
+C602,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation N,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R602,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation N,1,1,1,,
+C603,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation N,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R603,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation N,1,1,1,,
+C604,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,Isolation N,1,1,1,,Internal common-mode termination only. All modules share signal ground.
+T1,H2424-R,G1:H2424-R,C4154993,Isolation N,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,
+C610,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation E,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R610,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation E,1,1,1,,
+C611,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation E,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R611,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation E,1,1,1,,
+C612,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation E,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R612,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation E,1,1,1,,
+C613,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation E,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R613,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation E,1,1,1,,
+C614,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,Isolation E,1,1,1,,Internal common-mode termination only. All modules share signal ground.
+T2,H2424-R,G1:H2424-R,C4154993,Isolation E,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,
+C620,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation S,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R620,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation S,1,1,1,,
+C621,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation S,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R621,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation S,1,1,1,,
+C622,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation S,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R622,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation S,1,1,1,,
+C623,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation S,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R623,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation S,1,1,1,,
+C624,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,Isolation S,1,1,1,,Internal common-mode termination only. All modules share signal ground.
+T3,H2424-R,G1:H2424-R,C4154993,Isolation S,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,
+C630,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation W,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R630,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation W,1,1,1,,
+C631,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation W,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R631,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation W,1,1,1,,
+C632,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation W,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R632,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation W,1,1,1,,
+C633,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation W,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R633,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation W,1,1,1,,
+C634,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,Isolation W,1,1,1,,Internal common-mode termination only. All modules share signal ground.
+T4,H2424-R,G1:H2424-R,C4154993,Isolation W,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,
+C640,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation P4,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R640,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation P4,1,1,1,,
+C641,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation P4,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R641,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation P4,1,1,1,,
+C642,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation P4,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R642,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation P4,1,1,1,,
+C643,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,Isolation P4,1,1,1,,PHY centre tap decoupling candidate. Verify voltage/current-mode PHY recommendation before enabling.
+R643,75R 1%,Resistor_SMD:R_0603_1608Metric,,Isolation P4,1,1,1,,
+C644,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,Isolation P4,1,1,1,,Internal common-mode termination only. All modules share signal ground.
+T5,H2424-R,G1:H2424-R,C4154993,Isolation P4,1,1,1,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,
+R150,0R,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+U150,THVD1452DR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,C1850237,Perimeter N,1,1,1,https://www.ti.com/lit/ds/symlink/thvd1452.pdf,"Full duplex, no shared bus. RX terminated at this end. First contact is always unpowered."
+C150,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter N,1,1,1,,
+C151,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Perimeter N,1,1,1,,
+R151,120R 1%,Resistor_SMD:R_0603_1608Metric,,Perimeter N,1,1,1,,
+R152,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R153,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R154,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R155,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R156,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R157,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R158,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R159,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R160,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+R161,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter N,1,1,1,,
+U151,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter N,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C152,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter N,1,1,1,,
+U152,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter N,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C153,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter N,1,1,1,,
+U700,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current N,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x42 N MAIN. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C700,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current N,1,1,1,,
+R700,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+R701,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+R702,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+C701,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current N,1,1,1,,
+C702,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current N,1,1,1,,
+U701,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current N,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x43 N AUX. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C703,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current N,1,1,1,,
+R703,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+R704,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+R705,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current N,1,1,1,,
+C704,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current N,1,1,1,,
+C705,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current N,1,1,1,,
+R180,0R,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+U180,THVD1452DR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,C1850237,Perimeter E,1,1,1,https://www.ti.com/lit/ds/symlink/thvd1452.pdf,"Full duplex, no shared bus. RX terminated at this end. First contact is always unpowered."
+C180,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter E,1,1,1,,
+C181,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Perimeter E,1,1,1,,
+R181,120R 1%,Resistor_SMD:R_0603_1608Metric,,Perimeter E,1,1,1,,
+R182,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R183,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R184,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R185,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R186,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R187,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R188,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R189,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R190,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+R191,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter E,1,1,1,,
+U181,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter E,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C182,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter E,1,1,1,,
+U182,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter E,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C183,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter E,1,1,1,,
+U710,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current E,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x44 E MAIN. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C710,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current E,1,1,1,,
+R710,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+R711,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+R712,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+C711,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current E,1,1,1,,
+C712,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current E,1,1,1,,
+U711,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current E,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x45 E AUX. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C713,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current E,1,1,1,,
+R713,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+R714,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+R715,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current E,1,1,1,,
+C714,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current E,1,1,1,,
+C715,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current E,1,1,1,,
+R210,0R,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+U210,THVD1452DR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,C1850237,Perimeter S,1,1,1,https://www.ti.com/lit/ds/symlink/thvd1452.pdf,"Full duplex, no shared bus. RX terminated at this end. First contact is always unpowered."
+C210,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter S,1,1,1,,
+C211,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Perimeter S,1,1,1,,
+R211,120R 1%,Resistor_SMD:R_0603_1608Metric,,Perimeter S,1,1,1,,
+R212,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R213,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R214,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R215,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R216,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R217,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R218,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R219,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R220,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+R221,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter S,1,1,1,,
+U211,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter S,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C212,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter S,1,1,1,,
+U212,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter S,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C213,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter S,1,1,1,,
+U720,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current S,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x46 S MAIN. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C720,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current S,1,1,1,,
+R720,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+R721,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+R722,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+C721,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current S,1,1,1,,
+C722,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current S,1,1,1,,
+U721,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current S,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x47 S AUX. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C723,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current S,1,1,1,,
+R723,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+R724,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+R725,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current S,1,1,1,,
+C724,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current S,1,1,1,,
+C725,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current S,1,1,1,,
+R240,0R,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+U240,THVD1452DR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,C1850237,Perimeter W,1,1,1,https://www.ti.com/lit/ds/symlink/thvd1452.pdf,"Full duplex, no shared bus. RX terminated at this end. First contact is always unpowered."
+C240,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter W,1,1,1,,
+C241,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Perimeter W,1,1,1,,
+R241,120R 1%,Resistor_SMD:R_0603_1608Metric,,Perimeter W,1,1,1,,
+R242,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R243,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R244,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R245,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R246,10k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R247,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R248,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R249,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R250,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+R251,22k,Resistor_SMD:R_0402_1005Metric,,Perimeter W,1,1,1,,
+U241,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter W,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C242,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter W,1,1,1,,
+U242,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Perimeter W,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,"SEL follows session, presence, tree and parent choice. No raw GPIO on the connector."
+C243,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Perimeter W,1,1,1,,
+U730,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current W,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x48 W MAIN. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C730,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current W,1,1,1,,
+R730,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+R731,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+R732,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+C731,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current W,1,1,1,,
+C732,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current W,1,1,1,,
+U731,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,Current W,1,1,1,https://www.ti.com/lit/ds/symlink/ina226.pdf,"0x49 W AUX. 20m shunt, 100uA LSB, CAL 0x0A00. Kelvin pair. Qualify negative kick at pins."
+C733,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Current W,1,1,1,,
+R733,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+R734,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+R735,100R 1%,Resistor_SMD:R_0402_1005Metric,,Current W,1,1,1,,
+C734,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current W,1,1,1,,
+C735,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Current W,1,1,1,,
+U500,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,F24 supplies,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch off. Output limits require resistor-tolerance, inrush and thermal tests. Never source a DUT from an ID pin."
+R500,210k 1%,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R501,10k,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+C500,1u 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+C501,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+U501,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,F24 supplies,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch off. Output limits require resistor-tolerance, inrush and thermal tests. Never source a DUT from an ID pin."
+R502,68k1 1%,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R503,10k,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R504,10k,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+C502,1u 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+C503,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+R505,2k2,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+U502,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,F24 supplies,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch off. Output limits require resistor-tolerance, inrush and thermal tests. Never source a DUT from an ID pin."
+R506,49k9 1%,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R507,10k,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R508,10k,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+C504,1u 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+C505,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,F24 supplies,1,1,1,,
+R509,2k2,Resistor_SMD:R_0402_1005Metric,,F24 supplies,1,1,1,,
+R525,33R,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R526,33R,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R527,33R,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R528,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R529,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R530,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R531,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R532,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R533,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R534,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R535,10k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+R536,10k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+U525,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,F24 data,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,
+C525,100n 10V,Capacitor_SMD:C_0402_1005Metric,,F24 data,1,1,1,,
+U526,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,F24 data,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,
+C526,100n 10V,Capacitor_SMD:C_0402_1005Metric,,F24 data,1,1,1,,
+U527,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,F24 data,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,
+C527,100n 10V,Capacitor_SMD:C_0402_1005Metric,,F24 data,1,1,1,,
+R537,47k,Resistor_SMD:R_0402_1005Metric,,F24 data,1,1,1,,
+U550,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,Power-off tolerant Schmitt input.
+C550,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+U551,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,Power-off tolerant Schmitt input.
+C551,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+R550,47k,Resistor_SMD:R_0402_1005Metric,,Hard inhibit,1,1,1,,
+U552,SN74LVC1G32DBVR,Package_TO_SOT_SMD:SOT-23-5,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf,
+C552,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+U553,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf,
+C553,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+U554,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf,
+C554,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+U555,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf,
+C555,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+U556,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,Hard inhibit,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf,
+C556,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Hard inhibit,1,1,1,,
+R551,10k,Resistor_SMD:R_0402_1005Metric,,Hard inhibit,1,1,1,,
+R552,10k,Resistor_SMD:R_0402_1005Metric,,Hard inhibit,1,1,1,,
+U800,TPS7A2012PDBVR,Package_TO_SOT_SMD:SOT-23-5,,Guard sequence,1,1,1,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,1.2 V 300 mA LDO. Measure actual junction rise and startup current.
+C800,2u2 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+C801,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+U801,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,Guard sequence,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"Open drain, CT open. Check 1V2 -> SPI/IO -> VPP order over ramp corners."
+R800,15k 1%,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+R801,10k 1%,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+R802,10k,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+C802,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard sequence,1,1,1,,
+U802,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,Guard sequence,1,1,1,https://www.ti.com/lit/ds/symlink/tps22918.pdf,Quick discharge enabled. Verify rail collapse and startup sequencing.
+C803,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+C804,2n2 10V,Capacitor_SMD:C_0402_1005Metric,,Guard sequence,1,1,1,,
+C805,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+U803,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,Guard sequence,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"Open drain, CT open. Check 1V2 -> SPI/IO -> VPP order over ramp corners."
+R803,56k 1%,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+R804,10k 1%,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+R805,10k,Resistor_SMD:R_0402_1005Metric,,Guard sequence,1,1,1,,
+C806,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard sequence,1,1,1,,
+U804,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,Guard sequence,1,1,1,https://www.ti.com/lit/ds/symlink/tps22918.pdf,Quick discharge enabled. Verify rail collapse and startup sequencing.
+C807,1u 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+C808,2n2 10V,Capacitor_SMD:C_0402_1005Metric,,Guard sequence,1,1,1,,
+C809,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard sequence,1,1,1,,
+U820,W25Q16JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,,Guard boot,1,1,1,,External SPI configuration. Hold CRESET_N low with factory fixture while programming.
+C820,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard boot,1,1,1,,
+R820,10k,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+R821,10k,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+R822,10k,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+R823,1k,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+U821,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,Guard boot,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,
+R824,56k 1%,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+R825,10k 1%,Resistor_SMD:R_0402_1005Metric,,Guard boot,1,1,1,,
+C821,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard boot,1,1,1,,
+Y820,ASE-12.000MHZ,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,,Guard boot,1,1,1,,3.3 V LVCMOS. 12 MHz on global input 0.
+C822,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard boot,1,1,1,,
+TP820,CFG_CS_N,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP821,CFG_CLK,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP822,CFG_DI,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP823,CFG_DO,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP824,CRESET_N,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP825,CDONE,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP826,FP3V3,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP827,FP1V2,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+TP828,GND,TestPoint:TestPoint_Pad_D1.0mm,,Guard boot,1,1,1,,
+R850,100R,Resistor_SMD:R_0402_1005Metric,,Guard decoupling,1,1,1,,
+R851,100R,Resistor_SMD:R_0402_1005Metric,,Guard decoupling,1,1,1,,
+C850,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C851,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C852,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C853,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C854,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C855,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C856,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C857,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C858,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C859,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C860,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C861,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C862,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C863,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C864,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C865,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C866,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C867,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C868,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C869,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C870,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C871,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C872,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C873,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C874,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C875,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C876,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C877,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C878,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C879,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+C880,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard decoupling,1,1,1,,
+C881,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,Guard decoupling,1,1,1,,
+U850,iCE40HX4K-TQ144,Package_QFP:TQFP-144_20x20mm_P0.5mm,C1521989,Hardware guard,1,1,1,https://www.latticesemi.com/view_document?document_id=47779,External SPI master boot. 12 MHz. Not in Ethernet payload path. See generated PCF.
+Q900,NX138AK,Package_TO_SOT_SMD:SOT-23,,Guard isolation,1,1,1,,
+R900,10k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+R901,100k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+U900,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C900,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U901,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C901,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U902,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C902,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U903,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C903,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U904,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C904,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U905,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C905,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U906,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C906,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U907,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Output gate inactive during configuration. External pull resistors set disabled state.
+C907,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+U908,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Guard isolation,1,1,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,
+C908,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guard isolation,1,1,1,,
+R902,10k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+R903,47k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+R904,47k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+R905,47k,Resistor_SMD:R_0402_1005Metric,,Guard isolation,1,1,1,,
+R906,47k,G1:R_0402_NoSilk,,Guard isolation,1,1,1,,
+U301,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,,Root power,1,1,1,https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf,Autonomous root ideal diode. EN strapped to ANODE. Upstream protection mandatory.
+Q301,DMT4011LSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,Root power,1,1,1,https://www.diodes.com/assets/Datasheets/DMT4011LSS.pdf,"40V N-channel. Body diode from ROOT20 to BUS20. At 3A and 11.5mOhm, ~104mW."
+C301,220n 25V X7R,Capacitor_SMD:C_0603_1608Metric,,Root power,1,1,1,,
+C302,100n 50V,Capacitor_SMD:C_0603_1608Metric,,Root power,1,1,1,,
+C303,220n 50V,Capacitor_SMD:C_0603_1608Metric,,Root power,1,1,1,,
+D301,SMAJ22A,Diode_SMD:D_SMA,,Root power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,
+R301,22k,Resistor_SMD:R_0603_1608Metric,,Root power,1,1,1,,Local trunk bleed after source isolation.
+TP301,BUS20,TestPoint:TestPoint_Pad_D1.0mm,,Root power,1,1,1,,
+U302,TPS26600PWPR,G1:TI_PWP0016A,,Local fuse,1,1,1,https://www.ti.com/lit/ds/symlink/tps2660.pdf,402k MODE forces active limit and thermal latch. 12/8k = 1.5A typical. Only local conversion. Route EP17 and pin 8 to dedicated RTN island with thermal vias. Pin 9 to GND.
+C304,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,Local fuse,1,1,1,,
+R302,165k 0.1%,Resistor_SMD:R_0603_1608Metric,,Local fuse,1,1,1,,
+R303,5k23 0.1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R304,9k76 0.1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R305,402k 1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R306,150k 1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R307,15k 1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R308,8k00 0.1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,
+R309,10k 1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,Nominal 0.783V/A. Kelvin reference this pad 2 when measuring TP302.
+TP302,EF_IMON,TestPoint:TestPoint_Pad_D1.0mm,,Local fuse,1,1,1,,
+C305,47n 16V X7R,Capacitor_SMD:C_0603_1608Metric,,Local fuse,1,1,1,,"Nominal 24.6 x 4.7uA / 47nF = 2.46V/ms, about 8ms at 20V."
+C306,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,Local fuse,1,1,1,,
+R310,100k 1%,Resistor_SMD:R_0603_1608Metric,,Local fuse,1,1,1,,
+R311,11k 1%,Resistor_SMD:R_0402_1005Metric,,Local fuse,1,1,1,,Open-drain fuse FLT holds EN low during ramp and faults. EN otherwise rises at ~12.4V.
+TP303,LOCAL20,TestPoint:TestPoint_Pad_D1.0mm,,Local fuse,1,1,1,,
+U303,LMR33630ADDAR,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm,C841384,Local 5V,1,1,1,https://www.ti.com/lit/ds/symlink/lmr33630.pdf,"400kHz DDA. Match lot to TI DDA0008B land example. Solder EP9 to quiet GND and stitch. Table 9-3, 100k/24.9k gives 5.016V nominal. Check DC bias, inductor and crossover."
+C307,220n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,Local 5V,1,1,1,,
+C308,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,,Local 5V,1,1,1,,
+C309,100n 16V X7R,Capacitor_SMD:C_0603_1608Metric,,Local 5V,1,1,1,,
+C310,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Local 5V,1,1,1,,
+R312,100k 0.1%,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,
+R313,24k9 0.1%,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,
+R314,47k,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,
+R315,100k,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,PG comes only from the internal VCC. Divider discharges the flag without any AON backfeed.
+L301,XAL6060-822MEC 8u2,Inductor_SMD:L_Coilcraft_XAL6060-XXX,,Local 5V,1,1,1,https://www.coilcraft.com/getmedia/ea51f14b-7f32-4dc6-8dfe-d4b70549040f/xal60xx.pdf,"Isat 8.4A typ, 26.4mOhm max. At 20V, 400kHz, 8.2uH ripple ~1.14A p-p."
+C311,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,,Local 5V,1,1,1,,
+C312,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,,Local 5V,1,1,1,,
+C313,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,,Local 5V,1,1,1,,
+C314,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,,Local 5V,1,1,1,,
+TP304,SYS5,TestPoint:TestPoint_Pad_D1.0mm,,Local 5V,1,1,1,,
+U304,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,Local 5V,1,1,1,https://www.ti.com/lit/ds/symlink/tps3700.pdf,Nominal BUS20 window 14.36..22.07V. No pullup to the pre-powered management rail.
+C315,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Local 5V,1,1,1,,
+R316,340k 0.1%,Resistor_SMD:R_0603_1608Metric,,Local 5V,1,1,1,,
+R317,3k40 0.1%,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,
+R318,6k34 0.1%,Resistor_SMD:R_0402_1005Metric,,Local 5V,1,1,1,,
+U305,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,Management,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open, 12..28ms delay. Nominal trip at 3.83V, about 3.88V rising."
+R319,84k5 0.1%,Resistor_SMD:R_0402_1005Metric,,Management,1,1,1,,
+R320,10k 0.1%,Resistor_SMD:R_0402_1005Metric,,Management,1,1,1,,
+R321,33k,Resistor_SMD:R_0402_1005Metric,,Management,1,1,1,,
+C316,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Management,1,1,1,,
+D302,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,Management,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf,Negative transient clamp on common intake output.
+U306,TLV62569DBVT,Package_TO_SOT_SMD:SOT-23-5,C2071150,Management,1,1,1,https://www.ti.com/lit/ds/symlink/tlv62569.pdf,"DBV-5, no PG pin. 0.6V x (1 + 453k/100k) = 3.318V. Keep FB away from switch copper. Thermal resistance 188.2K/W on test board. Derate by measured loss and temperature."
+C317,4u7 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Management,1,1,1,,
+R322,453k 0.1%,Resistor_SMD:R_0402_1005Metric,,Management,1,1,1,,
+R323,100k 0.1%,Resistor_SMD:R_0402_1005Metric,,Management,1,1,1,,
+C318,6p8 50V C0G,Capacitor_SMD:C_0402_1005Metric,,Management,1,1,1,,
+L302,XAL4020-222MEC 2u2,Inductor_SMD:L_Coilcraft_XAL4020-XXX,,Management,1,1,1,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal40xx/xal4020-222/,Table 3 reference inductor. Confirm saturation over temperature.
+C319,10u 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Management,1,1,1,,
+TP305,AON3V3,TestPoint:TestPoint_Pad_D1.0mm,,Management,1,1,1,,
+U307,TLV62569DBVT,Package_TO_SOT_SMD:SOT-23-5,C2071150,Switch 3V3,1,1,1,https://www.ti.com/lit/ds/symlink/tlv62569.pdf,"DBV-5, no PG pin. 0.6V x (1 + 453k/100k) = 3.318V. Keep FB away from switch copper. Thermal resistance 188.2K/W on test board. Derate by measured loss and temperature."
+C320,4u7 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Switch 3V3,1,1,1,,
+R324,453k 0.1%,Resistor_SMD:R_0402_1005Metric,,Switch 3V3,1,1,1,,
+R325,100k 0.1%,Resistor_SMD:R_0402_1005Metric,,Switch 3V3,1,1,1,,
+C321,6p8 50V C0G,Capacitor_SMD:C_0402_1005Metric,,Switch 3V3,1,1,1,,
+L303,XAL4020-222MEC 2u2,Inductor_SMD:L_Coilcraft_XAL4020-XXX,,Switch 3V3,1,1,1,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal40xx/xal4020-222/,Table 3 reference inductor. Confirm saturation over temperature.
+C322,10u 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Switch 3V3,1,1,1,,
+TP306,SW3V3,TestPoint:TestPoint_Pad_D1.0mm,,Switch 3V3,1,1,1,,
+R326,4k7 1% 0.25W,Resistor_SMD:R_0805_2012Metric,,Cold bias,1,1,1,,"Bias only. 22V short <5mA, 105mW."
+D303,BAT46WH,Diode_SMD:D_SOD-123F,,Cold bias,1,1,1,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf,
+U308,TPS70933DBVR,Package_TO_SOT_SMD:SOT-23-5,,Cold bias,1,1,1,https://www.ti.com/lit/ds/symlink/tps709.pdf,30V bias LDO. EN internally pulled up. Its 6.5V max forbids a direct tie to the high voltage input.
+C323,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,Cold bias,1,1,1,,
+C324,4u7 10V X7R,Capacitor_SMD:C_0805_2012Metric,,Cold bias,1,1,1,,
+R327,33k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+R328,100k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+R329,47k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+R330,100k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+R331,22k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+Q302,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,Cold bias,1,1,1,https://www.diodes.com/assets/Datasheets/MMBT5551.pdf,
+R332,47k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+U309,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,Cold bias,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,3.07V supervisor. 10nF gives ~57.6ms nominal after stable bias. Check dwell margin.
+C325,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Cold bias,1,1,1,,
+C326,10n 5% 16V C0G,Capacitor_SMD:C_0603_1608Metric,,Cold bias,1,1,1,,
+R333,10k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+R334,47k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+C327,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Cold bias,1,1,1,,
+R335,100k,Resistor_SMD:R_0402_1005Metric,,Cold bias,1,1,1,,
+C328,33n 16V,Capacitor_SMD:C_0402_1005Metric,,Cold bias,1,1,1,,
+TP307,BIAS_OK,TestPoint:TestPoint_Pad_D1.0mm,,Cold bias,1,1,1,,
+TP308,BOOT3V3,TestPoint:TestPoint_Pad_D1.0mm,,Cold bias,1,1,1,,
+R336,43k2 0.1%,Resistor_SMD:R_0402_1005Metric,,Port voltage,1,1,1,,
+R337,1k 0.1%,Resistor_SMD:R_0402_1005Metric,,Port voltage,1,1,1,,
+C329,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U310,LM339LVPWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/lm339lv.pdf,Failsafe inputs. DRY_REF ~74.7mV. Check ~0.77V threshold against leakage and offset.
+C330,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U311,LM339LVPWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/lm339lv.pdf,Failsafe inputs. DRY_REF ~74.7mV. Check ~0.77V threshold against leakage and offset.
+C331,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U312,SN74HCS32PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs32.pdf,
+C332,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U313,SN74HCS14PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf,
+C333,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U314,SN74HCS14PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf,
+C334,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U315,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Port voltage,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf,
+C335,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Port voltage,1,1,1,,
+U316,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf,
+C336,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U317,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf,
+C337,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U318,74HC4514PW,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,Parent latch,1,1,1,https://assets.nexperia.com/documents/data-sheet/74HC_HCT4514.pdf,LE goes low before E_N goes low. Only a single wet edge has a connected output.
+C338,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U319,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,
+C339,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U320,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,
+C340,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U321,SN74HCS32PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs32.pdf,
+C341,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Parent latch,1,1,1,,
+U322,TPS259470LRPWR,G1:TI_RPW0010A,,Parent latch,1,1,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,"Latch-off, true RCB. AUXOFF and FLT unused, ITIMER open for fastest protection. OVLO nominal 5.34V, 4.75k sets ~0.70A backup, 2.2nF gives ~0.91V/ms."
+R338,33k 1%,Resistor_SMD:R_0402_1005Metric,,Parent latch,1,1,1,,
+R339,33k 1%,Resistor_SMD:R_0402_1005Metric,,Parent latch,1,1,1,,
+R340,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,Parent latch,1,1,1,,
+R341,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,Parent latch,1,1,1,,
+R342,4k75 1%,Resistor_SMD:R_0402_1005Metric,,Parent latch,1,1,1,,
+C342,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,Parent latch,1,1,1,,
+C343,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,Parent latch,1,1,1,,
+C344,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Parent latch,1,1,1,,
+U323,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,"Complementary parent inhibit. CHILD means not selected, not permission."
+C345,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U324,SN74LV14APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lv14a.pdf,
+C346,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U325,SN74LV14APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lv14a.pdf,
+C347,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U326,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,"Schmitt inputs, Ioff. No AON pullup into an unpowered LMR or Core."
+C348,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U327,SN74LVC1G32DBVR,Package_TO_SOT_SMD:SOT-23-5,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf,
+C349,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U328,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc11a.pdf,
+C350,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+R343,47k,Resistor_SMD:R_0402_1005Metric,,Power grants,1,1,1,,
+U329,SN74HCS32PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs32.pdf,
+C351,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U330,SN74HCS32PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs32.pdf,
+C352,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U331,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Power grants,1,1,1,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,
+C353,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Power grants,1,1,1,,
+U332,TPS4H160BQPWPRQ1,G1:TI_PWP0028V,C471053,Main outputs,1,1,1,https://www.ti.com/lit/ds/symlink/tps4h160-q1.pdf,"Version B. Global open-drain fault, THER high for thermal latch. SEH=SEL=0 fixes analog test point to N only. Solder EP29 to a via-stitched ground plane."
+R344,2k00 1%,Resistor_SMD:R_0402_1005Metric,,Main outputs,1,1,1,,0.8V x 2500 / 2k = 1A typ per channel. See limits in 6.5.
+R345,604R 1%,Resistor_SMD:R_0402_1005Metric,,Main outputs,1,1,1,,"North test only, ~2.01V/A. Fault voltage can exceed 3.3V."
+TP309,HS_CS_NORTH,TestPoint:TestPoint_Pad_D1.0mm,,Main outputs,1,1,1,,
+R346,10k,Resistor_SMD:R_0402_1005Metric,,Main outputs,1,1,1,,
+R347,4k7,Resistor_SMD:R_0402_1005Metric,,Main outputs,1,1,1,,
+R348,4k7,Resistor_SMD:R_0402_1005Metric,,Main outputs,1,1,1,,
+C354,100n 50V,Capacitor_SMD:C_0603_1608Metric,,Main outputs,1,1,1,,
+C355,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,Main outputs,1,1,1,,
+R349,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge N power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+R350,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge N power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+D304,SMAJ22A,Diode_SMD:D_SMA,,Edge N power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,22V standoff. 35.5V at 11.3A test pulse. Check overshoot vs 40V devices.
+D305,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge N power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN receive. Provide cathode heat spreading.
+D306,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge N power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN export. Verify off-state diagnostic at temperature.
+Q303,DMP4015SSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C508210,Edge N power,1,1,1,https://www.diodes.com/assets/Datasheets/DMP4015SSS.pdf,"Source at receive rectifier, drain at BUS20."
+Q304,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,Edge N power,1,1,1,https://www.diodes.com/assets/Datasheets/MMBT5551.pdf,
+R351,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+R352,10k,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+R353,3k3 1%,Resistor_SMD:R_0603_1608Metric,,Edge N power,1,1,1,,
+R354,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+C356,10n 25V,Capacitor_SMD:C_0402_1005Metric,,Edge N power,1,1,1,,
+D307,BZT52H-C10,Diode_SMD:D_SOD-123F,,Edge N power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf,"VGS clamp. Check Miller turn-on, fall time and break-before-make."
+R355,6k81 1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge N power,1,1,1,,
+R356,4k7,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+R357,47k,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+U333,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,Edge N power,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch-off suffix -1. Table 9-2, 448..562mA. No AUX pass-through."
+C357,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge N power,1,1,1,,
+R358,52k3 1%,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+R359,22k,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+R360,10k,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,
+D308,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,Edge N power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf,Hardware isolation ahead of the TPS2553 reverse-voltage timer.
+R361,2k2,Resistor_SMD:R_0402_1005Metric,,Edge N power,1,1,1,,"Local bleed before rectifier, never across the contact."
+C358,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge N power,1,1,1,,
+D309,SMAJ6.0A,Diode_SMD:D_SMA,,Edge N power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,Unidirectional AUX transient suppression. Does not guarantee INA pin minimum; test undershoot.
+R362,120R 1% 0.5W,Resistor_SMD:R_0805_2012Metric,,Edge N power,1,1,1,,"Bias only. 5.5V short <47mA, 255mW. High power 0805 required."
+D310,BAT46WH,Diode_SMD:D_SOD-123F,,Edge N power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf,
+U334,TPS259470LRPWR,G1:TI_RPW0010A,,Edge N receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,"Latch-off, true RCB. AUXOFF and FLT unused, ITIMER open for fastest protection. OVLO nominal 5.34V, 4.75k sets ~0.70A backup, 2.2nF gives ~0.91V/ms."
+R363,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R364,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R365,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R366,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R367,4k75 1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+C359,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,Edge N receive,1,1,1,,
+C360,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,Edge N receive,1,1,1,,
+C361,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge N receive,1,1,1,,
+R368,17k4 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R369,523R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R370,1k43 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+C362,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Edge N receive,1,1,1,,
+R371,6k34 0.1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge N receive,1,1,1,,
+R372,681R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R373,47k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R374,68k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+U335,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,Edge N receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3700.pdf,Both open drains sink the DET-qualified weak pullup outside the AUX window.
+C363,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge N receive,1,1,1,,
+R375,68k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R376,68k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+U336,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,Edge N receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open, 12..28ms delay. MR low resets the timer. D qualification only, not asynchronous clear."
+R377,100k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+C364,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge N receive,1,1,1,,
+U337,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Edge N receive,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc11a.pdf,
+C365,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge N receive,1,1,1,,
+R378,22k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R379,22k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R380,22k,Resistor_SMD:R_0402_1005Metric,,Edge N receive,1,1,1,,
+R381,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge E power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+R382,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge E power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+D311,SMAJ22A,Diode_SMD:D_SMA,,Edge E power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,22V standoff. 35.5V at 11.3A test pulse. Check overshoot vs 40V devices.
+D312,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge E power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN receive. Provide cathode heat spreading.
+D313,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge E power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN export. Verify off-state diagnostic at temperature.
+Q305,DMP4015SSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C508210,Edge E power,1,1,1,https://www.diodes.com/assets/Datasheets/DMP4015SSS.pdf,"Source at receive rectifier, drain at BUS20."
+Q306,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,Edge E power,1,1,1,https://www.diodes.com/assets/Datasheets/MMBT5551.pdf,
+R383,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+R384,10k,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+R385,3k3 1%,Resistor_SMD:R_0603_1608Metric,,Edge E power,1,1,1,,
+R386,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+C366,10n 25V,Capacitor_SMD:C_0402_1005Metric,,Edge E power,1,1,1,,
+D314,BZT52H-C10,Diode_SMD:D_SOD-123F,,Edge E power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf,"VGS clamp. Check Miller turn-on, fall time and break-before-make."
+R387,6k81 1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge E power,1,1,1,,
+R388,4k7,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+R389,47k,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+U338,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,Edge E power,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch-off suffix -1. Table 9-2, 448..562mA. No AUX pass-through."
+C367,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge E power,1,1,1,,
+R390,52k3 1%,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+R391,22k,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+R392,10k,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,
+D315,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,Edge E power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf,Hardware isolation ahead of the TPS2553 reverse-voltage timer.
+R393,2k2,Resistor_SMD:R_0402_1005Metric,,Edge E power,1,1,1,,"Local bleed before rectifier, never across the contact."
+C368,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge E power,1,1,1,,
+D316,SMAJ6.0A,Diode_SMD:D_SMA,,Edge E power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,Unidirectional AUX transient suppression. Does not guarantee INA pin minimum; test undershoot.
+R394,120R 1% 0.5W,Resistor_SMD:R_0805_2012Metric,,Edge E power,1,1,1,,"Bias only. 5.5V short <47mA, 255mW. High power 0805 required."
+D317,BAT46WH,Diode_SMD:D_SOD-123F,,Edge E power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf,
+U339,TPS259470LRPWR,G1:TI_RPW0010A,,Edge E receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,"Latch-off, true RCB. AUXOFF and FLT unused, ITIMER open for fastest protection. OVLO nominal 5.34V, 4.75k sets ~0.70A backup, 2.2nF gives ~0.91V/ms."
+R395,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R396,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R397,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R398,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R399,4k75 1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+C369,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,Edge E receive,1,1,1,,
+C370,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,Edge E receive,1,1,1,,
+C371,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge E receive,1,1,1,,
+R400,17k4 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R401,523R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R402,1k43 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+C372,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Edge E receive,1,1,1,,
+R403,6k34 0.1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge E receive,1,1,1,,
+R404,681R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R405,47k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R406,68k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+U340,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,Edge E receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3700.pdf,Both open drains sink the DET-qualified weak pullup outside the AUX window.
+C373,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge E receive,1,1,1,,
+R407,68k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R408,68k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+U341,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,Edge E receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open, 12..28ms delay. MR low resets the timer. D qualification only, not asynchronous clear."
+R409,100k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+C374,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge E receive,1,1,1,,
+U342,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Edge E receive,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc11a.pdf,
+C375,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge E receive,1,1,1,,
+R410,22k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R411,22k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R412,22k,Resistor_SMD:R_0402_1005Metric,,Edge E receive,1,1,1,,
+R413,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge S power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+R414,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge S power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+D318,SMAJ22A,Diode_SMD:D_SMA,,Edge S power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,22V standoff. 35.5V at 11.3A test pulse. Check overshoot vs 40V devices.
+D319,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge S power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN receive. Provide cathode heat spreading.
+D320,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge S power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN export. Verify off-state diagnostic at temperature.
+Q307,DMP4015SSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C508210,Edge S power,1,1,1,https://www.diodes.com/assets/Datasheets/DMP4015SSS.pdf,"Source at receive rectifier, drain at BUS20."
+Q308,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,Edge S power,1,1,1,https://www.diodes.com/assets/Datasheets/MMBT5551.pdf,
+R415,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+R416,10k,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+R417,3k3 1%,Resistor_SMD:R_0603_1608Metric,,Edge S power,1,1,1,,
+R418,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+C376,10n 25V,Capacitor_SMD:C_0402_1005Metric,,Edge S power,1,1,1,,
+D321,BZT52H-C10,Diode_SMD:D_SOD-123F,,Edge S power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf,"VGS clamp. Check Miller turn-on, fall time and break-before-make."
+R419,6k81 1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge S power,1,1,1,,
+R420,4k7,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+R421,47k,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+U343,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,Edge S power,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch-off suffix -1. Table 9-2, 448..562mA. No AUX pass-through."
+C377,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge S power,1,1,1,,
+R422,52k3 1%,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+R423,22k,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+R424,10k,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,
+D322,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,Edge S power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf,Hardware isolation ahead of the TPS2553 reverse-voltage timer.
+R425,2k2,Resistor_SMD:R_0402_1005Metric,,Edge S power,1,1,1,,"Local bleed before rectifier, never across the contact."
+C378,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge S power,1,1,1,,
+D323,SMAJ6.0A,Diode_SMD:D_SMA,,Edge S power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,Unidirectional AUX transient suppression. Does not guarantee INA pin minimum; test undershoot.
+R426,120R 1% 0.5W,Resistor_SMD:R_0805_2012Metric,,Edge S power,1,1,1,,"Bias only. 5.5V short <47mA, 255mW. High power 0805 required."
+D324,BAT46WH,Diode_SMD:D_SOD-123F,,Edge S power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf,
+U344,TPS259470LRPWR,G1:TI_RPW0010A,,Edge S receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,"Latch-off, true RCB. AUXOFF and FLT unused, ITIMER open for fastest protection. OVLO nominal 5.34V, 4.75k sets ~0.70A backup, 2.2nF gives ~0.91V/ms."
+R427,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R428,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R429,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R430,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R431,4k75 1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+C379,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,Edge S receive,1,1,1,,
+C380,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,Edge S receive,1,1,1,,
+C381,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge S receive,1,1,1,,
+R432,17k4 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R433,523R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R434,1k43 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+C382,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Edge S receive,1,1,1,,
+R435,6k34 0.1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge S receive,1,1,1,,
+R436,681R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R437,47k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R438,68k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+U345,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,Edge S receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3700.pdf,Both open drains sink the DET-qualified weak pullup outside the AUX window.
+C383,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge S receive,1,1,1,,
+R439,68k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R440,68k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+U346,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,Edge S receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open, 12..28ms delay. MR low resets the timer. D qualification only, not asynchronous clear."
+R441,100k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+C384,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge S receive,1,1,1,,
+U347,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Edge S receive,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc11a.pdf,
+C385,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge S receive,1,1,1,,
+R442,22k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R443,22k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R444,22k,Resistor_SMD:R_0402_1005Metric,,Edge S receive,1,1,1,,
+R445,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge W power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+R446,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,Edge W power,1,1,1,https://www.bourns.com/docs/product-datasheets/CRF.pdf,1W metal strip. Kelvin pickup on pad 1 is positive for export.
+D325,SMAJ22A,Diode_SMD:D_SMA,,Edge W power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,22V standoff. 35.5V at 11.3A test pulse. Check overshoot vs 40V devices.
+D326,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge W power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN receive. Provide cathode heat spreading.
+D327,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,Edge W power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf,Low leakage MAIN export. Verify off-state diagnostic at temperature.
+Q309,DMP4015SSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C508210,Edge W power,1,1,1,https://www.diodes.com/assets/Datasheets/DMP4015SSS.pdf,"Source at receive rectifier, drain at BUS20."
+Q310,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,Edge W power,1,1,1,https://www.diodes.com/assets/Datasheets/MMBT5551.pdf,
+R447,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+R448,10k,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+R449,3k3 1%,Resistor_SMD:R_0603_1608Metric,,Edge W power,1,1,1,,
+R450,4k7 1%,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+C386,10n 25V,Capacitor_SMD:C_0402_1005Metric,,Edge W power,1,1,1,,
+D328,BZT52H-C10,Diode_SMD:D_SOD-123F,,Edge W power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf,"VGS clamp. Check Miller turn-on, fall time and break-before-make."
+R451,6k81 1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge W power,1,1,1,,
+R452,4k7,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+R453,47k,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+U348,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,Edge W power,1,1,1,https://www.ti.com/lit/ds/symlink/tps2553.pdf,"Latch-off suffix -1. Table 9-2, 448..562mA. No AUX pass-through."
+C387,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge W power,1,1,1,,
+R454,52k3 1%,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+R455,22k,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+R456,10k,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,
+D329,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,Edge W power,1,1,1,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf,Hardware isolation ahead of the TPS2553 reverse-voltage timer.
+R457,2k2,Resistor_SMD:R_0402_1005Metric,,Edge W power,1,1,1,,"Local bleed before rectifier, never across the contact."
+C388,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge W power,1,1,1,,
+D330,SMAJ6.0A,Diode_SMD:D_SMA,,Edge W power,1,1,1,https://www.vishay.com/docs/88390/smaj50a.pdf,Unidirectional AUX transient suppression. Does not guarantee INA pin minimum; test undershoot.
+R458,120R 1% 0.5W,Resistor_SMD:R_0805_2012Metric,,Edge W power,1,1,1,,"Bias only. 5.5V short <47mA, 255mW. High power 0805 required."
+D331,BAT46WH,Diode_SMD:D_SOD-123F,,Edge W power,1,1,1,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf,
+U349,TPS259470LRPWR,G1:TI_RPW0010A,,Edge W receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,"Latch-off, true RCB. AUXOFF and FLT unused, ITIMER open for fastest protection. OVLO nominal 5.34V, 4.75k sets ~0.70A backup, 2.2nF gives ~0.91V/ms."
+R459,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R460,33k 1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R461,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R462,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R463,4k75 1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+C389,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,Edge W receive,1,1,1,,
+C390,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,Edge W receive,1,1,1,,
+C391,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,Edge W receive,1,1,1,,
+R464,17k4 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R465,523R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R466,1k43 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+C392,10n 16V,Capacitor_SMD:C_0402_1005Metric,,Edge W receive,1,1,1,,
+R467,6k34 0.1% 0.125W,Resistor_SMD:R_0603_1608Metric,,Edge W receive,1,1,1,,
+R468,681R 0.1%,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R469,47k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R470,68k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+U350,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,Edge W receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3700.pdf,Both open drains sink the DET-qualified weak pullup outside the AUX window.
+C393,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge W receive,1,1,1,,
+R471,68k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R472,68k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+U351,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,Edge W receive,1,1,1,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open, 12..28ms delay. MR low resets the timer. D qualification only, not asynchronous clear."
+R473,100k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+C394,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge W receive,1,1,1,,
+U352,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Edge W receive,1,1,1,https://www.ti.com/lit/ds/symlink/sn74lvc11a.pdf,
+C395,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Edge W receive,1,1,1,,
+R474,22k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R475,22k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,
+R476,22k,Resistor_SMD:R_0402_1005Metric,,Edge W receive,1,1,1,,

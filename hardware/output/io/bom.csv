@@ -1,0 +1,245 @@
+ref,value,footprint,lcsc,sheet,fitted,fit_core,fit_io,source,notes
+H1,M2.5,G1:M25,,Assembly,1,0,1,,
+H2,M2.5,G1:M25,,Assembly,1,0,1,,
+H3,M2.5,G1:M25,,Assembly,1,0,1,,
+H4,M2.5,G1:M25,,Assembly,1,0,1,,
+J7,F24,G1:F24_B,,Mezzanine,1,0,1,,Fit F24 for IO or JR28 for Core. Through-hole. Stack clear height 12 mm. Confirm mating pair and key before release.
+U1,24LC02B-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,Card identification,1,0,1,https://www.microchip.com/en-us/product/24lc02b,Read-only 0x50 FID1. Strap TP8 low on the standalone factory fixture only.
+C1,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Card identification,1,0,1,,
+R1,10k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+TP8,ID_WP,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+U2,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Card identification,1,0,1,https://www.ti.com/lit/ds/symlink/tmux1511.pdf,
+C2,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Card identification,1,0,1,,
+R2,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R3,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R4,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R5,10k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+U3,TPS3809K33DBVR,Package_TO_SOT_SMD:SOT-23,,Card identification,1,0,1,https://www.ti.com/lit/ds/symlink/tps3809.pdf,"120/200/280 ms delay. Wait for HEALTH, timeout >= 350 ms."
+C3,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Card identification,1,0,1,,
+R6,1k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R7,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R8,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,
+R9,47k,Resistor_SMD:R_0402_1005Metric,,Card identification,1,0,1,,Idle high on the switched rail. Hold LIVE_RST_N low until the bus is connected.
+TP1,F_MAIN_5V,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP2,SPI_MISO,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP3,SYNC,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP4,TRIG,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP5,EVENT,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP6,FLEX0,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+TP7,FLEX1,TestPoint:TestPoint_Pad_D1.0mm,,Card identification,1,0,1,,
+U20,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,,Guide logic,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf,Reset the I2C port and hold the LED shift register cleared until power and reset agree.
+C20,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide logic,1,0,1,,
+U21,SN74LVC1G74DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,,Guide logic,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf,Keep Q_N high until first rising latch edge after reset. First 64-bit frame must be zero.
+C21,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide logic,1,0,1,,
+R20,10k,Resistor_SMD:R_0402_1005Metric,,Guide logic,1,0,1,,
+R21,47k,Resistor_SMD:R_0402_1005Metric,,Guide logic,1,0,1,,
+R22,47k,Resistor_SMD:R_0402_1005Metric,,Guide logic,1,0,1,,
+C22,10u 10V,Capacitor_SMD:C_0603_1608Metric,,Guide logic,1,0,1,,
+R100,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D100,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 1 / back
+R101,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D101,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 2 / back
+R102,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D102,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 3 / back
+R103,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D103,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 4 / back
+R104,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D104,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 5 / back
+R105,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D105,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 6 / back
+R106,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D106,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 7 / back
+R107,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D107,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 8 / back
+U100,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide back,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C100,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide back,1,0,1,,
+R110,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D110,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 9 / back
+R111,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D111,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 10 / back
+R112,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D112,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 11 / back
+R113,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D113,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 12 / back
+R114,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D114,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 13 / back
+R115,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D115,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 14 / back
+R116,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D116,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 15 / back
+R117,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D117,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 16 / back
+U110,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide back,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C110,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide back,1,0,1,,
+R120,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D120,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 17 / back
+R121,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D121,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 18 / back
+R122,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D122,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 19 / back
+R123,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D123,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 20 / back
+R124,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D124,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 21 / back
+R125,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D125,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 22 / back
+R126,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D126,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 23 / back
+R127,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D127,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 24 / back
+U120,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide back,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C120,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide back,1,0,1,,
+R130,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D130,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 25 / back
+R131,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D131,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 26 / back
+R132,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D132,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 27 / back
+R133,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D133,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 28 / back
+R134,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D134,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 29 / back
+R135,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D135,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 30 / back
+R136,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D136,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 1 / front
+R137,1k,Resistor_SMD:R_0402_1005Metric,,Guide back,1,0,1,,
+D137,AMBER,LED_SMD:LED_0603_1608Metric,,Guide back,1,0,1,,Column 2 / front
+U130,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide back,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C130,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide back,1,0,1,,
+R140,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D140,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 3 / front
+R141,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D141,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 4 / front
+R142,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D142,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 5 / front
+R143,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D143,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 6 / front
+R144,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D144,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 7 / front
+R145,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D145,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 8 / front
+R146,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D146,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 9 / front
+R147,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D147,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 10 / front
+U140,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide front,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C140,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide front,1,0,1,,
+R150,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D150,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 11 / front
+R151,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D151,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 12 / front
+R152,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D152,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 13 / front
+R153,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D153,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 14 / front
+R154,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D154,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 15 / front
+R155,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D155,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 16 / front
+R156,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D156,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 17 / front
+R157,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D157,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 18 / front
+U150,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide front,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C150,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide front,1,0,1,,
+R160,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D160,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 19 / front
+R161,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D161,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 20 / front
+R162,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D162,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 21 / front
+R163,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D163,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 22 / front
+R164,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D164,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 23 / front
+R165,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D165,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 24 / front
+R166,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D166,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 25 / front
+R167,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D167,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 26 / front
+U160,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide front,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C160,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide front,1,0,1,,
+R170,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D170,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 27 / front
+R171,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D171,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 28 / front
+R172,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D172,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 29 / front
+R173,1k,Resistor_SMD:R_0402_1005Metric,,Guide front,1,0,1,,
+D173,AMBER,LED_SMD:LED_0603_1608Metric,,Guide front,1,0,1,,Column 30 / front
+U170,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,Guide front,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lv595a.pdf,"Ioff. Latch on CS_N rising, 64 bits MSB first."
+C170,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Guide front,1,0,1,,
+U40,TCA9539PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/tca9539.pdf,0x74. P0 reads only. Initialize P1 latch low before setting P1 output.
+C40,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U41,SN74LVC1G10DBVR,Package_TO_SOT_SMD:SOT-23-6,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc1g10.pdf,
+R40,10k,Resistor_SMD:R_0402_1005Metric,,Sense and permit,1,0,1,,
+C41,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U42,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf,Both banks disabled on STOP
+C42,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U43,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,Schmitt receiver with Ioff. No galvanic isolation.
+C43,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U44,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,Schmitt receiver with Ioff. No galvanic isolation.
+C44,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U45,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,Schmitt receiver with Ioff. No galvanic isolation.
+C45,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+U46,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,Sense and permit,1,0,1,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf,Schmitt receiver with Ioff. No galvanic isolation.
+C46,100n 10V,Capacitor_SMD:C_0402_1005Metric,,Sense and permit,1,0,1,,
+J10,PROBE-8,G1:Socket_1x10,,Probe header,1,0,1,,2.54 mm vertical socket. D0-D7 3.3 V inputs or current-limited low. No DUT power.
+R210,1k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R211,330k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R212,470R,Resistor_SMD:R_0603_1608Metric,,Channels 0 to 3,1,0,1,,
+R213,10k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R214,47k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+Q210,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D210,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R220,1k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R221,330k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R222,470R,Resistor_SMD:R_0603_1608Metric,,Channels 0 to 3,1,0,1,,
+R223,10k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R224,47k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+Q220,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D220,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R230,1k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R231,330k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R232,470R,Resistor_SMD:R_0603_1608Metric,,Channels 0 to 3,1,0,1,,
+R233,10k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R234,47k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+Q230,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D230,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R240,1k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R241,330k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R242,470R,Resistor_SMD:R_0603_1608Metric,,Channels 0 to 3,1,0,1,,
+R243,10k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+R244,47k,Resistor_SMD:R_0402_1005Metric,,Channels 0 to 3,1,0,1,,
+Q240,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D240,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 0 to 3,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R250,1k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R251,330k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R252,470R,Resistor_SMD:R_0603_1608Metric,,Channels 4 to 7,1,0,1,,
+R253,10k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R254,47k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+Q250,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D250,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R260,1k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R261,330k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R262,470R,Resistor_SMD:R_0603_1608Metric,,Channels 4 to 7,1,0,1,,
+R263,10k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R264,47k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+Q260,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D260,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R270,1k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R271,330k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R272,470R,Resistor_SMD:R_0603_1608Metric,,Channels 4 to 7,1,0,1,,
+R273,10k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R274,47k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+Q270,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D270,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,
+R280,1k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R281,330k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R282,470R,Resistor_SMD:R_0603_1608Metric,,Channels 4 to 7,1,0,1,,
+R283,10k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+R284,47k,Resistor_SMD:R_0402_1005Metric,,Channels 4 to 7,1,0,1,,
+Q280,NX138AK,Package_TO_SOT_SMD:SOT-23,,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf,Gate low or floating releases. Max 3.3 V nominal DUT only.
+D280,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,Channels 4 to 7,1,0,1,https://assets.nexperia.com/documents/data-sheet/PESD5V0U1UL.pdf,

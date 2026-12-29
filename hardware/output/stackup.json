@@ -1,0 +1,782 @@
+{
+  "scope": "Quasi-static odd mode of isolated, uniform, parallel trace sections only. No sign-off. Does not model nearby copper, split planes, pair-to-pair coupling, dispersion, loss, corners, launches, package, connector or via transitions.",
+  "geometry": "Measured straight parallel bins on both legs of channels.json, 10/50/90% by trace length. The spacing quantiles are not statistical tolerances. Surface traces use mean etched width, flat mask with extra coat over the trace, no sidewall fillet. Inner traces assume two ideal reference planes with the other signal layer empty. Trial builds require fabricator confirmation.",
+  "cross_section_mm": {
+    "external_copper": 0.04064,
+    "inner_copper": 0.015239999999999998,
+    "top_width_reduction": 0.017779999999999997,
+    "mask": 0.030479999999999997,
+    "coat": 0.015239999999999998,
+    "mask_er": 3.8,
+    "finest_nominal_step": 0.002
+  },
+  "checks": [
+    {
+      "build": "JLC06161H-3313E",
+      "outer": true,
+      "ohm": 97.044,
+      "half_step_ohm": 97.129,
+      "double_domain_ohm": 97.043
+    },
+    {
+      "build": "10L 2116 reference",
+      "outer": false,
+      "ohm": 105.394,
+      "half_step_ohm": 105.517,
+      "double_domain_ohm": 105.394
+    }
+  ],
+  "boards": {
+    "core": {
+      "pcb_sha256": "887bd1b87476a51eba20207f5ceadb45cd83b3210869839af587dea893de8a67",
+      "builds": [
+        {
+          "name": "JLC06161H-3313",
+          "skin_mm": 0.0994,
+          "prepreg_er": 4.1,
+          "core_mm": 0.55,
+          "core_er": 4.41,
+          "middle_mm": 0.1088,
+          "middle_er": 4.16
+        },
+        {
+          "name": "JLC06161H-3313E",
+          "skin_mm": 0.0994,
+          "prepreg_er": 4.1,
+          "core_mm": 0.1,
+          "core_er": 4.36,
+          "middle_mm": 1.1208,
+          "middle_er": 4.48
+        },
+        {
+          "name": "JLC06161H-1080B",
+          "skin_mm": 0.0764,
+          "prepreg_er": 3.91,
+          "core_mm": 0.1,
+          "core_er": 4.36,
+          "middle_mm": 1.1208,
+          "middle_er": 4.48
+        },
+        {
+          "name": "JLC06161H-2116A",
+          "skin_mm": 0.1164,
+          "prepreg_er": 4.16,
+          "core_mm": 0.13,
+          "core_er": 4.17,
+          "middle_mm": 0.9328,
+          "middle_er": 4.44
+        }
+      ],
+      "groups": [
+        {
+          "family": "mdi",
+          "section": "surface",
+          "width_mm": 0.14,
+          "planar_mm": 446.878,
+          "sampled_mm": 357.203,
+          "gap_p10_50_90_mm": [
+            0.16,
+            0.26,
+            0.26
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                92.99,
+                99.63,
+                99.63
+              ],
+              "ps_per_mm": [
+                5.735,
+                5.797,
+                5.797
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                92.99,
+                99.63,
+                99.63
+              ],
+              "ps_per_mm": [
+                5.735,
+                5.797,
+                5.797
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                84.68,
+                89.31,
+                89.31
+              ],
+              "ps_per_mm": [
+                5.725,
+                5.786,
+                5.786
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                97.9,
+                106.02,
+                106.02
+              ],
+              "ps_per_mm": [
+                5.716,
+                5.774,
+                5.774
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_2",
+          "section": "inner",
+          "width_mm": 0.14,
+          "planar_mm": 10.563,
+          "sampled_mm": 5.088,
+          "gap_p10_50_90_mm": [
+            0.61,
+            0.61,
+            0.61
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                153.9,
+                153.9,
+                153.9
+              ],
+              "ps_per_mm": [
+                6.932,
+                6.932,
+                6.932
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                95.99,
+                95.99,
+                95.99
+              ],
+              "ps_per_mm": [
+                7.001,
+                7.001,
+                7.001
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                95.99,
+                95.99,
+                95.99
+              ],
+              "ps_per_mm": [
+                7.001,
+                7.001,
+                7.001
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                109.29,
+                109.29,
+                109.29
+              ],
+              "ps_per_mm": [
+                6.899,
+                6.899,
+                6.899
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_2",
+          "section": "surface",
+          "width_mm": 0.15,
+          "planar_mm": 106.835,
+          "sampled_mm": 77.444,
+          "gap_p10_50_90_mm": [
+            0.24,
+            0.25,
+            0.25
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                95.67,
+                96.12,
+                96.12
+              ],
+              "ps_per_mm": [
+                5.796,
+                5.802,
+                5.802
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                95.67,
+                96.12,
+                96.12
+              ],
+              "ps_per_mm": [
+                5.796,
+                5.802,
+                5.802
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                85.69,
+                86.0,
+                86.0
+              ],
+              "ps_per_mm": [
+                5.786,
+                5.792,
+                5.792
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                101.84,
+                102.4,
+                102.4
+              ],
+              "ps_per_mm": [
+                5.773,
+                5.778,
+                5.778
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_2",
+          "section": "surface",
+          "width_mm": 0.165,
+          "planar_mm": 145.149,
+          "sampled_mm": 130.837,
+          "gap_p10_50_90_mm": [
+            0.22,
+            0.24,
+            0.31
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                90.54,
+                91.47,
+                93.79
+              ],
+              "ps_per_mm": [
+                5.799,
+                5.811,
+                5.848
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                90.54,
+                91.47,
+                93.79
+              ],
+              "ps_per_mm": [
+                5.799,
+                5.811,
+                5.848
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                80.94,
+                81.57,
+                83.09
+              ],
+              "ps_per_mm": [
+                5.791,
+                5.802,
+                5.835
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                96.46,
+                97.64,
+                100.59
+              ],
+              "ps_per_mm": [
+                5.776,
+                5.787,
+                5.823
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_ss",
+          "section": "inner",
+          "width_mm": 0.14,
+          "planar_mm": 65.592,
+          "sampled_mm": 48.414,
+          "gap_p10_50_90_mm": [
+            0.21,
+            0.23,
+            0.23
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                119.25,
+                122.32,
+                122.32
+              ],
+              "ps_per_mm": [
+                6.917,
+                6.918,
+                6.918
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                88.34,
+                89.34,
+                89.34
+              ],
+              "ps_per_mm": [
+                7.006,
+                7.005,
+                7.005
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                88.34,
+                89.34,
+                89.34
+              ],
+              "ps_per_mm": [
+                7.006,
+                7.005,
+                7.005
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                97.88,
+                99.29,
+                99.29
+              ],
+              "ps_per_mm": [
+                6.912,
+                6.911,
+                6.911
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_ss",
+          "section": "surface",
+          "width_mm": 0.15,
+          "planar_mm": 53.763,
+          "sampled_mm": 24.463,
+          "gap_p10_50_90_mm": [
+            0.18,
+            0.25,
+            0.35
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                92.0,
+                96.12,
+                99.1
+              ],
+              "ps_per_mm": [
+                5.759,
+                5.802,
+                5.849
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                92.0,
+                96.12,
+                99.1
+              ],
+              "ps_per_mm": [
+                5.759,
+                5.802,
+                5.849
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                83.16,
+                86.0,
+                87.95
+              ],
+              "ps_per_mm": [
+                5.749,
+                5.792,
+                5.835
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                97.32,
+                102.4,
+                106.22
+              ],
+              "ps_per_mm": [
+                5.738,
+                5.778,
+                5.827
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_ss",
+          "section": "surface",
+          "width_mm": 0.16,
+          "planar_mm": 132.613,
+          "sampled_mm": 80.716,
+          "gap_p10_50_90_mm": [
+            0.19,
+            0.19,
+            0.29
+          ],
+          "models": [
+            {
+              "build": "JLC06161H-3313",
+              "zdiff_ohm": [
+                90.06,
+                90.06,
+                94.65
+              ],
+              "ps_per_mm": [
+                5.775,
+                5.775,
+                5.833
+              ]
+            },
+            {
+              "build": "JLC06161H-3313E",
+              "zdiff_ohm": [
+                90.06,
+                90.06,
+                94.65
+              ],
+              "ps_per_mm": [
+                5.775,
+                5.775,
+                5.833
+              ]
+            },
+            {
+              "build": "JLC06161H-1080B",
+              "zdiff_ohm": [
+                81.01,
+                81.01,
+                84.1
+              ],
+              "ps_per_mm": [
+                5.767,
+                5.767,
+                5.822
+              ]
+            },
+            {
+              "build": "JLC06161H-2116A",
+              "zdiff_ohm": [
+                95.57,
+                95.57,
+                101.3
+              ],
+              "ps_per_mm": [
+                5.753,
+                5.753,
+                5.809
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "base": {
+      "pcb_sha256": "563e2e7e95c5350a133670da304431c8ee46c12c82ec5277e8a85969f794aaa3",
+      "builds": [
+        {
+          "name": "10L 2116 reference",
+          "skin_mm": 0.1194,
+          "prepreg_er": 4.29,
+          "core_mm": 0.2,
+          "core_er": 4.42,
+          "middle_mm": 0.1194,
+          "middle_er": 4.29
+        },
+        {
+          "name": "10L 130 um core study",
+          "skin_mm": 0.0964,
+          "prepreg_er": 4.31,
+          "core_mm": 0.13,
+          "core_er": 4.03,
+          "middle_mm": 0.24,
+          "middle_er": 4.29
+        },
+        {
+          "name": "10L 100 um core study",
+          "skin_mm": 0.0964,
+          "prepreg_er": 4.31,
+          "core_mm": 0.1,
+          "core_er": 4.11,
+          "middle_mm": 0.28,
+          "middle_er": 4.29
+        }
+      ],
+      "groups": [
+        {
+          "family": "mdi",
+          "section": "inner",
+          "width_mm": 0.14,
+          "planar_mm": 1889.742,
+          "sampled_mm": 1479.123,
+          "gap_p10_50_90_mm": [
+            0.14,
+            0.21,
+            0.21
+          ],
+          "models": [
+            {
+              "build": "10L 2116 reference",
+              "zdiff_ohm": [
+                96.65,
+                105.39,
+                105.39
+              ],
+              "ps_per_mm": [
+                6.964,
+                6.967,
+                6.967
+              ]
+            },
+            {
+              "build": "10L 130 um core study",
+              "zdiff_ohm": [
+                91.74,
+                98.45,
+                98.45
+              ],
+              "ps_per_mm": [
+                6.798,
+                6.793,
+                6.793
+              ]
+            },
+            {
+              "build": "10L 100 um core study",
+              "zdiff_ohm": [
+                84.84,
+                89.89,
+                89.89
+              ],
+              "ps_per_mm": [
+                6.829,
+                6.825,
+                6.825
+              ]
+            }
+          ]
+        },
+        {
+          "family": "mdi",
+          "section": "surface",
+          "width_mm": 0.14,
+          "planar_mm": 191.218,
+          "sampled_mm": 12.81,
+          "gap_p10_50_90_mm": [
+            0.26,
+            0.26,
+            0.37
+          ],
+          "models": [
+            {
+              "build": "10L 2116 reference",
+              "zdiff_ohm": [
+                105.92,
+                105.92,
+                109.98
+              ],
+              "ps_per_mm": [
+                5.83,
+                5.83,
+                5.883
+              ]
+            },
+            {
+              "build": "10L 130 um core study",
+              "zdiff_ohm": [
+                96.47,
+                96.47,
+                99.31
+              ],
+              "ps_per_mm": [
+                5.915,
+                5.915,
+                5.968
+              ]
+            },
+            {
+              "build": "10L 100 um core study",
+              "zdiff_ohm": [
+                96.47,
+                96.47,
+                99.31
+              ],
+              "ps_per_mm": [
+                5.915,
+                5.915,
+                5.968
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_2",
+          "section": "inner",
+          "width_mm": 0.14,
+          "planar_mm": 102.104,
+          "sampled_mm": 89.93,
+          "gap_p10_50_90_mm": [
+            0.16,
+            0.16,
+            0.16
+          ],
+          "models": [
+            {
+              "build": "10L 2116 reference",
+              "zdiff_ohm": [
+                99.62,
+                99.62,
+                99.62
+              ],
+              "ps_per_mm": [
+                6.965,
+                6.965,
+                6.965
+              ]
+            },
+            {
+              "build": "10L 130 um core study",
+              "zdiff_ohm": [
+                94.09,
+                94.09,
+                94.09
+              ],
+              "ps_per_mm": [
+                6.797,
+                6.797,
+                6.797
+              ]
+            },
+            {
+              "build": "10L 100 um core study",
+              "zdiff_ohm": [
+                86.64,
+                86.64,
+                86.64
+              ],
+              "ps_per_mm": [
+                6.828,
+                6.828,
+                6.828
+              ]
+            }
+          ]
+        },
+        {
+          "family": "usb_2",
+          "section": "surface",
+          "width_mm": 0.14,
+          "planar_mm": 12.493,
+          "sampled_mm": 2.362,
+          "gap_p10_50_90_mm": [
+            0.16,
+            0.41,
+            0.41
+          ],
+          "models": [
+            {
+              "build": "10L 2116 reference",
+              "zdiff_ohm": [
+                97.69,
+                110.87,
+                110.87
+              ],
+              "ps_per_mm": [
+                5.77,
+                5.899,
+                5.899
+              ]
+            },
+            {
+              "build": "10L 130 um core study",
+              "zdiff_ohm": [
+                90.3,
+                99.92,
+                99.92
+              ],
+              "ps_per_mm": [
+                5.846,
+                5.983,
+                5.983
+              ]
+            },
+            {
+              "build": "10L 100 um core study",
+              "zdiff_ohm": [
+                90.3,
+                99.92,
+                99.92
+              ],
+              "ps_per_mm": [
+                5.846,
+                5.983,
+                5.983
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

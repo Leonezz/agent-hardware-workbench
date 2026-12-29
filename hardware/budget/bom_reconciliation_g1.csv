@@ -1,0 +1,319 @@
+board,category,model,bom_footprint,bom_lcsc,old_snapshot_qty,actual_fitted_qty,qty_30sets,reconciliation_status,snapshot_group,snapshot_lcsc,stock_qty,unit_price_usd,subtotal_usd,change_vs_old_snapshot,refs,sheets,notes
+base,capacitor,100n 10V,Capacitor_SMD:C_0402_1005Metric,,0,141,4230,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装141颗),"C1,C2,C3,C4,C5,C6...(共141颗)",Cold bias;Controller;Current E;Current N;Current S;Current W;Edge E power;Edge E receive;Edge N power;Edge N receive;Edge S power;Edge S receive;Edge W power;Edge W receive;F24 data;Guard boot;Guard decoupling;Guard isolation;Guard sequence;Hard inhibit;Local 5V;MII isolation;Management;Parent latch;Perimeter E;Perimeter N;Perimeter S;Perimeter W;Port voltage;Power grants;Recovery storage;Switch supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,100n 16V X7R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C309,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,100n 50V,Capacitor_SMD:C_0603_1608Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C302,C354",Main outputs;Root power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"C701,C704,C711,C714,C721,C724...(共8颗)",Current E;Current N;Current S;Current W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10n 16V,Capacitor_SMD:C_0402_1005Metric,,0,6,180,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装6颗),"C327,C329,C362,C372,C382,C392",Cold bias;Edge E receive;Edge N receive;Edge S receive;Edge W receive;Port voltage,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,0,20,600,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装20颗),"C600,C601,C602,C603,C610,C611...(共20颗)",Isolation E;Isolation N;Isolation P4;Isolation S;Isolation W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10n 25V,Capacitor_SMD:C_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C356,C366,C376,C386",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10n 5% 16V C0G,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C326,Cold bias,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"C702,C705,C712,C715,C722,C725...(共8颗)",Current E;Current N;Current S;Current W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10u 10V X7R,Capacitor_SMD:C_0805_2012Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C109,C110,C319,C322",Management;Switch 3V3;Switch supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C308,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,18p C0G,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C10,C11",Controller,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"C604,C614,C624,C634,C644",Isolation E;Isolation N;Isolation P4;Isolation S;Isolation W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,1u 10V,Capacitor_SMD:C_0603_1608Metric,,0,10,300,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装10颗),"C9,C151,C181,C211,C241,C500...(共10颗)",Controller;F24 supplies;Guard sequence;Perimeter E;Perimeter N;Perimeter S;Perimeter W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,0,10,300,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装10颗),"C310,C344,C357,C361,C367,C371...(共10颗)",Edge E power;Edge E receive;Edge N power;Edge N receive;Edge S power;Edge S receive;Edge W power;Edge W receive;Local 5V;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,1u 35V X7R,Capacitor_SMD:C_0805_2012Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"C343,C360,C370,C380,C390",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C304,C306,C323,C355",Cold bias;Local fuse;Main outputs,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,220n 25V X7R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C301,Root power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,220n 50V,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C303,Root power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,220n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C307,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,22u 10V X7R,Capacitor_SMD:C_1206_3216Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C311,C312,C313,C314",Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,27p C0G,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C50,C51",Gigabit switch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,2n2 10V,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C804,C808",Guard sequence,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,2n2 50V C0G,Capacitor_SMD:C_0603_1608Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"C342,C359,C369,C379,C389",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,2u2 10V,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C800,Guard sequence,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,33n 16V,Capacitor_SMD:C_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C328,Cold bias,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,47n 16V X7R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C305,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,4u7 10V,Capacitor_SMD:C_0603_1608Metric,,0,26,780,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装26颗),"C7,C106,C107,C108,C501,C503...(共26颗)",Controller;F24 supplies;Guard decoupling;Guard sequence;Switch supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,4u7 10V X7R,Capacitor_SMD:C_0805_2012Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"C317,C320,C324",Cold bias;Management;Switch 3V3,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,capacitor,6p8 50V C0G,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C318,C321",Management;Switch 3V3,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,connector,E28-E,G1:E28_E,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J2,Perimeter E,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,connector,E28-N,G1:E28_N,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J1,Perimeter N,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,connector,E28-S,G1:E28_S,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J3,Perimeter S,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,connector,E28-W,G1:E28_W,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J4,Perimeter W,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,connector,F24,G1:F24,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J7,Mezzanine,非IC接插件未纳入局部芯片快照; base/bom.csv同时列装但装配说明标注IO装F24与Core装JR28互斥
+base,connector,JR28,G1:JR28,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J8,Mezzanine,非IC接插件未纳入局部芯片快照; base/bom.csv同时列装但装配说明标注IO装F24与Core装JR28互斥
+base,crystal_oscillator,25MHz CL16p,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),Y50,Gigabit switch,crystal_oscillator 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,crystal_oscillator,8MHz CL12p,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),Y1,Controller,crystal_oscillator 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,crystal_oscillator,ASE-12.000MHZ,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),Y820,Guard boot,crystal_oscillator 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,BAT46WH,Diode_SMD:D_SOD-123F,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"D303,D310,D317,D324,D331",Cold bias;Edge E power;Edge N power;Edge S power;Edge W power,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,BZT52H-C10,Diode_SMD:D_SOD-123F,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"D307,D314,D321,D328",Edge E power;Edge N power;Edge S power;Edge W power,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,PMEG4010CEJ,Diode_SMD:D_SOD-323F,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"D302,D308,D315,D322,D329",Edge E power;Edge N power;Edge S power;Edge W power;Management,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,PMEG6030ELP,Diode_SMD:D_SOD-128,C2908821,0,8,240,snapshot_priced,边电源,C2908821,2885,0.2482,1.9856,新增纳入(实装8颗),"D305,D306,D312,D313,D319,D320...(共8颗)",Edge E power;Edge N power;Edge S power;Edge W power,"非完整BOM; base/bom.csv D305/D306/D312/D313/D319/D320/D326/D327 实装8颗(替代旧表PMEG4050EP); BOM显式指定C2908821(Nexperia卷带码PMEG6030ELPX, SOD-128); 30套240颗取150+阶梯"
+base,diode_tvs,SMAJ22A,Diode_SMD:D_SMA,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"D301,D304,D311,D318,D325",Edge E power;Edge N power;Edge S power;Edge W power;Root power,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,SMAJ6.0A,Diode_SMD:D_SMA,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"D309,D316,D323,D330",Edge E power;Edge N power;Edge S power;Edge W power,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,ferrite_bead,600R 100MHz 500mA,Inductor_SMD:L_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),FB1,Controller,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,ic,24AA32A-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,0,1,30,snapshot_uncovered,共用控制与网络,,,,,新增纳入(实装1颗),U32,Recovery storage,LCSC 缺少精确型号 24AA32A-I/SN 直链（不将卷带后缀 T-I/SN 或其他厂商等同）
+base,ic,74HC4514PW,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,0,1,30,snapshot_uncovered,硬件守护与隔离逻辑,C547066,0,,,新增纳入(实装1颗),U318,Parent latch,"LCSC C547066 (74HC4514PW,112) 无货（stock=0，30套需30颗），无现货可购阶梯"
+base,ic,CH32V307VCT6,Package_QFP:LQFP-100_14x14mm_P0.5mm,C2943979,1,1,30,snapshot_priced,共用控制与网络,C2943979,7707,2.2680,2.2680,数量未变(1颗),U1,Controller,非完整BOM; base/bom.csv U1 实装1颗; 2026-12-29 LCSC 30套独立阶梯
+base,ic,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,0,8,240,snapshot_priced,电流采样与电源保护,C49851,4070,0.4109,3.2872,新增纳入(实装8颗),"U700,U701,U710,U711,U720,U721...(共8颗)",Current E;Current N;Current S;Current W,非完整BOM; base/bom.csv U700/U701/U710/U711/U720/U721/U730/U731 实装8颗(四边MAIN/AUX采样); 30套240颗取100+阶梯
+base,ic,LM339LVPWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,2,60,snapshot_uncovered,硬件守护与隔离逻辑,C3658338,0,,,新增纳入(实装2颗),"U310,U311",Port voltage,LCSC C3658338 无货（stock=0，30套需60颗），无现货可购阶梯
+base,ic,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_priced,电流采样与电源保护,C2941042,3583,1.6688,1.6688,新增纳入(实装1颗),U301,Root power,非完整BOM; base/bom.csv U301 实装1颗(根电源理想二极管控制器)
+base,ic,LMR33630ADDAR,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm,C841384,1,1,30,snapshot_priced,辅助电源与监控,C841384,8957,0.4341,0.4341,数量未变(1颗),U303,Local 5V,非完整BOM; base/bom.csv U303 实装1颗(本地5V降压)
+base,ic,RTL8367S-CG,Package_QFP:LQFP-128_14x14mm_P0.4mm,C2760849,1,1,30,snapshot_priced,共用控制与网络,C2760849,12702,2.0075,2.0075,数量未变(1颗),U50,Gigabit switch,非完整BOM; base/bom.csv U50 实装1颗; 2026-12-29 LCSC 30套独立阶梯
+base,ic,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,3,90,snapshot_priced,硬件守护与隔离逻辑,C2868022,665,0.2260,0.6780,新增纳入(实装3颗),"U315,U316,U317",Parent latch;Port voltage,非完整BOM; base/bom.csv U315-U317 实装3颗; 30套90颗取50+阶梯
+base,ic,SN74HCS14PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,2,60,snapshot_priced,硬件守护与隔离逻辑,C2866133,55,0.2780,0.5560,新增纳入(实装2颗),"U313,U314",Port voltage,非完整BOM; base/bom.csv U313-U314 实装2颗; 30套60颗取30+阶梯(现货55颗略低于60颗需补货)
+base,ic,SN74HCS32PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,4,120,snapshot_uncovered,硬件守护与隔离逻辑,,,,,新增纳入(实装4颗),"U312,U321,U329,U330",Parent latch;Port voltage;Power grants,LCSC 缺少精确型号 SN74HCS32PWR 直链与可核实阶梯
+base,ic,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,3,90,snapshot_priced,硬件守护与隔离逻辑,C2866652,435,0.2292,0.6876,新增纳入(实装3颗),"U319,U320,U331",Parent latch;Power grants,非完整BOM; base/bom.csv U319/U320/U331 实装3颗; 30套90颗取30+阶梯
+base,ic,SN74LV14APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,2,60,snapshot_priced,硬件守护与隔离逻辑,C7780,58515,0.1180,0.2360,新增纳入(实装2颗),"U324,U325",Power grants,非完整BOM; base/bom.csv U324-U325 实装2颗; 30套60颗取50+阶梯
+base,ic,SN74LVC11APWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,5,150,snapshot_priced,硬件守护与隔离逻辑,C22445293,125,0.2092,1.0460,新增纳入(实装5颗),"U328,U337,U342,U347,U352",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Power grants,非完整BOM; base/bom.csv U328/U337/U342/U347/U352 实装5颗; 30套150颗取150+阶梯(现货125颗略低于150颗需补货)
+base,ic,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,5,150,snapshot_priced,硬件守护与隔离逻辑,C22046,30945,0.0827,0.4135,新增纳入(实装5颗),"U119,U553,U554,U555,U556",Hard inhibit;MII isolation,非完整BOM; base/bom.csv U119/U553-U556 实装5颗; 30套150颗取150+阶梯
+base,ic,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,0,2,60,snapshot_uncovered,硬件守护与隔离逻辑,C7836,0,,,新增纳入(实装2颗),"U550,U551",Hard inhibit,LCSC C7836 无货（stock=0，30套需60颗），无现货可购阶梯
+base,ic,SN74LVC1G32DBVR,Package_TO_SOT_SMD:SOT-23-5,,0,2,60,snapshot_priced,硬件守护与隔离逻辑,C10096,102840,0.0635,0.1270,新增纳入(实装2颗),"U552,U327",Hard inhibit;Power grants,非完整BOM; base/bom.csv U327/U552 实装2颗; 30套60颗取10+阶梯
+base,ic,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,0,9,270,snapshot_priced,硬件守护与隔离逻辑,C7668,76185,0.1683,1.5147,新增纳入(实装9颗),"U900,U901,U902,U903,U904,U905...(共9颗)",Guard isolation;Power grants,非完整BOM; base/bom.csv U323/U900-U907 实装9颗; 30套270颗取150+阶梯
+base,ic,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_priced,硬件守护与隔离逻辑,C10429,49500,0.1624,0.1624,新增纳入(实装1颗),U326,Power grants,非完整BOM; base/bom.csv U326 实装1颗; 30套30颗取5+阶梯
+base,ic,THVD1452DR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,C1850237,4,4,120,snapshot_priced,共用控制与网络,C1850237,1462,0.8736,3.4944,数量未变(4颗),"U150,U180,U210,U240",Perimeter E;Perimeter N;Perimeter S;Perimeter W,非完整BOM; base/bom.csv U150/U180/U210/U240 实装4颗; 30套120颗取100+阶梯
+base,ic,TLV62569DBVT,Package_TO_SOT_SMD:SOT-23-5,C2071150,1,2,60,snapshot_priced,辅助电源与监控,C2071150,220,0.0883,0.1766,数量变更(1->2颗),"U306,U307",Management;Switch 3V3,非完整BOM; base/bom.csv U306(AON3V3)+U307(SW3V3) 实装2颗(旧表AP2112已取消); 30套60颗取50+阶梯
+base,ic,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,16,480,snapshot_priced,硬件守护与隔离逻辑,C2866750,21609,0.3772,6.0352,新增纳入(实装16颗),"U115,U116,U117,U118,U151,U152...(共16颗)",F24 data;Guard isolation;MII isolation;Perimeter E;Perimeter N;Perimeter S;Perimeter W,非完整BOM; base/bom.csv U115-U118/U151-U152/U181-U182/U211-U212/U241-U242/U525-U527/U908 实装16颗; 30套480颗取100+阶梯
+base,ic,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,2,60,snapshot_priced,辅助电源与监控,C131941,10975,0.2532,0.5064,新增纳入(实装2颗),"U802,U804",Guard sequence,非完整BOM; base/bom.csv U802/U804 实装2颗(守护上电负载开关); 30套60颗取50+阶梯
+base,ic,TPS2553DBVR-1,Package_TO_SOT_SMD:SOT-23-6,C111738,0,7,210,snapshot_priced,辅助电源与监控,C111738,22407,0.3066,2.1462,新增纳入(实装7颗),"U500,U501,U502,U333,U338,U343...(共7颗)",Edge E power;Edge N power;Edge S power;Edge W power;F24 supplies,"非完整BOM; base/bom.csv U333/U338/U343/U348/U500/U501/U502 实装7颗(锁死后缀-1, 替代旧表4颗TPS2553DBVR); 30套210颗取100+阶梯"
+base,ic,TPS259470LRPWR,G1:TI_RPW0010A,,0,5,150,snapshot_uncovered,电流采样与电源保护,C3662793,0,,,新增纳入(实装5颗),"U322,U334,U339,U344,U349",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,LCSC C3662793 无货（stock=0，30套需150颗），无现货可购阶梯
+base,ic,TPS26600PWPR,G1:TI_PWP0016A,,0,1,30,snapshot_priced,电流采样与电源保护,C544399,3691,1.1279,1.1279,新增纳入(实装1颗),U302,Local fuse,"非完整BOM; base/bom.csv U302 实装1颗(本地20V eFuse, HTSSOP-16-EP)"
+base,ic,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,0,5,150,snapshot_priced,辅助电源与监控,C33002,8509,0.9906,4.9530,新增纳入(实装5颗),"U304,U335,U340,U345,U350",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Local 5V,非完整BOM; base/bom.csv U304/U335/U340/U345/U350 实装5颗(窗口比较器); 30套150颗取100+阶梯
+base,ic,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,4,120,snapshot_uncovered,辅助电源与监控,C19653,0,,,新增纳入(实装4颗),"U801,U803,U821,U305",Guard boot;Guard sequence;Management,LCSC C19653 无货（stock=0，30套需120颗），无现货可购阶梯
+base,ic,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,5,150,snapshot_priced,辅助电源与监控,C43698,15285,0.5159,2.5795,新增纳入(实装5颗),"U309,U336,U341,U346,U351",Cold bias;Edge E receive;Edge N receive;Edge S receive;Edge W receive,非完整BOM; base/bom.csv U309/U336/U341/U346/U351 实装5颗; 30套150颗取100+阶梯
+base,ic,TPS3828-33DBVR,Package_TO_SOT_SMD:SOT-23-5,C20032,0,1,30,snapshot_priced,辅助电源与监控,C20032,22090,0.3718,0.3718,新增纳入(实装1颗),U2,Controller,非完整BOM; base/bom.csv U2 实装1颗(替代旧表TPS3823-33DBVR); LCSC阶梯5/50/150故30颗适用5+阶梯
+base,ic,TPS4H160BQPWPRQ1,G1:TI_PWP0028V,C471053,1,1,30,snapshot_priced,边电源,C471053,2552,3.5762,3.5762,数量未变(1颗),U332,Main outputs,非完整BOM; base/bom.csv U332 实装1颗(HTSSOP-28-EP)
+base,ic,TPS70933DBVR,Package_TO_SOT_SMD:SOT-23-5,,0,1,30,snapshot_priced,辅助电源与监控,C89347,88630,0.3321,0.3321,新增纳入(实装1颗),U308,Cold bias,非完整BOM; base/bom.csv U308 实装1颗(冷启动30V偏置LDO); LCSC阶梯5/50故30颗适用5+阶梯
+base,ic,TPS7A2012PDBVR,Package_TO_SOT_SMD:SOT-23-5,,0,1,30,snapshot_uncovered,辅助电源与监控,,,,,新增纳入(实装1颗),U800,Guard sequence,LCSC 缺少 TI 原厂精确型号 TPS7A2012PDBVR 直链（不能将第三方后缀 -TP 等同）
+base,ic,W25Q16JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,,0,1,30,snapshot_priced,硬件守护与隔离逻辑,C131025,29355,1.2983,1.2983,新增纳入(实装1颗),U820,Guard boot,"非完整BOM; base/bom.csv U820 实装1颗(FPGA配置Flash, SOIC-8 208mil); LCSC阶梯5/50故30颗适用5+阶梯"
+base,ic,W25Q64JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,,0,1,30,snapshot_priced,共用控制与网络,C179171,16037,1.5996,1.5996,新增纳入(实装1颗),U31,Recovery storage,"非完整BOM; base/bom.csv U31 实装1颗(8MiB恢复Flash, SOIC-8 208mil)"
+base,ic,iCE40HX4K-TQ144,Package_QFP:TQFP-144_20x20mm_P0.5mm,C1521989,0,1,30,snapshot_priced,硬件守护与隔离逻辑,C1521989,2,23.2357,23.2357,新增纳入(实装1颗),U850,Hardware guard,非完整BOM; base/bom.csv U850 实装1颗(硬件守护FPGA); LCSC仅公布1+/10+阶梯且现货仅2颗(不足30套需提前排期/多渠道采购)
+base,inductor,2u2 3A,Inductor_SMD:L_Changjiang_FNR4020S,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),L80,Switch supplies,inductor 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,inductor,XAL4020-222MEC 2u2,Inductor_SMD:L_Coilcraft_XAL4020-XXX,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"L302,L303",Management;Switch 3V3,inductor 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,inductor,XAL6060-822MEC 8u2,Inductor_SMD:L_Coilcraft_XAL6060-XXX,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),L301,Local 5V,inductor 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,led,GREEN,LED_SMD:LED_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D1,Controller,led 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,magnetic,H2424-R,G1:H2424-R,C4154993,4,5,150,snapshot_priced,共用控制与网络,C4154993,261,0.3916,1.9580,数量变更(4->5颗),"T1,T2,T3,T4,T5",Isolation E;Isolation N;Isolation P4;Isolation S;Isolation W,"非完整BOM; base/bom.csv T1-T5 实装5颗(较旧表4颗+1, 含P4); 30套150颗取100+阶梯"
+base,mounting_hole,M2.5,G1:M25,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"H1,H2,H3,H4",Assembly,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,0R,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R150,R180,R210,R240",Perimeter E;Perimeter N;Perimeter S;Perimeter W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,100R,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R850,R851",Guard decoupling,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,100R 1%,Resistor_SMD:R_0402_1005Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"R702,R705,R712,R715,R722,R725...(共8颗)",Current E;Current N;Current S;Current W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,100k,Resistor_SMD:R_0402_1005Metric,,0,13,390,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装13颗),"R6,R7,R8,R9,R901,R315...(共13颗)",Cold bias;Controller;Edge E receive;Edge N receive;Edge S receive;Edge W receive;Guard isolation;Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,100k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"R312,R323,R325",Local 5V;Management;Switch 3V3,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,100k 1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R310,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,10R 0.1%,Resistor_SMD:R_0402_1005Metric,,0,16,480,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装16颗),"R700,R701,R703,R704,R710,R711...(共16颗)",Current E;Current N;Current S;Current W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,10k,Resistor_SMD:R_0402_1005Metric,,0,58,1740,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装58颗),"R1,R2,R3,R4,R5,R14...(共58颗)",Cold bias;Controller;Edge E power;Edge N power;Edge S power;Edge W power;F24 data;F24 supplies;Guard boot;Guard isolation;Guard sequence;Hard inhibit;Main outputs;Perimeter E;Perimeter N;Perimeter S;Perimeter W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,10k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R320,Management,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,10k 1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R801,R804,R825,R309",Guard boot;Guard sequence;Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,11k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R311,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,120R 1%,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R151,R181,R211,R241",Perimeter E;Perimeter N;Perimeter S;Perimeter W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,120R 1% 0.5W,Resistor_SMD:R_0805_2012Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R362,R394,R426,R458",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,150k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R306,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,15k 1%,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R800,R307",Guard sequence;Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,162k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"R340,R365,R397,R429,R461",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,165k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R302,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,17k4 0.1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R368,R400,R432,R464",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,1k,Resistor_SMD:R_0402_1005Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"R21,R52,R823",Controller;Gigabit switch;Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,1k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R337,Port voltage,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,1k43 0.1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R370,R402,R434,R466",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,210k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R500,F24 supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,22R,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R19,R20",Controller,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,22k,Resistor_SMD:R_0402_1005Metric,,0,37,1110,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装37颗),"R157,R158,R159,R160,R161,R187...(共37颗)",Cold bias;Edge E power;Edge E receive;Edge N power;Edge N receive;Edge S power;Edge S receive;Edge W power;Edge W receive;Perimeter E;Perimeter N;Perimeter S;Perimeter W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,22k,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R301,Root power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,24k9 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R313,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,2k00 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R344,Main outputs,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,2k2,Resistor_SMD:R_0402_1005Metric,,0,10,300,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装10颗),"R10,R11,R12,R13,R505,R509...(共10颗)",Controller;Edge E power;Edge N power;Edge S power;Edge W power;F24 supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,2k49 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R50,Gigabit switch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,33R,Resistor_SMD:R_0402_1005Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"R525,R526,R527",F24 data,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,33k,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R321,R327",Cold bias;Management,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,33k 1%,Resistor_SMD:R_0402_1005Metric,,0,10,300,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装10颗),"R338,R339,R363,R364,R395,R396...(共10颗)",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,340k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R316,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,3k3 1%,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R353,R385,R417,R449",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,3k40 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R317,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,402k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R305,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,43k2 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R336,Port voltage,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,453k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R322,R324",Management;Switch 3V3,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,47R,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R120,MII isolation,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,47k,G1:R_0402_NoSilk,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R906,Guard isolation,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,47k,Resistor_SMD:R_0402_1005Metric,,0,30,900,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装30颗),"R115,R116,R117,R118,R119,R528...(共30颗)",Cold bias;Edge E power;Edge E receive;Edge N power;Edge N receive;Edge S power;Edge S receive;Edge W power;Edge W receive;F24 data;Guard isolation;Hard inhibit;Local 5V;MII isolation;Power grants,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,47k 0.1%,Resistor_SMD:R_0402_1005Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"R341,R366,R398,R430,R462",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,49k9 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R506,F24 supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,4k7,Resistor_SMD:R_0402_1005Metric,,0,17,510,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装17颗),"R51,R53,R54,R55,R56,R57...(共17颗)",Edge E power;Edge N power;Edge S power;Edge W power;Gigabit switch;Main outputs,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,4k7 1%,Resistor_SMD:R_0402_1005Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"R351,R354,R383,R386,R415,R418...(共8颗)",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,4k7 1% 0.25W,Resistor_SMD:R_0805_2012Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R326,Cold bias,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,4k75 1%,Resistor_SMD:R_0402_1005Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"R342,R367,R399,R431,R463",Edge E receive;Edge N receive;Edge S receive;Edge W receive;Parent latch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,523R 0.1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R369,R401,R433,R465",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,52k3 1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R358,R390,R422,R454",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,56k 1%,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R803,R824",Guard boot;Guard sequence,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,5k23 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R303,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,604R 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R345,Main outputs,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,681R 0.1%,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R372,R404,R436,R468",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,68k,Resistor_SMD:R_0402_1005Metric,,0,12,360,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装12颗),"R374,R375,R376,R406,R407,R408...(共12颗)",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,68k1 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R502,F24 supplies,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,6k34 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R318,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,6k34 0.1% 0.125W,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R371,R403,R435,R467",Edge E receive;Edge N receive;Edge S receive;Edge W receive,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,6k81 1% 0.125W,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R355,R387,R419,R451",Edge E power;Edge N power;Edge S power;Edge W power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,75R 1%,Resistor_SMD:R_0603_1608Metric,,0,20,600,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装20颗),"R600,R601,R602,R603,R610,R611...(共20颗)",Isolation E;Isolation N;Isolation P4;Isolation S;Isolation W,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,84k5 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R319,Management,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,8k00 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R308,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,resistor,9k76 0.1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R304,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,shunt_resistor,20m 1% CRF1206-FZ-R020ELF,G1:CRF1206_R020,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"R349,R350,R381,R382,R413,R414...(共8颗)",Edge E power;Edge N power;Edge S power;Edge W power,shunt_resistor 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,testpoint,AON3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"TP4,TP305",Factory access;Management,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,BIAS_OK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP307,Cold bias,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,BOOT0,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP8,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,BOOT3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP308,Cold bias,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,BUS20,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP301,Root power,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CDONE,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP825,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CFG_CLK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP821,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CFG_CS_N,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP820,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CFG_DI,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP822,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CFG_DO,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP823,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,CRESET_N,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP824,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,EF_IMON,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP302,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,FP1V2,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP827,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,FP3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP826,Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,GND,TestPoint:TestPoint_Pad_D1.0mm,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"TP5,TP828",Factory access;Guard boot,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,HS_CS_NORTH,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP309,Main outputs,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,LOCAL20,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP303,Local fuse,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,MII_RX_ER,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP10,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,MR_N,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP3,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,REC_RX,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP7,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,REC_TX,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP6,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,RESET_OK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP9,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,SW3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP306,Switch 3V3,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,SWCLK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP2,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,SWDIO,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP1,Factory access,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,SW_INT,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP31,Gigabit switch,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,testpoint,SYS5,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP304,Local 5V,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+base,transistor_mosfet,DMP4015SSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C508210,4,4,120,snapshot_priced,边电源,C508210,6328,0.6594,2.6376,数量未变(4颗),"Q303,Q305,Q307,Q309",Edge E power;Edge N power;Edge S power;Edge W power,非完整BOM; base/bom.csv Q303/Q305/Q307/Q309 实装4颗; 30套120颗取100+阶梯
+base,transistor_mosfet,DMT4011LSS-13,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,0,1,30,snapshot_uncovered,电流采样与电源保护,,,,,新增纳入(实装1颗),Q301,Root power,LCSC 缺少精确型号 DMT4011LSS-13 直链与阶梯报价
+base,transistor_mosfet,MMBT5551-7-F,Package_TO_SOT_SMD:SOT-23,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"Q302,Q304,Q306,Q308,Q310",Cold bias;Edge E power;Edge N power;Edge S power;Edge W power,transistor_mosfet 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,transistor_mosfet,NX138AK,Package_TO_SOT_SMD:SOT-23,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),Q900,Guard isolation,transistor_mosfet 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,capacitor,100n 10V,Capacitor_SMD:C_0402_1005Metric,,0,36,1080,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装36颗),"C2,C3,C28,C29,C30,C31...(共36颗)",PD SINK;ROOT METER;ROOT PROTECTION;START AND STOP;STATUS;UPLINK;USB ETHERNET;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,0,9,270,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装9颗),"C4,C5,C6,C7,C37,C38...(共9颗)",START AND STOP;UPLINK;USB ETHERNET;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,100n 16V,Capacitor_SMD:C_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C1,UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,100n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C101,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C103,C104,C105,C141",ROOT METER;ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C71,C72,C73,C74",GIGABIT MDI,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,10u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"C25,C47,C48",USB ETHERNET;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,10u 10V X5R,Capacitor_SMD:C_0805_2012Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C86,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,10u 50V X7R,Capacitor_SMD:C_1210_3225Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C106,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,10u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"C23,C24,C27",USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C75,GIGABIT MDI,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"C26,C82,C83,C84",PD SINK;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C81,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,1u 6.3V,Capacitor_SMD:C_0402_1005Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"C54,C55,C67",USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,1u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C51,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,20p C0G,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C21,C22",USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,220n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C85,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,27p C0G,Capacitor_SMD:C_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"C68,C69",USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,4.7u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C42,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,4.7u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"C45,C49,C50",USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,capacitor,6.8u 50V X7R,Capacitor_SMD:C_1210_3225Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C102,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,connector,JR28,G1:JR28_B,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J8,Mezzanine,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,connector,ZDX-CFLS242JS05,G1:ZDX-CFLS242JS05,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"J1,J2",PD SINK;UPLINK,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,crystal_oscillator,7M25000024,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,C331587,0,1,30,snapshot_uncovered,Core增量,C331587,0,,,新增纳入(实装1颗),Y2,USB ETHERNET,LCSC C331587 无货（stock=0，30套需30颗），无现货可购阶梯
+core,crystal_oscillator,SX32Y024000BC1T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,C271629,0,1,30,snapshot_priced,Core增量,C271629,5,0.0798,0.0798,新增纳入(实装1颗),Y1,USB HUB,非完整BOM; core/bom.csv Y1 实装1颗(24MHz晶振); 现货5颗不足30套需补货
+core,diode_tvs,ESDA25W,Package_TO_SOT_SMD:SOT-323_SC-70,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D9,PD SINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,PMEG4010CEH,Diode_SMD:D_SOD-123F,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D11,PD SINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,STPS340U,Diode_SMD:D_SMB,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D12,ROOT PROTECTION,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,TPD1E10B06DYAR,Diode_SMD:D_SOD-523,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D8,UPLINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,TPD4E02B04DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"D5,D6",UPLINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,TPD4E05U06DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D7,UPLINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,diode_tvs,TVS2200DRVR,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),D10,PD SINK,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,ic,CH634X,G1:CH634X_QFN68_EP5.6,C48985831,1,1,30,snapshot_priced,Core增量,C48985831,7418,0.9733,0.9733,数量未变(1颗),U1,USB HUB,非完整BOM; core/bom.csv U1 实装1颗; 2026-12-29 LCSC 30套独立阶梯
+core,ic,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,0,1,30,snapshot_priced,Core增量,C49851,4070,0.4769,0.4769,新增纳入(实装1颗),U17,ROOT METER,非完整BOM; core/bom.csv U17 实装1颗(根电流采样); 30套独立计价30颗取30+阶梯
+core,ic,LS2406ERQ23,G1:LS2406ERQ23,C5355481,1,1,30,snapshot_priced,Core增量,C5355481,46,2.7237,2.7237,数量未变(1颗),U10,ROOT PROTECTION,非完整BOM; core/bom.csv U10 实装1颗; 2026-12-29 LCSC 30套独立阶梯(现货46颗够Core 30套)
+core,ic,PCA9536DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,0,1,30,snapshot_uncovered,Core增量,C529275,0,,,新增纳入(实装1颗),U18,STATUS,LCSC C529275 无货（stock=0，30套需30颗），无现货可购阶梯
+core,ic,RTL8153B-VB-CG,Package_DFN_QFN:QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm,C2802072,1,1,30,snapshot_priced,Core增量,C2802072,6183,2.9169,2.9169,数量未变(1颗),U2,USB ETHERNET,非完整BOM; core/bom.csv U2 实装1颗; 2026-12-29 LCSC 30套独立阶梯
+core,ic,SN74HCS02PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,1,30,snapshot_uncovered,Core增量,,,,,新增纳入(实装1颗),U13,START AND STOP,LCSC 缺少精确型号 SN74HCS02PWR 直链与可核实阶梯
+core,ic,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,1,30,snapshot_priced,Core增量,C2868022,665,0.2879,0.2879,新增纳入(实装1颗),U14,START AND STOP,非完整BOM; core/bom.csv U14 实装1颗; 30套独立计价30颗取5+阶梯
+core,ic,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,1,30,snapshot_priced,Core增量,C2866652,435,0.2292,0.2292,新增纳入(实装1颗),U15,START AND STOP,非完整BOM; core/bom.csv U15 实装1颗; 30套独立计价30颗取30+阶梯
+core,ic,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,0,2,60,snapshot_uncovered,Core增量,C7836,0,,,新增纳入(实装2颗),"U6,U16",START AND STOP;UPLINK,LCSC C7836 无货（stock=0，30套需60颗），无现货可购阶梯
+core,ic,STUSB4500QTR,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,C2678061,1,1,30,snapshot_priced,Core增量,C2678061,2154,2.1850,2.1850,数量未变(1颗),U7,PD SINK,非完整BOM; core/bom.csv U7 实装1颗; 2026-12-29 LCSC 30套独立阶梯
+core,ic,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_priced,Core增量,C46506,165,0.3994,0.3994,新增纳入(实装1颗),U3,USB ETHERNET,非完整BOM; core/bom.csv U3 实装1颗(NIC供电限流)
+core,ic,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,0,2,60,snapshot_priced,Core增量,C33002,8509,1.1439,2.2878,新增纳入(实装2颗),"U5,U9",PD SINK;UPLINK,非完整BOM; core/bom.csv U5/U9 实装2颗(UPLINK与PD窗口检测); 30套独立计价60颗取30+阶梯
+core,ic,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_uncovered,Core增量,C19653,0,,,新增纳入(实装1颗),U12,ROOT PROTECTION,LCSC C19653 无货（stock=0，30套需30颗），无现货可购阶梯
+core,ic,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_priced,Core增量,C43698,15285,0.5885,0.5885,新增纳入(实装1颗),U11,ROOT PROTECTION,非完整BOM; core/bom.csv U11 实装1颗; 30套独立计价30颗取30+阶梯
+core,ic,TPS7B6933QDBVRQ1,Package_TO_SOT_SMD:SOT-23-5,,0,1,30,snapshot_priced,Core增量,C781801,2234,0.9279,0.9279,新增纳入(实装1颗),U8,PD SINK,非完整BOM; core/bom.csv U8 实装1颗(PD独立3.3V LDO)
+core,ic,TS3USB221ARSER,Package_DFN_QFN:Texas_UQFN-10_1.5x2mm_P0.5mm,,0,1,30,snapshot_priced,Core增量,C128396,54775,0.2409,0.2409,新增纳入(实装1颗),U4,USB HUB,非完整BOM; core/bom.csv U4 实装1颗(USB数据切换); LCSC阶梯5/50故30颗适用5+阶梯
+core,inductor,FNR3015S2R2NT,Inductor_SMD:L_Changjiang_FNR3015S,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"L1,L2",USB ETHERNET;USB HUB,inductor 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,led,APT1608SGC,LED_SMD:LED_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"D1,D2,D3,D4",STATUS,led 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+core,magnetic,H2424-R,G1:H2424-R,C4154993,2,1,30,snapshot_priced,Core增量,C4154993,261,0.4561,0.4561,数量变更(2->1颗),T1,GIGABIT MDI,非完整BOM; core/bom.csv T1 实装1颗(较旧表2颗-1); 30套独立计价30颗取30+阶梯
+core,mounting_hole,M2.5,G1:M25,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"H1,H2,H3,H4",Assembly,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,0R,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R21,R22",USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,0R,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R127,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,100k,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R3,R9,R125,R126",START AND STOP;UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,10k,Resistor_SMD:R_0402_1005Metric,,0,10,300,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装10颗),"R23,R24,R25,R41,R44,R81...(共10颗)",PD SINK;ROOT PROTECTION;START AND STOP;USB ETHERNET;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,5,150,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装5颗),"R5,R7,R88,R90,R111",PD SINK;ROOT PROTECTION;UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,10k 0.25W,Resistor_SMD:R_1206_3216Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R107,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,130k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R6,UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,182k 1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R106,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,1k,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R101,R124",ROOT PROTECTION;START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,1k,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R121,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,1k 1W pulse,Resistor_SMD:R_2512_6332Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R85,R86",PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,2.49k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R45,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,22k,Resistor_SMD:R_0402_1005Metric,,0,3,90,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装3颗),"R82,R83,R84",PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,4.7R 1%,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R141,R142",ROOT METER,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,4.7k,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R8,R91",PD SINK;UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,432k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R110,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,442k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R87,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,47k,Resistor_SMD:R_0402_1005Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R26,R42,R102,R123",ROOT PROTECTION;START AND STOP;USB ETHERNET;USB HUB,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,49.9k 1%,Resistor_SMD:R_0402_1005Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R43,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,5.1k 1%,Resistor_SMD:R_0402_1005Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R1,R2",UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,5.23k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,2,60,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装2颗),"R104,R105",ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,536k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R89,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,680R 1%,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R151,R152,R153,R154",STATUS,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,75R 1%,Resistor_SMD:R_0603_1608Metric,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"R71,R72,R73,R74",GIGABIT MDI,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,resistor,90.9k 0.1%,Resistor_SMD:R_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),R4,UPLINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,shunt_resistor,WSK2512R0100DEA,Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,C1517461,0,1,30,snapshot_uncovered,Core增量,C1517461,0,,,新增纳入(实装1颗),R140,ROOT METER,LCSC C1517461 无货（stock=0，30套需30颗），无现货可购阶梯
+core,switch,TS-1103S-C-K,G1:TS-1103S-C-K,C2940638,0,1,30,snapshot_priced,Core增量,C2940638,585,0.1242,0.1242,新增纳入(实装1颗),SW1,START AND STOP,非完整BOM; core/bom.csv SW1 实装1颗(急停键); LCSC阶梯5/50故30颗适用5+阶梯
+core,testpoint,AON3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP11,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,FUSED20,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP21,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,FUSE_FLT_N,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP24,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,GND,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP10,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,NIC_EECS,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP3,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,NIC_EESK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP2,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,NIC_ENSWR,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP1,USB ETHERNET,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,PD_3V3,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP16,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,PD_CONTRACT,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP30,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,PD_OK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP34,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,PD_VBUS,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP20,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,PD_WINDOW,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP23,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,QUALIFIED,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP31,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,ROOT20,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP22,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,ROOT_STABLE,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP25,ROOT PROTECTION,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,RUN_LATCH,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP33,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,START_ONCE,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP32,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,STOP_OK,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP35,START AND STOP,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,ST_ALERT_N,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP15,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,ST_RESET,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP14,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,SYS_SCL,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP12,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+core,testpoint,SYS_SDA,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP13,PD SINK,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,capacitor,100n 10V,Capacitor_SMD:C_0402_1005Metric,,0,20,600,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装20颗),"C1,C2,C3,C20,C21,C100...(共20颗)",Card identification;Guide back;Guide front;Guide logic;Sense and permit,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,capacitor,10u 10V,Capacitor_SMD:C_0603_1608Metric,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),C22,Guide logic,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,connector,F24,G1:F24_B,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J7,Mezzanine,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+io,connector,PROBE-8,G1:Socket_1x10,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),J10,Probe header,connector 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+io,diode_tvs,PESD5V0U1UL,Diode_SMD:D_SOD-882,C85401,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"D210,D220,D230,D240,D250,D260...(共8颗)",Channels 0 to 3;Channels 4 to 7,diode_tvs 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+io,ic,24LC02B-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,0,1,30,snapshot_priced,IO卡增量,C1348870,43,0.2935,0.2935,新增纳入(实装1颗),U1,Card identification,非完整BOM; io/bom.csv U1 实装1颗(FID1卡识别EEPROM)
+io,ic,SN74LV595APWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,,0,8,240,snapshot_priced,IO卡增量,C116847,44665,0.2462,1.9696,新增纳入(实装8颗),"U100,U110,U120,U130,U140,U150...(共8颗)",Guide back;Guide front,非完整BOM; io/bom.csv U100/U110/U120/U130/U140/U150/U160/U170 实装8颗(64位导引移位寄存器); 30套240颗取150+阶梯
+io,ic,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,,0,1,30,snapshot_priced,IO卡增量,C7666,248880,0.0489,0.0489,新增纳入(实装1颗),U20,Guide logic,非完整BOM; io/bom.csv U20 实装1颗; LCSC阶梯10/100故30颗适用10+阶梯
+io,ic,SN74LVC1G10DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,1,30,snapshot_priced,IO卡增量,C403721,5645,0.1912,0.1912,新增纳入(实装1颗),U41,Sense and permit,非完整BOM; io/bom.csv U41 实装1颗; LCSC阶梯5/50故30颗适用5+阶梯
+io,ic,SN74LVC1G74DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,,0,1,30,snapshot_priced,IO卡增量,C70285,16619,0.4126,0.4126,新增纳入(实装1颗),U21,Guide logic,非完整BOM; io/bom.csv U21 实装1颗
+io,ic,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,,0,1,30,snapshot_priced,IO卡增量,C7668,76185,0.2611,0.2611,新增纳入(实装1颗),U42,Sense and permit,非完整BOM; io/bom.csv U42 实装1颗; 30套独立计价30颗取5+阶梯
+io,ic,SN74LVC2G17DBVR,Package_TO_SOT_SMD:SOT-23-6,,0,4,120,snapshot_priced,IO卡增量,C10429,49500,0.1246,0.4984,新增纳入(实装4颗),"U43,U44,U45,U46",Sense and permit,非完整BOM; io/bom.csv U43-U46 实装4颗; 30套独立计价120颗取50+阶梯
+io,ic,TCA9539PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,0,1,30,snapshot_priced,IO卡增量,C131972,12791,1.0000,1.0000,新增纳入(实装1颗),U40,Sense and permit,非完整BOM; io/bom.csv U40 实装1颗(16位I2C IO扩展)
+io,ic,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,0,1,30,snapshot_priced,IO卡增量,C2866750,21609,0.4168,0.4168,新增纳入(实装1颗),U2,Card identification,非完整BOM; io/bom.csv U2 实装1颗; 30套独立计价30颗取30+阶梯
+io,ic,TPS3809K33DBVR,Package_TO_SOT_SMD:SOT-23,,0,1,30,snapshot_priced,IO卡增量,C61364,380,0.2305,0.2305,新增纳入(实装1颗),U3,Card identification,非完整BOM; io/bom.csv U3 实装1颗(复位监控); LCSC阶梯5/50故30颗适用5+阶梯
+io,led,AMBER,LED_SMD:LED_0603_1608Metric,,0,60,1800,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装60颗),"D100,D101,D102,D103,D104,D105...(共60颗)",Guide back;Guide front,led 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+io,mounting_hole,M2.5,G1:M25,,0,4,120,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装4颗),"H1,H2,H3,H4",Assembly,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,resistor,10k,Resistor_SMD:R_0402_1005Metric,,0,12,360,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装12颗),"R1,R5,R20,R40,R213,R223...(共12颗)",Card identification;Channels 0 to 3;Channels 4 to 7;Guide logic;Sense and permit,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,resistor,1k,Resistor_SMD:R_0402_1005Metric,,0,69,2070,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装69颗),"R6,R100,R101,R102,R103,R104...(共69颗)",Card identification;Channels 0 to 3;Channels 4 to 7;Guide back;Guide front,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,resistor,330k,Resistor_SMD:R_0402_1005Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"R211,R221,R231,R241,R251,R261...(共8颗)",Channels 0 to 3;Channels 4 to 7,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,resistor,470R,Resistor_SMD:R_0603_1608Metric,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"R212,R222,R232,R242,R252,R262...(共8颗)",Channels 0 to 3;Channels 4 to 7,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,resistor,47k,Resistor_SMD:R_0402_1005Metric,,0,16,480,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装16颗),"R2,R3,R4,R7,R8,R9...(共16颗)",Card identification;Channels 0 to 3;Channels 4 to 7;Guide logic,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,EVENT,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP5,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,FLEX0,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP6,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,FLEX1,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP7,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,F_MAIN_5V,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP1,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,ID_WP,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP8,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,SPI_MISO,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP2,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,SYNC,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP3,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,testpoint,TRIG,TestPoint:TestPoint_Pad_D1.0mm,,0,1,30,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装1颗),TP4,Card identification,通用阻容/磁珠/测试点/安装孔，未纳入局部关键芯片快照，绝不按0元计
+io,transistor_mosfet,NX138AK,Package_TO_SOT_SMD:SOT-23,,0,8,240,not_in_partial_ic_snapshot,,,,,,旧快照未涵盖(实装8颗),"Q210,Q220,Q230,Q240,Q250,Q260...(共8颗)",Channels 0 to 3;Channels 4 to 7,transistor_mosfet 类器件未纳入局部关键芯片快照（整机核价时需补齐），绝不按0元计
+base,diode_tvs,"PMEG4050EP,115",,,8,0,0,removed_or_replaced_from_old_snapshot,,C96235,,,,已移除/替代(8->0颗),,,旧表边电源肖特基已被实装 PMEG6030ELP (C2908821) x8 替代
+base,ic,TPS2553DBVR,,,4,0,0,removed_or_replaced_from_old_snapshot,,C55266,,,,已移除/替代(4->0颗),,,旧表非锁死版已被实装锁死后缀 TPS2553DBVR-1 (C111738) x7 替代，不可将后缀等同
+base,ic,AP2112K-3.3TRG1,,,1,0,0,removed_or_replaced_from_old_snapshot,,C51118,,,,已移除/替代(1->0颗),,,实装 base/bom.csv 已取消 AP2112，AON3V3 与 SW3V3 改由两颗 TLV62569DBVT 供电
+base,ic,TPS3823-33DBVR,,,1,0,0,removed_or_replaced_from_old_snapshot,,C7719,,,,已移除/替代(1->0颗),,,旧表看门狗已被实装开漏型 TPS3828-33DBVR (C20032) x1 替代

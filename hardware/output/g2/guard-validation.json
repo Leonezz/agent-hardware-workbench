@@ -1,0 +1,114 @@
+{
+  "target": "EF2L15LG144B",
+  "default_FIT_POWER": 0,
+  "nominal_clock_Hz": 12000000,
+  "pins": {
+    "ports": 96,
+    "tri_state_pads": 21,
+    "clock_pin": 126,
+    "period_ns": 83.333
+  },
+  "simulation": [
+    {
+      "FIT_POWER": 0,
+      "test": "fault_matrix",
+      "clocks_per_ms": 12000,
+      "frames": 281,
+      "checks": 1731
+    },
+    {
+      "FIT_POWER": 1,
+      "test": "fault_matrix",
+      "clocks_per_ms": 12000,
+      "frames": 639,
+      "checks": 3765
+    },
+    {
+      "FIT_POWER": 1,
+      "test": "clock_smoke",
+      "clocks_per_ms": 12000,
+      "frames": 31,
+      "checks": 175
+    }
+  ],
+  "synthesis": [
+    {
+      "FIT_POWER": 0,
+      "generic_LUT4": 825,
+      "flip_flops": 586,
+      "literal_safe_zero_bits": 13
+    },
+    {
+      "FIT_POWER": 1,
+      "generic_LUT4": 1050,
+      "flip_flops": 623,
+      "literal_safe_zero_bits": 0
+    }
+  ],
+  "rtl_proofs": [
+    {
+      "FIT_POWER": 0,
+      "method": "combinational",
+      "assertions": 29,
+      "free_state_nonzero_witnesses": [
+        "permit_out"
+      ],
+      "extension_off_nonzero_witnesses": [
+        "enable3",
+        "permit_out",
+        "up"
+      ]
+    },
+    {
+      "FIT_POWER": 0,
+      "method": "induction",
+      "assertions": 103,
+      "induction_length": 2
+    },
+    {
+      "FIT_POWER": 1,
+      "method": "combinational",
+      "assertions": 28,
+      "free_state_nonzero_witnesses": [
+        "permit_out",
+        "export_main",
+        "export_aux",
+        "rx_kill",
+        "enable5"
+      ],
+      "extension_off_nonzero_witnesses": [
+        "enable3",
+        "permit_out",
+        "up",
+        "rx_kill",
+        "enable5"
+      ]
+    },
+    {
+      "FIT_POWER": 1,
+      "method": "induction",
+      "assertions": 102,
+      "induction_length": 2
+    }
+  ],
+  "versions": {
+    "iverilog": "Icarus Verilog version 13.0 (stable) (v13_0)",
+    "vvp": "Icarus Verilog runtime version 13.0 (stable) (v13_0)",
+    "yosys": "Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)"
+  },
+  "source_sha256": {
+    "guard_g2.v": "e461c6f2c2d0ed5d080c9374db297270136bad67126dffa0ef71d36b1983c7a1",
+    "test_guard_g2.sv": "1356e3028b4cdd8a4128da79fc097a3fdb449f2bc7a1dc3224c920e2a5f3a0db",
+    "verify_g2.py": "b106656d6e90b0d18534ca1653b0263e1defca183b3e455755d05f7166faa1b1",
+    "guard_g2.adc": "aec4fd0c4faa349d495603d9b9eb3d803c0539ff75bd71baa90593fe75fe8e66",
+    "guard_g2.sdc": "af7944fbda42806d1237cdf3c12afbbeeed0257e61ac55a2f5b54175a2c5b3a5",
+    "ef2_pins.csv": "a1cd4ab936568b76b9875c30dfe03eaf7b70119f5bf5a963b7b13cc4a8364685"
+  },
+  "scope": [
+    "Pin-level RTL simulation uses the indicated clocks per millisecond and 24 guard clocks per SCK.",
+    "Generic core synthesis and SAT use 12000 clocks/ms. The 21 pad tri-states are checked before synthesis.",
+    "PWR_FAULT_N denotes extension readiness. Tests distinguish loss of outgoing power from loss of the local or parent supply.",
+    "Free-state SAT witnesses establish satisfiability only. Induction uses two-state async2sync with unrestricted inputs.",
+    "No TD device mapping, placement, timing closure, bitstream, analog, metastability or board validation."
+  ]
+}

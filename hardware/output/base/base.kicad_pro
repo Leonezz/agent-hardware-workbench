@@ -1,0 +1,319 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.1,
+        "min_clearance": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_via_diameter": 0.35,
+        "min_via_annular_width": 0.1,
+        "min_through_hole_diameter": 0.15
+      },
+      "track_widths": [
+        0.0,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.35,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.35,
+          "drill": 0.15
+        },
+        {
+          "diameter": 0.4,
+          "drill": 0.2
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.2
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 4
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.1,
+        "via_diameter": 0.35,
+        "via_drill": 0.15,
+        "diff_pair_width": 0.14,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.1,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "diff_pair_width": 0.14,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0
+      },
+      {
+        "name": "Trunk",
+        "clearance": 0.1,
+        "track_width": 0.55,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.14,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.25,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Supply",
+        "pattern": "F_MAIN_3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "F_MAIN_5V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SW3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SW1V1"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "AON3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "FP3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "FP1V2"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SYS5"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "ID_3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "NIC_5V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "HUB_1V2"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "HUB_3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "NIC_1V0"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "NIC_3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "PD_3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "*_APWR"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "*_AUX"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "*_A_SEND"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "AON_IN"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "AON3V3_SW"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "SW3V3_SW"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "BUS20"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "ROOT20"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "*_MAIN"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "*_MP"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "PD_VBUS"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "FUSED20"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "PD_MOUT"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "LOCAL20"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "*_M_SRC"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "*_M_SEND"
+      },
+      {
+        "netclass": "Trunk",
+        "pattern": "SW5"
+      }
+    ]
+  },
+  "meta": {
+    "filename": "base.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "50b685d5-82d8-5889-b042-47b2c500233f",
+      "Root"
+    ],
+    [
+      "1b9915ff-c8d7-5e6f-9bcd-bdc475ea89c8",
+      "01  Power conversion"
+    ],
+    [
+      "7a002b0b-6b45-5958-8ea7-39951f39c664",
+      "02  Cold start and AON"
+    ],
+    [
+      "cd780aba-7b5b-59cd-aded-89f05922af3b",
+      "03  Parent selection"
+    ],
+    [
+      "57c8e7ee-ca00-50e7-bac0-f2efbb52fc13",
+      "04  Power grants"
+    ],
+    [
+      "c5a01cd8-8065-558a-8f91-1192eb235b66",
+      "05  Function slot"
+    ],
+    [
+      "8e5df63a-5c02-5bad-b693-f8b76cfe3f7c",
+      "06  Controller and recovery"
+    ],
+    [
+      "29464d66-da99-56a4-973f-946d1c7492bd",
+      "07  Guard startup"
+    ],
+    [
+      "d33c0ad0-3610-5b09-8700-fbf607074513",
+      "08  Hardware guard"
+    ],
+    [
+      "584283e5-d0ea-5291-8f31-5e97e48da3cf",
+      "09  Guard isolation"
+    ],
+    [
+      "6e528d44-b70f-5a2e-82c6-2191930df36b",
+      "10  Gigabit switch"
+    ],
+    [
+      "6b22d851-e948-5bdb-a3bd-a7572a19c41d",
+      "11  Stack interfaces"
+    ],
+    [
+      "5758dee3-63a3-5d0d-859a-6a5a1ac4d666",
+      "12  N   /   Data and meters"
+    ],
+    [
+      "06084b59-f161-5fdf-9352-c164cb99ddf7",
+      "13  N   /   Power and detect"
+    ],
+    [
+      "19860c1e-d46b-5e67-a375-b74ff874d3bc",
+      "14  E   /   Data and meters"
+    ],
+    [
+      "622b3922-e9d2-5563-90c3-0eeaa8bb8723",
+      "15  E   /   Power and detect"
+    ],
+    [
+      "9400f652-f747-54ee-9739-63ced9f80ce7",
+      "16  S   /   Data and meters"
+    ],
+    [
+      "195bd2bd-8cc0-5c8b-ae7f-dea5902731f3",
+      "17  S   /   Power and detect"
+    ],
+    [
+      "0262c221-ed19-536a-b526-19075395e31a",
+      "18  W   /   Data and meters"
+    ],
+    [
+      "eb764239-70c2-583a-b7d1-6bd58c6d05cb",
+      "19  W   /   Power and detect"
+    ]
+  ]
+}

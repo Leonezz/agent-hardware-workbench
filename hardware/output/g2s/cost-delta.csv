@@ -1,0 +1,27 @@
+group,action,refs,old_mpn,old_lcsc,old_qty,old_cny_each,old_cny,old_url,old_date,new_mpn,new_lcsc,new_qty,new_cny_each,new_cny,new_url,new_date,saving_cny
+arm,replace,U316,SN74HCS08PWR,C2868022,1,1.0276,1.0276,https://item.szlcsc.com/3072699.html,2026-12-29,SN74HCS11PWR,C4471174,1,1.14,1.14,https://item.szlcsc.com/5042242.html,2026-12-29,-0.1124
+arm,replace,U329,SN74HCS08PWR,C2868022,1,1.0276,1.0276,https://item.szlcsc.com/3072699.html,2026-12-29,SN74HCS74PWR,C2866652,1,1.2,1.2,https://item.szlcsc.com/3071329.html,2026-12-29,-0.1724
+array,remove,R152 R153 R155 R182 R183 R185 R212 R213 R215 R242 R243 R245,0402WGF1002TCE,C25744,12,0.0025,0.0300,https://item.szlcsc.com/26487.html,2026-12-29,,,0,,0,,,0.0300
+array,remove,R157 R158 R159 R160 R187 R188 R189 R190 R217 R218 R219 R220 R247 R248 R249 R250,0402WGF2202TCE,C25768,16,0.0025,0.0400,https://item.szlcsc.com/26511.html,2026-12-29,,,0,,0,,,0.0400
+array,add,RN3 RN5 RN7 RN9,,,0,,0,,,YC124-FR-0710KL,C136853,4,0.1007,0.4028,https://item.szlcsc.com/148169.html,2026-12-29,-0.4028
+array,add,RN4 RN6 RN8 RN10,,,0,,0,,,YC124-FR-0722KL,C728720,4,0.0494,0.1976,https://item.szlcsc.com/776035.html,2026-12-29,-0.1976
+dwell,replace,C326,0603B183K500NT,C501840,1,0.0155,0.0155,https://item.szlcsc.com/514599.html,2026-12-29,C2012C0G1H153JT000N,C445728,1,0.2532,0.2532,https://item.szlcsc.com/447330.html,2026-12-29,-0.2377
+dwell,remove,C461,0402B104K100NT,C880295,1,0.0059,0.0059,https://item.szlcsc.com/942849.html,2026-12-29,,,0,,0,,,0.0059
+dwell,replace,R391,0402WGF4703TCE,C25790,1,0.0036,0.0036,https://item.szlcsc.com/26533.html,2026-12-29,0402WGF1003TCE,C25741,1,0.0027,0.0027,https://item.szlcsc.com/26484.html,2026-12-29,0.0009
+dwell,remove,R438 R485 R1232,0402WGF4703TCE,C25790,3,0.0036,0.0108,https://item.szlcsc.com/26533.html,2026-12-29,,,0,,0,,,0.0108
+dwell,replace,U356,TPS3808G33DBVR,C43698,1,2.9,2.9,https://item.szlcsc.com/44691.html,2026-12-29,TPS3808G30DBVR,C189211,1,3.09,3.09,https://item.szlcsc.com/200619.html,2026-12-29,-0.19
+dwell,replace,U367 U378,TPS3808G33DBVR,C43698,2,2.9,5.8,https://item.szlcsc.com/44691.html,2026-12-29,SN74HCS74PWR,C2866652,2,1.2,2.4,https://item.szlcsc.com/3071329.html,2026-12-29,3.4
+dwell,remove,U389,TPS3808G33DBVR,C43698,1,2.9,2.9,https://item.szlcsc.com/44691.html,2026-12-29,,,0,,0,,,2.9
+host,remove,C551,0402B104K100NT,C880295,1,0.0059,0.0059,https://item.szlcsc.com/942849.html,2026-12-29,,,0,,0,,,0.0059
+host,replace,U550,SN74LVC1G17DBVR,C7836,1,0.460678,0.460678,https://item.szlcsc.com/8313.html,2026-12-29,SN74LVC2G17DBVR,C10429,1,0.499,0.499,https://item.szlcsc.com/10972.html,2026-12-29,-0.038322
+host,remove,U551,SN74LVC1G17DBVR,C7836,1,0.460678,0.460678,https://item.szlcsc.com/8313.html,2026-12-29,,,0,,0,,,0.460678
+inputs,remove,C416 C462,0402B104K100NT,C880295,2,0.0059,0.0118,https://item.szlcsc.com/942849.html,2026-12-29,,,0,,0,,,0.0118
+inputs,replace,R382 R429 R476 R1223,0402WGF6802TCE,C36871,4,0.0036,0.0144,https://item.szlcsc.com/37849.html,2026-12-29,0402WGF4702TCE,C25792,4,0.0044,0.0176,https://item.szlcsc.com/26535.html,2026-12-29,-0.0032
+inputs,replace,U340,SN74HCS32PWR,C5211450,1,1.2829,1.2829,https://item.szlcsc.com/5906536.html,2026-12-29,"74HC132PW,118",C8135,1,0.6856,0.6856,https://item.szlcsc.com/8618.html,2026-12-29,0.5973
+inputs,replace,U357 U379,SN74LVC2G17DBVR,C10429,2,0.499,0.998,https://item.szlcsc.com/10972.html,2026-12-29,SN74LV14APWR,C7780,2,0.4363,0.8726,https://item.szlcsc.com/8257.html,2026-12-29,0.1254
+inputs,remove,U368 U390,SN74LVC2G17DBVR,C10429,2,0.499,0.998,https://item.szlcsc.com/10972.html,2026-12-29,,,0,,0,,,0.998
+spst,remove,C1001,0402B104K100NT,C880295,1,0.0059,0.0059,https://item.szlcsc.com/942849.html,2026-12-29,,,0,,0,,,0.0059
+spst,remove,U1001,TMUX1511PWR,C2866750,1,2.15,2.15,https://item.szlcsc.com/3071427.html,2026-12-29,,,0,,0,,,2.15
+wet,remove,C331 C483,0402B104K100NT,C880295,2,0.0059,0.0118,https://item.szlcsc.com/942849.html,2026-12-29,,,0,,0,,,0.0118
+wet,replace,U310 U400,TLV9032DSGR,C3658839,2,11.3,22.6,https://item.szlcsc.com/4226636.html,2026-12-29,TLV9034PWR,C3658293,2,5.29,10.58,https://item.szlcsc.com/4226090.html,2026-12-29,12.02
+wet,remove,U311 U401,TLV9032DSGR,C3658839,2,11.3,22.6,https://item.szlcsc.com/4226636.html,2026-12-29,,,0,,0,,,22.6

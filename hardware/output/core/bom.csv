@@ -1,0 +1,209 @@
+ref,value,footprint,lcsc,sheet,fitted,fit_core,fit_io,source,notes
+H1,M2.5,G1:M25,,Assembly,1,1,0,,
+H2,M2.5,G1:M25,,Assembly,1,1,0,,
+H3,M2.5,G1:M25,,Assembly,1,1,0,,
+H4,M2.5,G1:M25,,Assembly,1,1,0,,
+J8,JR28,G1:JR28_B,,Mezzanine,1,1,0,,Fit F24 for IO or JR28 for Core. Through-hole. Stack clear height 12 mm. Confirm mating pair and key before release.
+J1,ZDX-CFLS242JS05,G1:ZDX-CFLS242JS05,,UPLINK,1,1,0,https://szzhaodaxin.com/assets/addons/cms/downloads2/ZDX-CFLS242JS05.pdf,"HOST. Self-powered UFP, 5 Gb/s, VBUS sense only. HOLD fabrication. Confirm supplier continuity and orientation against the sample. Drawing labels A10/A11 inconsistently. USB Type-C receptacle A10=RX2-, A11=RX2+."
+D5,TPD4E02B04DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf,"Route 1-10, 2-9, 4-7 and 5-6 as short straight tracks. NC pads have no internal link."
+D6,TPD4E02B04DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf,"Route 1-10, 2-9, 4-7 and 5-6 as short straight tracks. NC pads have no internal link."
+D7,TPD4E05U06DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf,"Route 1-10, 2-9, 4-7 and 5-6 as short straight tracks. NC pads have no internal link."
+D8,TPD1E10B06DYAR,Diode_SMD:D_SOD-523,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf,
+R1,5.1k 1%,Resistor_SMD:R_0402_1005Metric,,UPLINK,1,1,0,,
+R2,5.1k 1%,Resistor_SMD:R_0402_1005Metric,,UPLINK,1,1,0,,
+C1,100n 16V,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+R3,100k,Resistor_SMD:R_0402_1005Metric,,UPLINK,1,1,0,,
+U5,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/tps3700.pdf,"Open drains wired together. 400 mV rising input threshold, 5.5 mV typical hysteresis."
+R4,90.9k 0.1%,Resistor_SMD:R_0603_1608Metric,,UPLINK,1,1,0,,
+R5,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,UPLINK,1,1,0,,
+R6,130k 0.1%,Resistor_SMD:R_0603_1608Metric,,UPLINK,1,1,0,,
+R7,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,UPLINK,1,1,0,,
+R8,4.7k,Resistor_SMD:R_0402_1005Metric,,UPLINK,1,1,0,,
+C2,100n 10V,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+R9,100k,Resistor_SMD:R_0402_1005Metric,,UPLINK,1,1,0,,
+U6,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,UPLINK,1,1,0,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,Noninverting Schmitt input. Ioff isolates the source when VCC is absent.
+C3,100n 10V,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+C4,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+C5,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+C6,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+C7,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,UPLINK,1,1,0,,
+U1,CH634X,G1:CH634X_QFN68_EP5.6,C48985831,USB HUB,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/b65412d087152bea9fc7d3ccccc3b5bf.pdf?productCode=C48985831,"Self-powered mode 1. PDHUB# open, SMBDAT=EXCH#=0. P1 becomes UFP, P3=NIC, P4=MCU. HOLD fabrication pending stencil, thermal via and EP review against WCH p28 and assembly process."
+R21,0R,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+R22,0R,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+R23,10k,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+R24,10k,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+R25,10k,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+R26,47k,Resistor_SMD:R_0402_1005Metric,,USB HUB,1,1,0,,
+Y1,SX32Y024000BC1T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,C271629,USB HUB,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/17defdf15a8146c0da35e5407ee37301.pdf?productCode=C271629,"24 MHz, CL=12 pF. 20 pF pair assumes 2 pF stray, tune with assembled board."
+C21,20p C0G,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+C22,20p C0G,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+L1,FNR3015S2R2NT,Inductor_SMD:L_Changjiang_FNR3015S,,USB HUB,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/a0b12ba9dfe6b9e66b6bb852b7c71c03.pdf?productCode=C167747#page=5,Place pad 1 at VSW and minimize SW copper. 2.2 uH. HOLD procurement until suffix is confirmed. Manufacturer table p5 specifies 2R2NT at +/-30 percent. The distributor labels its linked item 2R2MT.
+C23,10u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB HUB,1,1,0,,
+C24,10u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB HUB,1,1,0,,
+C25,10u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,USB HUB,1,1,0,,
+C26,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,USB HUB,1,1,0,,
+C27,10u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB HUB,1,1,0,,
+C28,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+C29,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 3
+C30,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 12
+C31,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 17
+C32,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 22
+C33,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 43
+C34,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 52
+C35,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 57
+C36,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,U1 pin 66
+C37,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+C38,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+U4,TS3USB221ARSER,Package_DFN_QFN:Texas_UQFN-10_1.5x2mm_P0.5mm,,USB HUB,1,1,0,https://www.ti.com/lit/ds/symlink/ts3usb221a.pdf,P4 port power gates data only. S=0 selects JR28. The base MCU stays locally powered.
+C39,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB HUB,1,1,0,,
+U3,TPS2552DBVR,Package_TO_SOT_SMD:SOT-23-6,,USB ETHERNET,1,1,0,https://www.ti.com/lit/ds/symlink/tps2552.pdf,P3 power. nFAULT reports to OVCUR3#. 49.9k sets 520 mA typical. Verify startup inrush.
+R41,10k,Resistor_SMD:R_0402_1005Metric,,USB ETHERNET,1,1,0,,
+R42,47k,Resistor_SMD:R_0402_1005Metric,,USB ETHERNET,1,1,0,,
+R43,49.9k 1%,Resistor_SMD:R_0402_1005Metric,,USB ETHERNET,1,1,0,,
+C41,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+C42,4.7u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,
+U2,RTL8153B-VB-CG,Package_DFN_QFN:QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm,C2802072,USB ETHERNET,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/1414a638ec61e4d403fce56e2a47830a.pdf?productCode=C2802072,Internal SWR and 3.3 V LDO for NIC only. DVDD10_UPS isolated. No EEPROM. HOLD release until unique MAC and Realtek OTP defaults are verified.
+C43,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+C44,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+R44,10k,Resistor_SMD:R_0402_1005Metric,,USB ETHERNET,1,1,0,,
+R45,2.49k 1%,Resistor_SMD:R_0402_1005Metric,,USB ETHERNET,1,1,0,,
+L2,FNR3015S2R2NT,Inductor_SMD:L_Changjiang_FNR3015S,,USB ETHERNET,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/a0b12ba9dfe6b9e66b6bb852b7c71c03.pdf?productCode=C167747#page=5,Keep the loop from pin 28 to pad 1 short. Filtered side feeds 1 V. 2.2 uH. HOLD procurement until suffix is confirmed. Manufacturer table p5 specifies 2R2NT at +/-30 percent. The distributor labels its linked item 2R2MT.
+C45,4.7u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,
+C46,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+C47,10u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,U2 pin 21
+C48,10u 10V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,U2 pin 27
+C49,4.7u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,U2 pin 26
+C50,4.7u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,U2 pin 20
+C51,1u 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,,USB ETHERNET,1,1,0,,U2 pin 22
+C52,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 3
+C53,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 8
+C54,1u 6.3V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 11
+C55,1u 6.3V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 14
+C56,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 19
+C57,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 20
+C58,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 21
+C59,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 22
+C60,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 23
+C61,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 26
+C62,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 27
+C63,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 33
+C64,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 34
+C65,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 37
+C66,100n 10V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 39
+C67,1u 6.3V,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,U2 pin 40
+Y2,7M25000024,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,C331587,USB ETHERNET,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/e2a2de667410ebc7685c5f6604e864f1.pdf?productCode=C331587,"25 MHz, CL=16 pF. 27 pF pair assumes 2.5 pF stray, tune after measuring frequency."
+C68,27p C0G,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+C69,27p C0G,Capacitor_SMD:C_0402_1005Metric,,USB ETHERNET,1,1,0,,
+TP1,NIC_ENSWR,TestPoint:TestPoint_Pad_D1.0mm,,USB ETHERNET,1,1,0,,
+TP2,NIC_EESK,TestPoint:TestPoint_Pad_D1.0mm,,USB ETHERNET,1,1,0,,
+TP3,NIC_EECS,TestPoint:TestPoint_Pad_D1.0mm,,USB ETHERNET,1,1,0,,
+C71,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,GIGABIT MDI,1,1,0,,
+R71,75R 1%,Resistor_SMD:R_0603_1608Metric,,GIGABIT MDI,1,1,0,,
+C72,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,GIGABIT MDI,1,1,0,,
+R72,75R 1%,Resistor_SMD:R_0603_1608Metric,,GIGABIT MDI,1,1,0,,
+C73,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,GIGABIT MDI,1,1,0,,
+R73,75R 1%,Resistor_SMD:R_0603_1608Metric,,GIGABIT MDI,1,1,0,,
+C74,10n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,GIGABIT MDI,1,1,0,,
+R74,75R 1%,Resistor_SMD:R_0603_1608Metric,,GIGABIT MDI,1,1,0,,
+T1,H2424-R,G1:H2424-R,C4154993,GIGABIT MDI,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/5dc09d0914f0c190c7f0f93f8efaf8a8.pdf?productCode=C4154993,"P4 cable side on JR28. Pin order CT,+,- on each winding. Internal link to second transformer. Grounds are shared across the mezzanine, no system galvanic isolation claim."
+C75,1n 2kV,Capacitor_SMD:C_1812_4532Metric,,GIGABIT MDI,1,1,0,,Common-mode termination to PCB ground. Validate return current and EMI on the complete stack.
+J2,ZDX-CFLS242JS05,G1:ZDX-CFLS242JS05,,PD SINK,1,1,0,https://szzhaodaxin.com/assets/addons/cms/downloads2/ZDX-CFLS242JS05.pdf,"POWER. CC and VBUS only. Drawing specifies 5 A. Verify continuous 20 V / 3 A operation. HOLD fabrication. Confirm supplier continuity and orientation against the sample. Drawing labels A10/A11 inconsistently. USB Type-C receptacle A10=RX2-, A11=RX2+."
+D9,ESDA25W,Package_TO_SOT_SMD:SOT-323_SC-70,,PD SINK,1,1,0,https://www.st.com/resource/en/datasheet/esdaxxxwx.pdf,CC1 and CC2 protection per STUSB4500 Fig 9.
+D10,TVS2200DRVR,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,,PD SINK,1,1,0,https://www.ti.com/lit/ds/symlink/tvs2200.pdf,"22 V VRWM. HOLD surge qualification. Clamp can reach 28.4 V at 40 A, above 28 V absolute maximum of downstream ICs. Measure at their pins for the required cable and stress envelope."
+D11,PMEG4010CEH,Diode_SMD:D_SOD-123F,,PD SINK,1,1,0,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEH.pdf,40 V Schottky. Isolate the STUSB4500 local hold-up during source discharge.
+U7,STUSB4500QTR,Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,C2678061,PD SINK,1,1,0,https://www.st.com/resource/en/datasheet/stusb4500.pdf,"0x28. HOLD until NVM programmed and read back. Two sink PDOs, 5 V / 0.5 A and 20 V / 3 A (V2=400, I1=1, I2=11). POWER_ONLY_ABOVE_5V=1, POWER_OK_CFG=10b, REQ_SRC_CURRENT=0. Keep discharge enabled. Factory profile is unsuitable. Verify ST Fig 12 land/stencil before fab. VDD only. Apply 5 V at J2 before driving the fixture I2C bus. An unpowered U7 holds SCL/SDA low."
+C81,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,,PD SINK,1,1,0,,
+C82,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,PD SINK,1,1,0,,
+C83,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,PD SINK,1,1,0,,
+C84,1u 10V X7R,Capacitor_SMD:C_0603_1608Metric,,PD SINK,1,1,0,,Local reserve for the PD logic pull-ups.
+R81,10k,Resistor_SMD:R_0402_1005Metric,,PD SINK,1,1,0,,
+R82,22k,Resistor_SMD:R_0402_1005Metric,,PD SINK,1,1,0,,
+R83,22k,Resistor_SMD:R_0402_1005Metric,,PD SINK,1,1,0,,
+R84,22k,Resistor_SMD:R_0402_1005Metric,,PD SINK,1,1,0,,
+R85,1k 1W pulse,Resistor_SMD:R_2512_6332Metric,,PD SINK,1,1,0,,"Receptacle voltage sense and discharge. Approx 20 mA at 20 V, keep below 50 mA."
+R86,1k 1W pulse,Resistor_SMD:R_2512_6332Metric,,PD SINK,1,1,0,,System-side discharge. Check full-stack decay for hard reset and PD detach.
+TP10,GND,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP11,AON3V3,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP12,SYS_SCL,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP13,SYS_SDA,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP14,ST_RESET,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP15,ST_ALERT_N,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+TP16,PD_3V3,TestPoint:TestPoint_Pad_D1.0mm,,PD SINK,1,1,0,,
+U8,TPS7B6933QDBVRQ1,Package_TO_SOT_SMD:SOT-23-5,,PD SINK,1,1,0,https://www.ti.com/lit/ds/symlink/tps7b69-q1.pdf,Independent 3.3 V for PD logic. Upstream of eFuse. Do not feed AON.
+C85,220n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,PD SINK,1,1,0,,
+C86,10u 10V X5R,Capacitor_SMD:C_0805_2012Metric,,PD SINK,1,1,0,,Ensure >=2.2 uF effective over bias and temperature.
+U9,TPS3700DDCR,Package_TO_SOT_SMD:TSOT-23-6,,PD SINK,1,1,0,https://www.ti.com/lit/ds/symlink/tps3700.pdf,"Open drains wired together. 400 mV rising input threshold, 5.5 mV typical hysteresis."
+R87,442k 0.1%,Resistor_SMD:R_0603_1608Metric,,PD SINK,1,1,0,,
+R88,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,PD SINK,1,1,0,,
+R89,536k 0.1%,Resistor_SMD:R_0603_1608Metric,,PD SINK,1,1,0,,
+R90,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,PD SINK,1,1,0,,
+R91,4.7k,Resistor_SMD:R_0402_1005Metric,,PD SINK,1,1,0,,
+C87,100n 10V,Capacitor_SMD:C_0402_1005Metric,,PD SINK,1,1,0,,
+U10,LS2406ERQ23,G1:LS2406ERQ23,C5355481,ROOT PROTECTION,1,1,0,https://www.littelfuse.com/assetdocs/littelfuse-protection-ic-ls2406erq23-datasheet?assetguid=9243fffc-f882-4c2c-9691-22b03ef6767c,"Back-to-back switch. 2.68 A, 21.84 V and 16.7 ms are nominal only. HOLD for thermal, trip, controlled turn-on and inrush tests. Recheck the 36 W G1 budget at low line and minimum trip current. No auxiliary loads on unprotected MOUT. Land pattern per p14."
+R101,1k,Resistor_SMD:R_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+R102,47k,Resistor_SMD:R_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+R103,10k,Resistor_SMD:R_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+R104,5.23k 0.1%,Resistor_SMD:R_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+R105,5.23k 0.1%,Resistor_SMD:R_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+R106,182k 1%,Resistor_SMD:R_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+C101,100n 16V X7R,Capacitor_SMD:C_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+C102,6.8u 50V X7R,Capacitor_SMD:C_1210_3225Metric,,ROOT PROTECTION,1,1,0,,HOLD selection. Verify >=4.7 uF effective at 20 V and total VBUS <=10 uF at attach.
+C103,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+C104,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+C105,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+C106,10u 50V X7R,Capacitor_SMD:C_1210_3225Metric,,ROOT PROTECTION,1,1,0,,Verify >=4.7 uF effective at operating voltage.
+D12,STPS340U,Diode_SMD:D_SMB,,ROOT PROTECTION,1,1,0,https://www.st.com/resource/en/datasheet/stps340.pdf,40 V Schottky. Clamp negative OUT transients at cutoff. Short return to power ground.
+R107,10k 0.25W,Resistor_SMD:R_1206_3216Metric,,ROOT PROTECTION,1,1,0,,Passive bleeder even with no PD supply. Not an instantaneous discharge.
+U11,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,,ROOT PROTECTION,1,1,0,https://www.ti.com/lit/ds/symlink/tps3808.pdf,CT open for nominal 20 ms release delay. 3.07 V falling threshold on independent rail.
+R108,10k,Resistor_SMD:R_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+C107,100n 10V,Capacitor_SMD:C_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+U12,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,,ROOT PROTECTION,1,1,0,https://www.ti.com/lit/ds/symlink/tps3808.pdf,"CT open for nominal 20 ms release delay. Monitor ROOT20 on the load side of the shunt, approx. 17.9 V falling threshold."
+R109,10k,Resistor_SMD:R_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+C108,100n 10V,Capacitor_SMD:C_0402_1005Metric,,ROOT PROTECTION,1,1,0,,
+R110,432k 0.1%,Resistor_SMD:R_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+R111,10k 0.1%,Resistor_SMD:R_0603_1608Metric,,ROOT PROTECTION,1,1,0,,
+TP20,PD_VBUS,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+TP21,FUSED20,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+TP22,ROOT20,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+TP23,PD_WINDOW,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+TP24,FUSE_FLT_N,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+TP25,ROOT_STABLE,TestPoint:TestPoint_Pad_D1.0mm,,ROOT PROTECTION,1,1,0,,
+SW1,TS-1103S-C-K,G1:TS-1103S-C-K,C2940638,START AND STOP,1,1,0,https://datasheet.lcsc.com/datasheet/pdf/951dfb9e3f970d388791a7fd4622da3e.pdf?productCode=C2940638,"Operational stop without safety certification. HOLD until 1-2 continuity, actuator tolerances and mechanical overtravel limit are checked with production samples."
+R121,1k,Resistor_SMD:R_0603_1608Metric,,START AND STOP,1,1,0,,
+R122,10k,Resistor_SMD:R_0402_1005Metric,,START AND STOP,1,1,0,,
+U13,SN74HCS02PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,START AND STOP,1,1,0,https://www.ti.com/lit/ds/symlink/sn74hcs02.pdf,"PD_OK is push-pull, independent of SYS5/AON. Requires run latch and stable load-side voltage."
+C121,100n 10V,Capacitor_SMD:C_0402_1005Metric,,START AND STOP,1,1,0,,
+U14,SN74HCS08PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,START AND STOP,1,1,0,https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf,"Any stop, input window loss, contract loss or eFuse fault asynchronously clears RUN."
+C122,100n 10V,Capacitor_SMD:C_0402_1005Metric,,START AND STOP,1,1,0,,
+U15,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,START AND STOP,1,1,0,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,"One start per PD_3V3 POR. After start, releasing STOP or clearing an eFuse fault cannot re-enable ROOT20. Cycle POWER until PD_3V3 drops through POR to re-arm."
+C123,100n 10V,Capacitor_SMD:C_0402_1005Metric,,START AND STOP,1,1,0,,
+R123,47k,Resistor_SMD:R_0402_1005Metric,,START AND STOP,1,1,0,,
+C124,100n 10V X7R,Capacitor_SMD:C_0402_1005Metric,,START AND STOP,1,1,0,,
+R124,1k,Resistor_SMD:R_0402_1005Metric,,START AND STOP,1,1,0,,"JR28.27, independent 3.3 V domain. Mate with Ioff input and base 100k pull-down."
+U16,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,,START AND STOP,1,1,0,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,Noninverting Schmitt input. Ioff isolates the source when VCC is absent.
+C125,100n 10V,Capacitor_SMD:C_0402_1005Metric,,START AND STOP,1,1,0,,
+R125,100k,Resistor_SMD:R_0402_1005Metric,,START AND STOP,1,1,0,,
+R126,100k,Resistor_SMD:R_0402_1005Metric,,START AND STOP,1,1,0,,
+R127,0R,Resistor_SMD:R_0603_1608Metric,,START AND STOP,1,1,0,,Root-card identification strap. Pull-up belongs on base.
+TP30,PD_CONTRACT,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+TP31,QUALIFIED,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+TP32,START_ONCE,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+TP33,RUN_LATCH,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+TP34,PD_OK,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+TP35,STOP_OK,TestPoint:TestPoint_Pad_D1.0mm,,START AND STOP,1,1,0,,
+R140,WSK2512R0100DEA,Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,C1517461,ROOT METER,1,1,0,https://www.vishay.com/docs/30108/wsk2512.pdf,10 mOhm 0.5% 1 W four-terminal. Positive supply current flows from eFuse pad 1 to ROOT20 pad 4.
+U17,INA226AIDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,C49851,ROOT METER,1,1,0,https://www.ti.com/lit/ds/symlink/ina226.pdf,"Fitted. 7-bit address 0x40. IN+ upstream. CAL=0x1400, 100 uA/LSB, 2.5 mW/LSB. Bus voltage at ROOT20. Excludes the pre-eFuse controller and interlock load."
+R141,4.7R 1%,Resistor_SMD:R_0402_1005Metric,,ROOT METER,1,1,0,,
+R142,4.7R 1%,Resistor_SMD:R_0402_1005Metric,,ROOT METER,1,1,0,,
+C141,100n 50V X7R,Capacitor_SMD:C_0603_1608Metric,,ROOT METER,1,1,0,,Place at IN+ and IN-. Route Kelvin pair away from the VSW and REGOUT nodes.
+C142,100n 10V,Capacitor_SMD:C_0402_1005Metric,,ROOT METER,1,1,0,,
+U18,PCA9536DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,STATUS,1,1,0,https://www.ti.com/lit/ds/symlink/pca9536.pdf,7-bit 0x41. Active low N/E/S/W in bits 0/1/2/3. Set output register 1 to 0x0F before writing 0x00 to configuration register 3. Direction and fault indication assigned by base firmware.
+C151,100n 10V,Capacitor_SMD:C_0402_1005Metric,,STATUS,1,1,0,,
+D1,APT1608SGC,LED_SMD:LED_0603_1608Metric,,STATUS,1,1,0,https://www.kingbrightusa.com/images/catalog/SPEC/APT1608SGC.pdf,"Green top emitter, N light pipe. Height 0.75 +/-0.10 mm. Verify brightness and optical crosstalk."
+R151,680R 1%,Resistor_SMD:R_0603_1608Metric,,STATUS,1,1,0,,
+D2,APT1608SGC,LED_SMD:LED_0603_1608Metric,,STATUS,1,1,0,https://www.kingbrightusa.com/images/catalog/SPEC/APT1608SGC.pdf,"Green top emitter, E light pipe. Height 0.75 +/-0.10 mm. Verify brightness and optical crosstalk."
+R152,680R 1%,Resistor_SMD:R_0603_1608Metric,,STATUS,1,1,0,,
+D3,APT1608SGC,LED_SMD:LED_0603_1608Metric,,STATUS,1,1,0,https://www.kingbrightusa.com/images/catalog/SPEC/APT1608SGC.pdf,"Green top emitter, S light pipe. Height 0.75 +/-0.10 mm. Verify brightness and optical crosstalk."
+R153,680R 1%,Resistor_SMD:R_0603_1608Metric,,STATUS,1,1,0,,
+D4,APT1608SGC,LED_SMD:LED_0603_1608Metric,,STATUS,1,1,0,https://www.kingbrightusa.com/images/catalog/SPEC/APT1608SGC.pdf,"Green top emitter, W light pipe. Height 0.75 +/-0.10 mm. Verify brightness and optical crosstalk."
+R154,680R 1%,Resistor_SMD:R_0603_1608Metric,,STATUS,1,1,0,,

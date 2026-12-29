@@ -1,0 +1,1093 @@
+{
+  "assumptions": {
+    "temperature_c": 20,
+    "rho_ohm_mm2_per_m": 0.01724,
+    "outside_mm": 0.035,
+    "inside_mm": 0.0152,
+    "board_mm": 1.6,
+    "plating_mm": 0.018,
+    "typical_bus_input_ohm": 830000,
+    "bus_input_reference": "https://www.ti.com/lit/ds/symlink/ina226.pdf"
+  },
+  "scope": "DC centreline resistor network. Ideal pads and PTH connector lands. Each occupied via interval uses its own depth. Equal foil spacing unless supplied. KCL includes parallel tracks. Shared steps locate the voltage changes along one minimum-resistance pickup route. Contact coordinates are via centres or trace exits. Positive axial offset points inward. Positive current is outward at E28 and inward at the Core. Each load case uses one connector contact and ideal open-circuit INA inputs. The separate VBUS estimate assumes a 100 ohm filter and nominal voltage. Excludes pad spreading, solder, temperature rise, other tap currents, tolerances, transient coupling and ADC errors. Independent routing does not qualify measurement accuracy. These are estimates, not calibration corrections.",
+  "boards": {
+    "base": {
+      "pcb_sha256": "563e2e7e95c5350a133670da304431c8ee46c12c82ec5277e8a85969f794aaa3",
+      "copper_depths_mm": {
+        "F.Cu": 0.0,
+        "In1.Cu": 0.177778,
+        "In2.Cu": 0.355556,
+        "In3.Cu": 0.533333,
+        "In4.Cu": 0.711111,
+        "In5.Cu": 0.888889,
+        "In6.Cu": 1.066667,
+        "In7.Cu": 1.244444,
+        "In8.Cu": 1.422222,
+        "B.Cu": 1.6
+      },
+      "depth_source": "even_spacing",
+      "shared_load": [],
+      "shared_bus": [],
+      "channels": [
+        {
+          "channel": "N_MAIN",
+          "shunt": "R349",
+          "nominal_mohm": 20,
+          "monitor": "U700",
+          "positive": {
+            "net": "N_MP",
+            "from_shunt": "R349.1",
+            "to_filter": "R700.1",
+            "pre_filter": {
+              "track_mm": 8.4083,
+              "vias": 1,
+              "path_mohm": 31.00242
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                31.55,
+                17.5
+              ],
+              "at_mm": [
+                31.55,
+                17.5
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "N_MAIN_KP",
+            "to_input": "U700.10",
+            "post_filter": {
+              "track_mm": 4.6098,
+              "vias": 0,
+              "path_mohm": 22.70655
+            },
+            "load": {
+              "export": {
+                "terminal": "D306.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "D305.2",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "N_MAIN",
+            "from_shunt": "R349.2",
+            "to_filter": "R701.1",
+            "pre_filter": {
+              "track_mm": 6.8776,
+              "vias": 1,
+              "path_mohm": 25.80235
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                34.85,
+                17.5
+              ],
+              "at_mm": [
+                35.7,
+                17.65
+              ],
+              "offset_toward_other_pad_mm": -0.85
+            },
+            "filtered_net": "N_MAIN_KN",
+            "to_input": "U700.9",
+            "post_filter": {
+              "track_mm": 9.8033,
+              "vias": 2,
+              "path_mohm": 74.96911
+            },
+            "load": [
+              {
+                "terminal": "J1.16",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              {
+                "terminal": "J1.17",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J1.16",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "export",
+              "connector": "J1.17",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J1.16",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J1.17",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R702.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 20000,
+            "input_ua": 24.0935,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "N_AUX",
+          "shunt": "R350",
+          "nominal_mohm": 20,
+          "monitor": "U701",
+          "positive": {
+            "net": "N_APWR",
+            "from_shunt": "R350.1",
+            "to_filter": "R703.1",
+            "pre_filter": {
+              "track_mm": 15.7374,
+              "vias": 1,
+              "path_mohm": 55.89948
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                27.95,
+                9.0
+              ],
+              "at_mm": [
+                27.35,
+                9.7
+              ],
+              "offset_toward_other_pad_mm": -0.6
+            },
+            "filtered_net": "N_AUX_KP",
+            "to_input": "U701.10",
+            "post_filter": {
+              "track_mm": 1.3,
+              "vias": 0,
+              "path_mohm": 6.40343
+            },
+            "load": {
+              "export": {
+                "terminal": "D308.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "U334.5",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "N_AUX",
+            "from_shunt": "R350.2",
+            "to_filter": "R704.1",
+            "pre_filter": {
+              "track_mm": 15.7462,
+              "vias": 2,
+              "path_mohm": 110.90154
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                31.25,
+                9.0
+              ],
+              "at_mm": [
+                31.25,
+                9.0
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "N_AUX_KN",
+            "to_input": "U701.9",
+            "post_filter": {
+              "track_mm": 3.6663,
+              "vias": 0,
+              "path_mohm": 18.05912
+            },
+            "load": [
+              {
+                "terminal": "J1.19",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J1.19",
+              "load_ma": 400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J1.19",
+              "load_ma": -400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R705.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 5000,
+            "input_ua": 6.0234,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "E_MAIN",
+          "shunt": "R381",
+          "nominal_mohm": 20,
+          "monitor": "U710",
+          "positive": {
+            "net": "E_MP",
+            "from_shunt": "R381.1",
+            "to_filter": "R710.1",
+            "pre_filter": {
+              "track_mm": 20.0554,
+              "vias": 1,
+              "path_mohm": 70.56798
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                88.5,
+                31.55
+              ],
+              "at_mm": [
+                88.05,
+                31.7
+              ],
+              "offset_toward_other_pad_mm": 0.15
+            },
+            "filtered_net": "E_MAIN_KP",
+            "to_input": "U710.10",
+            "post_filter": {
+              "track_mm": 7.3841,
+              "vias": 2,
+              "path_mohm": 66.50683
+            },
+            "load": {
+              "export": {
+                "terminal": "D313.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "D312.2",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "E_MAIN",
+            "from_shunt": "R381.2",
+            "to_filter": "R711.1",
+            "pre_filter": {
+              "track_mm": 18.9608,
+              "vias": 1,
+              "path_mohm": 77.42184
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                88.5,
+                34.85
+              ],
+              "at_mm": [
+                87.7,
+                35.7
+              ],
+              "offset_toward_other_pad_mm": -0.85
+            },
+            "filtered_net": "E_MAIN_KN",
+            "to_input": "U710.9",
+            "post_filter": {
+              "track_mm": 8.5962,
+              "vias": 2,
+              "path_mohm": 48.84629
+            },
+            "load": [
+              {
+                "terminal": "J2.16",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              {
+                "terminal": "J2.17",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J2.16",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "export",
+              "connector": "J2.17",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J2.16",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J2.17",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R712.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 20000,
+            "input_ua": 24.0935,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "E_AUX",
+          "shunt": "R382",
+          "nominal_mohm": 20,
+          "monitor": "U711",
+          "positive": {
+            "net": "E_APWR",
+            "from_shunt": "R382.1",
+            "to_filter": "R713.1",
+            "pre_filter": {
+              "track_mm": 13.0847,
+              "vias": 1,
+              "path_mohm": 46.88817
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                97.0,
+                27.95
+              ],
+              "at_mm": [
+                96.4,
+                27.55
+              ],
+              "offset_toward_other_pad_mm": -0.4
+            },
+            "filtered_net": "E_AUX_KP",
+            "to_input": "U711.10",
+            "post_filter": {
+              "track_mm": 10.787,
+              "vias": 0,
+              "path_mohm": 53.13371
+            },
+            "load": {
+              "export": {
+                "terminal": "D315.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "U339.5",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "E_AUX",
+            "from_shunt": "R382.2",
+            "to_filter": "R714.1",
+            "pre_filter": {
+              "track_mm": 21.7097,
+              "vias": 2,
+              "path_mohm": 168.5001
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                97.0,
+                31.25
+              ],
+              "at_mm": [
+                97.0,
+                31.25
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "E_AUX_KN",
+            "to_input": "U711.9",
+            "post_filter": {
+              "track_mm": 2.1349,
+              "vias": 0,
+              "path_mohm": 10.51603
+            },
+            "load": [
+              {
+                "terminal": "J2.19",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J2.19",
+              "load_ma": 400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J2.19",
+              "load_ma": -400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R715.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 5000,
+            "input_ua": 6.0234,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "S_MAIN",
+          "shunt": "R413",
+          "nominal_mohm": 20,
+          "monitor": "U720",
+          "positive": {
+            "net": "S_MP",
+            "from_shunt": "R413.1",
+            "to_filter": "R720.1",
+            "pre_filter": {
+              "track_mm": 17.8149,
+              "vias": 2,
+              "path_mohm": 94.89526
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                78.05,
+                94.9
+              ],
+              "at_mm": [
+                78.05,
+                94.9
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "S_MAIN_KP",
+            "to_input": "U720.10",
+            "post_filter": {
+              "track_mm": 13.4338,
+              "vias": 0,
+              "path_mohm": 66.17111
+            },
+            "load": {
+              "export": {
+                "terminal": "D320.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "D319.2",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "S_MAIN",
+            "from_shunt": "R413.2",
+            "to_filter": "R721.1",
+            "pre_filter": {
+              "track_mm": 14.8746,
+              "vias": 1,
+              "path_mohm": 52.96871
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                74.75,
+                94.9
+              ],
+              "at_mm": [
+                74.35,
+                94.0
+              ],
+              "offset_toward_other_pad_mm": -0.4
+            },
+            "filtered_net": "S_MAIN_KN",
+            "to_input": "U720.9",
+            "post_filter": {
+              "track_mm": 4.7027,
+              "vias": 2,
+              "path_mohm": 29.66801
+            },
+            "load": [
+              {
+                "terminal": "J3.16",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              {
+                "terminal": "J3.17",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J3.16",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "export",
+              "connector": "J3.17",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J3.16",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J3.17",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R722.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 20000,
+            "input_ua": 24.0935,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "S_AUX",
+          "shunt": "R414",
+          "nominal_mohm": 20,
+          "monitor": "U721",
+          "positive": {
+            "net": "S_APWR",
+            "from_shunt": "R414.1",
+            "to_filter": "R723.1",
+            "pre_filter": {
+              "track_mm": 11.419,
+              "vias": 2,
+              "path_mohm": 85.78601
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                78.05,
+                97.8
+              ],
+              "at_mm": [
+                78.05,
+                97.8
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "S_AUX_KP",
+            "to_input": "U721.10",
+            "post_filter": {
+              "track_mm": 8.9962,
+              "vias": 0,
+              "path_mohm": 44.31268
+            },
+            "load": {
+              "export": {
+                "terminal": "D322.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "U344.5",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "S_AUX",
+            "from_shunt": "R414.2",
+            "to_filter": "R724.1",
+            "pre_filter": {
+              "track_mm": 18.0433,
+              "vias": 2,
+              "path_mohm": 137.77602
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                74.75,
+                97.8
+              ],
+              "at_mm": [
+                74.75,
+                97.8
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "S_AUX_KN",
+            "to_input": "U721.9",
+            "post_filter": {
+              "track_mm": 1.9692,
+              "vias": 0,
+              "path_mohm": 9.69991
+            },
+            "load": [
+              {
+                "terminal": "J3.19",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J3.19",
+              "load_ma": 400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J3.19",
+              "load_ma": -400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R725.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 5000,
+            "input_ua": 6.0234,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "W_MAIN",
+          "shunt": "R445",
+          "nominal_mohm": 20,
+          "monitor": "U730",
+          "positive": {
+            "net": "W_MP",
+            "from_shunt": "R445.1",
+            "to_filter": "R730.1",
+            "pre_filter": {
+              "track_mm": 7.6083,
+              "vias": 1,
+              "path_mohm": 28.28478
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                17.5,
+                74.45
+              ],
+              "at_mm": [
+                17.5,
+                74.45
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "W_MAIN_KP",
+            "to_input": "U730.10",
+            "post_filter": {
+              "track_mm": 10.2861,
+              "vias": 2,
+              "path_mohm": 67.06787
+            },
+            "load": {
+              "export": {
+                "terminal": "D327.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "D326.2",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "W_MAIN",
+            "from_shunt": "R445.2",
+            "to_filter": "R731.1",
+            "pre_filter": {
+              "track_mm": 6.4997,
+              "vias": 1,
+              "path_mohm": 24.51889
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                17.5,
+                71.15
+              ],
+              "at_mm": [
+                16.7,
+                70.3
+              ],
+              "offset_toward_other_pad_mm": -0.85
+            },
+            "filtered_net": "W_MAIN_KN",
+            "to_input": "U730.9",
+            "post_filter": {
+              "track_mm": 8.6956,
+              "vias": 0,
+              "path_mohm": 42.83196
+            },
+            "load": [
+              {
+                "terminal": "J4.16",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              {
+                "terminal": "J4.17",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J4.16",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "export",
+              "connector": "J4.17",
+              "load_ma": 700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J4.16",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J4.17",
+              "load_ma": -700,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R732.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 20000,
+            "input_ua": 24.0935,
+            "apparent_offset_ua": 0.0
+          }
+        },
+        {
+          "channel": "W_AUX",
+          "shunt": "R446",
+          "nominal_mohm": 20,
+          "monitor": "U731",
+          "positive": {
+            "net": "W_APWR",
+            "from_shunt": "R446.1",
+            "to_filter": "R733.1",
+            "pre_filter": {
+              "track_mm": 18.5214,
+              "vias": 2,
+              "path_mohm": 129.61578
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                9.0,
+                78.05
+              ],
+              "at_mm": [
+                9.75,
+                78.05
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "W_AUX_KP",
+            "to_input": "U731.10",
+            "post_filter": {
+              "track_mm": 10.7719,
+              "vias": 0,
+              "path_mohm": 53.05945
+            },
+            "load": {
+              "export": {
+                "terminal": "D329.1",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              },
+              "import": {
+                "terminal": "U349.5",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            }
+          },
+          "negative": {
+            "net": "W_AUX",
+            "from_shunt": "R446.2",
+            "to_filter": "R734.1",
+            "pre_filter": {
+              "track_mm": 9.8835,
+              "vias": 2,
+              "path_mohm": 72.44731
+            },
+            "contact": {
+              "type": "via_on_land",
+              "pad_center_mm": [
+                9.0,
+                74.75
+              ],
+              "at_mm": [
+                9.0,
+                74.75
+              ],
+              "offset_toward_other_pad_mm": 0.0
+            },
+            "filtered_net": "W_AUX_KN",
+            "to_input": "U731.9",
+            "post_filter": {
+              "track_mm": 2.9692,
+              "vias": 0,
+              "path_mohm": 14.62562
+            },
+            "load": [
+              {
+                "terminal": "J4.19",
+                "shared_mohm": 0.0,
+                "shared_steps": [],
+                "split": null
+              }
+            ]
+          },
+          "load_cases": [
+            {
+              "direction": "export",
+              "connector": "J4.19",
+              "load_ma": 400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": 0.0
+            },
+            {
+              "direction": "import",
+              "connector": "J4.19",
+              "load_ma": -400,
+              "apparent_gain_error_pct": 0.0,
+              "indicated_minus_actual_ma": -0.0
+            }
+          ],
+          "pickup": "separate_paths_on_two_terminal_lands",
+          "bus": {
+            "terminal": "R735.1",
+            "shared_mohm": 0.0,
+            "shared_steps": [],
+            "split": null,
+            "assumed_mv": 5000,
+            "input_ua": 6.0234,
+            "apparent_offset_ua": 0.0
+          }
+        }
+      ]
+    },
+    "core": {
+      "pcb_sha256": "887bd1b87476a51eba20207f5ceadb45cd83b3210869839af587dea893de8a67",
+      "copper_depths_mm": {
+        "F.Cu": 0.0,
+        "In1.Cu": 0.32,
+        "In2.Cu": 0.64,
+        "In3.Cu": 0.96,
+        "In4.Cu": 1.28,
+        "B.Cu": 1.6
+      },
+      "depth_source": "even_spacing",
+      "shared_load": [],
+      "shared_bus": [],
+      "channels": [
+        {
+          "channel": "ROOT",
+          "shunt": "R140",
+          "nominal_mohm": 10,
+          "monitor": "U17",
+          "positive": {
+            "net": "KELVIN_P",
+            "from_shunt": "R140.2",
+            "to_filter": "R141.1",
+            "pre_filter": {
+              "track_mm": 2.8717,
+              "vias": 0,
+              "path_mohm": 9.43024
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                51.83,
+                35.27
+              ],
+              "at_mm": [
+                51.45,
+                35.65
+              ]
+            },
+            "filtered_net": "SENSE_P",
+            "to_input": "U17.10",
+            "post_filter": {
+              "track_mm": 3.1689,
+              "vias": 0,
+              "path_mohm": 10.40601
+            }
+          },
+          "negative": {
+            "net": "KELVIN_N",
+            "from_shunt": "R140.3",
+            "to_filter": "R142.1",
+            "pre_filter": {
+              "track_mm": 5.3106,
+              "vias": 0,
+              "path_mohm": 17.43903
+            },
+            "contact": {
+              "type": "track",
+              "pad_center_mm": [
+                54.37,
+                42.13
+              ],
+              "at_mm": [
+                54.37,
+                42.83
+              ]
+            },
+            "filtered_net": "SENSE_N",
+            "to_input": "U17.9",
+            "post_filter": {
+              "track_mm": 3.186,
+              "vias": 0,
+              "path_mohm": 10.46235
+            }
+          },
+          "pickup": "four_terminal",
+          "current_in": "R140.1",
+          "current_out": "R140.4",
+          "bus": "U17.8"
+        }
+      ]
+    }
+  }
+}

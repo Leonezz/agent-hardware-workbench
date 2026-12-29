@@ -1,0 +1,120 @@
+{
+  "part": "iCE40HX4K-TQ144",
+  "FIT_POWER": 0,
+  "tests": [
+    "PASS power_profile=0 checks=659",
+    "PASS power_profile=1 checks=987",
+    "PASS rust_codec replies=373 reencoded=367 rejected_invalid_plans=2 child_permitted=22",
+    "PASS mapped_replay frames=141 checks=634"
+  ],
+  "source_sha256": {
+    "guard.v": "752f8aa8fad4bbce4df21fff42fc3c46f0c6da363ecbd9958d18455337642460",
+    "guard.pcf": "2a68661705b1f9de81cdddf5e58e8044ec315285d33a1e2476832d92e1482087",
+    "test_guard.sv": "3c47de7ed393c34da6ef7f7e17ca1b1f22478f0fd5e49951b8617b63174c4c18",
+    "guard_oracle.rs": "6ebb3c60691da63b78e689125afb84cb2e3da57071d87da97bf2aaa46eb0d986",
+    "verify.sh": "208a5a461b7427e843d0cb697ae3ec0ac0eaa94eb5fe521f6ee5abaa3c4f3d96",
+    "g1-guard.bin": "2b26cc20bb133125619d2e4f758bba94ad2418a7c93e459fca27d5dc9097d278"
+  },
+  "mapped_verilog_sha256": "1503c7b5e99ec1149fb04eeba54fd2670df4069f43d58731dea77eb2646a0793",
+  "formal": {
+    "runs": [
+      {
+        "stage": "rtl",
+        "FIT_POWER": 0,
+        "method": "combinational",
+        "assert_cells": 14,
+        "free_state_nonzero_witnesses": [
+          "permit_out"
+        ]
+      },
+      {
+        "stage": "rtl",
+        "FIT_POWER": 0,
+        "method": "induction",
+        "assert_cells": 70,
+        "induction_length": 5
+      },
+      {
+        "stage": "ice40",
+        "FIT_POWER": 0,
+        "method": "combinational",
+        "assert_cells": 22,
+        "free_state_nonzero_witnesses": [
+          "permit_out"
+        ]
+      },
+      {
+        "stage": "ice40",
+        "FIT_POWER": 0,
+        "method": "induction",
+        "assert_cells": 44,
+        "induction_length": 5
+      },
+      {
+        "stage": "rtl",
+        "FIT_POWER": 1,
+        "method": "combinational",
+        "assert_cells": 13,
+        "free_state_nonzero_witnesses": [
+          "permit_out",
+          "intake",
+          "export_main",
+          "export_aux",
+          "enable5"
+        ]
+      },
+      {
+        "stage": "rtl",
+        "FIT_POWER": 1,
+        "method": "induction",
+        "assert_cells": 68,
+        "induction_length": 5
+      },
+      {
+        "stage": "ice40",
+        "FIT_POWER": 1,
+        "method": "combinational",
+        "assert_cells": 21,
+        "free_state_nonzero_witnesses": [
+          "permit_out",
+          "intake",
+          "export_main",
+          "export_aux",
+          "enable5"
+        ]
+      },
+      {
+        "stage": "ice40",
+        "FIT_POWER": 1,
+        "method": "induction",
+        "assert_cells": 58,
+        "induction_length": 5
+      }
+    ],
+    "combinational": "SAT, free pins and independent register outputs. Nonzero witnesses only show satisfiability, not reachability.",
+    "induction": "Initialized design, unrestricted sampled inputs, Yosys async2sync and temporal induction with proven base and step. No reduced timers.",
+    "checks": [
+      "FIT_POWER=0 intake, export_main, export_aux and enable5 also checked as 13 literal zeros in guard.json.",
+      "Fault, stop, removal, role and power gating. Reset release requires 3V3 and card health. Permit additionally requires ARM and RUN.",
+      "Command masks, direction, staged MAIN after AUX, lease, invalid frame, sticky fault and fresh grant after ARM revocation.",
+      "RTL dry qualification requires 60000 counts plus two synchronization clocks. Fixture netlist checks counter progression and each new edge.",
+      "Mapped SB_IO enable and direction, MISO selection and first-stage ARM and dry synchronizer fanout."
+    ],
+    "limits": "Two-state synchronous model with independent input buffers. CRC checked against captured accumulator. No proof of subclock timing, metastability, analog behavior, board faults or bitstream equivalence."
+  },
+  "bytes": 135100,
+  "fmax_MHz": {
+    "achieved": 73.08872985839844,
+    "constraint": 12
+  },
+  "resources_used": {
+    "ICESTORM_LC": 594,
+    "ICESTORM_PLL": 0,
+    "ICESTORM_RAM": 0,
+    "SB_GB": 5,
+    "SB_IO": 87,
+    "SB_WARMBOOT": 0
+  },
+  "yosys": "Yosys 0.72+141 (git sha1 af1f8ac0d, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+  "nextpnr": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.11.1-247-g1d2a4934)"
+}
