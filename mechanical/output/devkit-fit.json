@@ -1,0 +1,1273 @@
+{
+  "distinct_wells": 120,
+  "drawing": "https://dl.espressif.com/dl/schematics/esp32_devkitc_v4_dimensions.pdf",
+  "focus_mask": "0x000000000040000",
+  "inputs_sha256": {
+    "desktop/cli/src/offline.rs": "3247c33d655bff069cd0e4f28ca22e95e8852614902ccf35cb9c850562bf8286",
+    "desktop/domain/src/placement.rs": "186758ee1ad62c7bcbecfbad8f73ece6c283c1d983639ab31fa73ee735121e08",
+    "mechanical/devkit.py": "25e39146e44f29be4e9672bc0fda441f9980bf6658dd6c44e740d8e445bae6e3",
+    "mechanical/geometry.py": "ad2c97f67f1cdd81f936d09b7ae8467c9ff5e6b370a2f7f366661c37c811d44d",
+    "mechanical/interface.json": "c9b4dbb347e79d0c693e6d5a8638fd173c0f8a641e86150cdcaad551f0b3d1f2"
+  },
+  "interference_mm3": 0,
+  "layouts": [
+    {
+      "antenna_to_insert_mm": 25.8,
+      "center_mm": [
+        39.03,
+        55.73
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 1,
+      "io0": {
+        "free_hole": "J6",
+        "hole": "I6",
+        "label": "IO0",
+        "led_bit": 35,
+        "pin": "J3.14"
+      },
+      "mask": "0x001ffffc007ffff",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": -2.14,
+      "center_mm": [
+        39.03,
+        55.73
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 1,
+      "io0": {
+        "free_hole": null,
+        "hole": "A14",
+        "label": "IO0",
+        "led_bit": 13,
+        "pin": "J3.14"
+      },
+      "mask": "0x001ffffc007ffff",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 25.8,
+      "center_mm": [
+        39.03,
+        58.27
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 1,
+      "io0": {
+        "free_hole": null,
+        "hole": "J6",
+        "label": "IO0",
+        "led_bit": 35,
+        "pin": "J3.14"
+      },
+      "mask": "0x001ffffc007ffff",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": -2.14,
+      "center_mm": [
+        39.03,
+        58.27
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 1,
+      "io0": {
+        "free_hole": "A14",
+        "hole": "B14",
+        "label": "IO0",
+        "led_bit": 13,
+        "pin": "J3.14"
+      },
+      "mask": "0x001ffffc007ffff",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 23.26,
+      "center_mm": [
+        41.57,
+        55.73
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 2,
+      "io0": {
+        "free_hole": "J7",
+        "hole": "I7",
+        "label": "IO0",
+        "led_bit": 36,
+        "pin": "J3.14"
+      },
+      "mask": "0x003ffff800ffffe",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 0.4,
+      "center_mm": [
+        41.57,
+        55.73
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 2,
+      "io0": {
+        "free_hole": null,
+        "hole": "A15",
+        "label": "IO0",
+        "led_bit": 14,
+        "pin": "J3.14"
+      },
+      "mask": "0x003ffff800ffffe",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 23.26,
+      "center_mm": [
+        41.57,
+        58.27
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 2,
+      "io0": {
+        "free_hole": null,
+        "hole": "J7",
+        "label": "IO0",
+        "led_bit": 36,
+        "pin": "J3.14"
+      },
+      "mask": "0x003ffff800ffffe",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 0.4,
+      "center_mm": [
+        41.57,
+        58.27
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 2,
+      "io0": {
+        "free_hole": "A15",
+        "hole": "B15",
+        "label": "IO0",
+        "led_bit": 14,
+        "pin": "J3.14"
+      },
+      "mask": "0x003ffff800ffffe",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 20.72,
+      "center_mm": [
+        44.11,
+        55.73
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 3,
+      "io0": {
+        "free_hole": "J8",
+        "hole": "I8",
+        "label": "IO0",
+        "led_bit": 37,
+        "pin": "J3.14"
+      },
+      "mask": "0x007ffff001ffffc",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 2.94,
+      "center_mm": [
+        44.11,
+        55.73
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 3,
+      "io0": {
+        "free_hole": null,
+        "hole": "A16",
+        "label": "IO0",
+        "led_bit": 15,
+        "pin": "J3.14"
+      },
+      "mask": "0x007ffff001ffffc",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 20.72,
+      "center_mm": [
+        44.11,
+        58.27
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 3,
+      "io0": {
+        "free_hole": null,
+        "hole": "J8",
+        "label": "IO0",
+        "led_bit": 37,
+        "pin": "J3.14"
+      },
+      "mask": "0x007ffff001ffffc",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 2.94,
+      "center_mm": [
+        44.11,
+        58.27
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 3,
+      "io0": {
+        "free_hole": "A16",
+        "hole": "B16",
+        "label": "IO0",
+        "led_bit": 15,
+        "pin": "J3.14"
+      },
+      "mask": "0x007ffff001ffffc",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 18.18,
+      "center_mm": [
+        46.65,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 4,
+      "io0": {
+        "free_hole": "J9",
+        "hole": "I9",
+        "label": "IO0",
+        "led_bit": 38,
+        "pin": "J3.14"
+      },
+      "mask": "0x00ffffe003ffff8",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 5.48,
+      "center_mm": [
+        46.65,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 4,
+      "io0": {
+        "free_hole": null,
+        "hole": "A17",
+        "label": "IO0",
+        "led_bit": 16,
+        "pin": "J3.14"
+      },
+      "mask": "0x00ffffe003ffff8",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 18.18,
+      "center_mm": [
+        46.65,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 4,
+      "io0": {
+        "free_hole": null,
+        "hole": "J9",
+        "label": "IO0",
+        "led_bit": 38,
+        "pin": "J3.14"
+      },
+      "mask": "0x00ffffe003ffff8",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 5.48,
+      "center_mm": [
+        46.65,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 4,
+      "io0": {
+        "free_hole": "A17",
+        "hole": "B17",
+        "label": "IO0",
+        "led_bit": 16,
+        "pin": "J3.14"
+      },
+      "mask": "0x00ffffe003ffff8",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 15.64,
+      "center_mm": [
+        49.19,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 5,
+      "io0": {
+        "free_hole": "J10",
+        "hole": "I10",
+        "label": "IO0",
+        "led_bit": 39,
+        "pin": "J3.14"
+      },
+      "mask": "0x01ffffc007ffff0",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 8.02,
+      "center_mm": [
+        49.19,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 5,
+      "io0": {
+        "free_hole": null,
+        "hole": "A18",
+        "label": "IO0",
+        "led_bit": 17,
+        "pin": "J3.14"
+      },
+      "mask": "0x01ffffc007ffff0",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 15.64,
+      "center_mm": [
+        49.19,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 5,
+      "io0": {
+        "free_hole": null,
+        "hole": "J10",
+        "label": "IO0",
+        "led_bit": 39,
+        "pin": "J3.14"
+      },
+      "mask": "0x01ffffc007ffff0",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 8.02,
+      "center_mm": [
+        49.19,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 5,
+      "io0": {
+        "free_hole": "A18",
+        "hole": "B18",
+        "label": "IO0",
+        "led_bit": 17,
+        "pin": "J3.14"
+      },
+      "mask": "0x01ffffc007ffff0",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 13.1,
+      "center_mm": [
+        51.73,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 6,
+      "io0": {
+        "free_hole": "J11",
+        "hole": "I11",
+        "label": "IO0",
+        "led_bit": 40,
+        "pin": "J3.14"
+      },
+      "mask": "0x03ffff800ffffe0",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 10.56,
+      "center_mm": [
+        51.73,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 6,
+      "io0": {
+        "free_hole": null,
+        "hole": "A19",
+        "label": "IO0",
+        "led_bit": 18,
+        "pin": "J3.14"
+      },
+      "mask": "0x03ffff800ffffe0",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 13.1,
+      "center_mm": [
+        51.73,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 6,
+      "io0": {
+        "free_hole": null,
+        "hole": "J11",
+        "label": "IO0",
+        "led_bit": 40,
+        "pin": "J3.14"
+      },
+      "mask": "0x03ffff800ffffe0",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 10.56,
+      "center_mm": [
+        51.73,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 6,
+      "io0": {
+        "free_hole": "A19",
+        "hole": "B19",
+        "label": "IO0",
+        "led_bit": 18,
+        "pin": "J3.14"
+      },
+      "mask": "0x03ffff800ffffe0",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 10.56,
+      "center_mm": [
+        54.27,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 7,
+      "io0": {
+        "free_hole": "J12",
+        "hole": "I12",
+        "label": "IO0",
+        "led_bit": 41,
+        "pin": "J3.14"
+      },
+      "mask": "0x07ffff001ffffc0",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 13.1,
+      "center_mm": [
+        54.27,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 7,
+      "io0": {
+        "free_hole": null,
+        "hole": "A20",
+        "label": "IO0",
+        "led_bit": 19,
+        "pin": "J3.14"
+      },
+      "mask": "0x07ffff001ffffc0",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 10.56,
+      "center_mm": [
+        54.27,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 7,
+      "io0": {
+        "free_hole": null,
+        "hole": "J12",
+        "label": "IO0",
+        "led_bit": 41,
+        "pin": "J3.14"
+      },
+      "mask": "0x07ffff001ffffc0",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 13.1,
+      "center_mm": [
+        54.27,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 7,
+      "io0": {
+        "free_hole": "A20",
+        "hole": "B20",
+        "label": "IO0",
+        "led_bit": 19,
+        "pin": "J3.14"
+      },
+      "mask": "0x07ffff001ffffc0",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 8.02,
+      "center_mm": [
+        56.81,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 8,
+      "io0": {
+        "free_hole": "J13",
+        "hole": "I13",
+        "label": "IO0",
+        "led_bit": 42,
+        "pin": "J3.14"
+      },
+      "mask": "0x0ffffe003ffff80",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 15.64,
+      "center_mm": [
+        56.81,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 8,
+      "io0": {
+        "free_hole": null,
+        "hole": "A21",
+        "label": "IO0",
+        "led_bit": 20,
+        "pin": "J3.14"
+      },
+      "mask": "0x0ffffe003ffff80",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 8.02,
+      "center_mm": [
+        56.81,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 8,
+      "io0": {
+        "free_hole": null,
+        "hole": "J13",
+        "label": "IO0",
+        "led_bit": 42,
+        "pin": "J3.14"
+      },
+      "mask": "0x0ffffe003ffff80",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 15.64,
+      "center_mm": [
+        56.81,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.91,
+      "first": 8,
+      "io0": {
+        "free_hole": "A21",
+        "hole": "B21",
+        "label": "IO0",
+        "led_bit": 20,
+        "pin": "J3.14"
+      },
+      "mask": "0x0ffffe003ffff80",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 5.48,
+      "center_mm": [
+        59.35,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 9,
+      "io0": {
+        "free_hole": "J14",
+        "hole": "I14",
+        "label": "IO0",
+        "led_bit": 43,
+        "pin": "J3.14"
+      },
+      "mask": "0x1ffffc007ffff00",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 18.18,
+      "center_mm": [
+        59.35,
+        55.73
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 9,
+      "io0": {
+        "free_hole": null,
+        "hole": "A22",
+        "label": "IO0",
+        "led_bit": 21,
+        "pin": "J3.14"
+      },
+      "mask": "0x1ffffc007ffff00",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 5.48,
+      "center_mm": [
+        59.35,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 9,
+      "io0": {
+        "free_hole": null,
+        "hole": "J14",
+        "label": "IO0",
+        "led_bit": 43,
+        "pin": "J3.14"
+      },
+      "mask": "0x1ffffc007ffff00",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 18.18,
+      "center_mm": [
+        59.35,
+        58.27
+      ],
+      "edge_to_insert_mm": 11.52,
+      "first": 9,
+      "io0": {
+        "free_hole": "A22",
+        "hole": "B22",
+        "label": "IO0",
+        "led_bit": 21,
+        "pin": "J3.14"
+      },
+      "mask": "0x1ffffc007ffff00",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 2.94,
+      "center_mm": [
+        61.89,
+        55.73
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 10,
+      "io0": {
+        "free_hole": "J15",
+        "hole": "I15",
+        "label": "IO0",
+        "led_bit": 44,
+        "pin": "J3.14"
+      },
+      "mask": "0x3ffff800ffffe00",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 20.72,
+      "center_mm": [
+        61.89,
+        55.73
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 10,
+      "io0": {
+        "free_hole": null,
+        "hole": "A23",
+        "label": "IO0",
+        "led_bit": 22,
+        "pin": "J3.14"
+      },
+      "mask": "0x3ffff800ffffe00",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 2.94,
+      "center_mm": [
+        61.89,
+        58.27
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 10,
+      "io0": {
+        "free_hole": null,
+        "hole": "J15",
+        "label": "IO0",
+        "led_bit": 44,
+        "pin": "J3.14"
+      },
+      "mask": "0x3ffff800ffffe00",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 20.72,
+      "center_mm": [
+        61.89,
+        58.27
+      ],
+      "edge_to_insert_mm": 8.98,
+      "first": 10,
+      "io0": {
+        "free_hole": "A23",
+        "hole": "B23",
+        "label": "IO0",
+        "led_bit": 22,
+        "pin": "J3.14"
+      },
+      "mask": "0x3ffff800ffffe00",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 0.4,
+      "center_mm": [
+        64.43,
+        55.73
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 11,
+      "io0": {
+        "free_hole": "J16",
+        "hole": "I16",
+        "label": "IO0",
+        "led_bit": 45,
+        "pin": "J3.14"
+      },
+      "mask": "0x7ffff001ffffc00",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 23.26,
+      "center_mm": [
+        64.43,
+        55.73
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 11,
+      "io0": {
+        "free_hole": null,
+        "hole": "A24",
+        "label": "IO0",
+        "led_bit": 23,
+        "pin": "J3.14"
+      },
+      "mask": "0x7ffff001ffffc00",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": 0.4,
+      "center_mm": [
+        64.43,
+        58.27
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 11,
+      "io0": {
+        "free_hole": null,
+        "hole": "J16",
+        "label": "IO0",
+        "led_bit": 45,
+        "pin": "J3.14"
+      },
+      "mask": "0x7ffff001ffffc00",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 23.26,
+      "center_mm": [
+        64.43,
+        58.27
+      ],
+      "edge_to_insert_mm": 6.44,
+      "first": 11,
+      "io0": {
+        "free_hole": "A24",
+        "hole": "B24",
+        "label": "IO0",
+        "led_bit": 23,
+        "pin": "J3.14"
+      },
+      "mask": "0x7ffff001ffffc00",
+      "rows": "BJ",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": -2.14,
+      "center_mm": [
+        66.97,
+        55.73
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 12,
+      "io0": {
+        "free_hole": "J17",
+        "hole": "I17",
+        "label": "IO0",
+        "led_bit": 46,
+        "pin": "J3.14"
+      },
+      "mask": "0xffffe003ffff800",
+      "rows": "AI",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 25.8,
+      "center_mm": [
+        66.97,
+        55.73
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 12,
+      "io0": {
+        "free_hole": null,
+        "hole": "A25",
+        "label": "IO0",
+        "led_bit": 24,
+        "pin": "J3.14"
+      },
+      "mask": "0xffffe003ffff800",
+      "rows": "AI",
+      "usb": "right"
+    },
+    {
+      "antenna_to_insert_mm": -2.14,
+      "center_mm": [
+        66.97,
+        58.27
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 12,
+      "io0": {
+        "free_hole": null,
+        "hole": "J17",
+        "label": "IO0",
+        "led_bit": 46,
+        "pin": "J3.14"
+      },
+      "mask": "0xffffe003ffff800",
+      "rows": "BJ",
+      "usb": "left"
+    },
+    {
+      "antenna_to_insert_mm": 25.8,
+      "center_mm": [
+        66.97,
+        58.27
+      ],
+      "edge_to_insert_mm": 3.9,
+      "first": 12,
+      "io0": {
+        "free_hole": "A25",
+        "hole": "B25",
+        "label": "IO0",
+        "led_bit": 24,
+        "pin": "J3.14"
+      },
+      "mask": "0xffffe003ffff800",
+      "rows": "BJ",
+      "usb": "right"
+    }
+  ],
+  "minimum_antenna_to_insert_mm": -2.14,
+  "minimum_pcb_to_insert_mm": 3.9,
+  "off_pitch_rejected": true,
+  "overhanging_antenna_count": 4,
+  "pin_locations": 1824,
+  "placements": 48,
+  "plan": {
+    "carrier": "G1 IO-8 BB400",
+    "first": 6,
+    "focus": null,
+    "header_spacing_mm": 25.4,
+    "last": 24,
+    "mask": "0x03ffff800ffffe0",
+    "mechanical": {
+      "antenna_beyond_insert": false,
+      "antenna_overhang_mm": 6.04,
+      "antenna_to_insert_edge_um": 10560,
+      "free_hole_center_to_pcb_edge_mm": 1.27,
+      "nominal_gaps": [
+        {
+          "gap_um": 670,
+          "housing_width_mm": 1.2
+        },
+        {
+          "gap_um": 95,
+          "housing_width_mm": 2.35
+        },
+        {
+          "gap_um": 0,
+          "housing_width_mm": 2.54
+        }
+      ],
+      "pcb_mm": [
+        48.26,
+        27.94
+      ]
+    },
+    "model": "ESP32-DevKitC V4",
+    "note": "俯视，GPIO 排针朝后。null 表示该侧无外露同列孔。外露孔优先用细线。间隙按居中塑壳计算，未计公差。灯位只区分前后和列，不代表接通或允许驱动。",
+    "pins": [
+      {
+        "free_hole": null,
+        "hole": "J6",
+        "label": "3V3",
+        "led_bit": 35,
+        "pin": "J2.1"
+      },
+      {
+        "free_hole": null,
+        "hole": "J7",
+        "label": "EN",
+        "led_bit": 36,
+        "pin": "J2.2"
+      },
+      {
+        "free_hole": null,
+        "hole": "J8",
+        "label": "VP",
+        "led_bit": 37,
+        "pin": "J2.3"
+      },
+      {
+        "free_hole": null,
+        "hole": "J9",
+        "label": "VN",
+        "led_bit": 38,
+        "pin": "J2.4"
+      },
+      {
+        "free_hole": null,
+        "hole": "J10",
+        "label": "IO34",
+        "led_bit": 39,
+        "pin": "J2.5"
+      },
+      {
+        "free_hole": null,
+        "hole": "J11",
+        "label": "IO35",
+        "led_bit": 40,
+        "pin": "J2.6"
+      },
+      {
+        "free_hole": null,
+        "hole": "J12",
+        "label": "IO32",
+        "led_bit": 41,
+        "pin": "J2.7"
+      },
+      {
+        "free_hole": null,
+        "hole": "J13",
+        "label": "IO33",
+        "led_bit": 42,
+        "pin": "J2.8"
+      },
+      {
+        "free_hole": null,
+        "hole": "J14",
+        "label": "IO25",
+        "led_bit": 43,
+        "pin": "J2.9"
+      },
+      {
+        "free_hole": null,
+        "hole": "J15",
+        "label": "IO26",
+        "led_bit": 44,
+        "pin": "J2.10"
+      },
+      {
+        "free_hole": null,
+        "hole": "J16",
+        "label": "IO27",
+        "led_bit": 45,
+        "pin": "J2.11"
+      },
+      {
+        "free_hole": null,
+        "hole": "J17",
+        "label": "IO14",
+        "led_bit": 46,
+        "pin": "J2.12"
+      },
+      {
+        "free_hole": null,
+        "hole": "J18",
+        "label": "IO12",
+        "led_bit": 47,
+        "pin": "J2.13"
+      },
+      {
+        "free_hole": null,
+        "hole": "J19",
+        "label": "GND",
+        "led_bit": 48,
+        "pin": "J2.14"
+      },
+      {
+        "free_hole": null,
+        "hole": "J20",
+        "label": "IO13",
+        "led_bit": 49,
+        "pin": "J2.15"
+      },
+      {
+        "free_hole": null,
+        "hole": "J21",
+        "label": "D2",
+        "led_bit": 50,
+        "pin": "J2.16"
+      },
+      {
+        "free_hole": null,
+        "hole": "J22",
+        "label": "D3",
+        "led_bit": 51,
+        "pin": "J2.17"
+      },
+      {
+        "free_hole": null,
+        "hole": "J23",
+        "label": "CMD",
+        "led_bit": 52,
+        "pin": "J2.18"
+      },
+      {
+        "free_hole": null,
+        "hole": "J24",
+        "label": "5V",
+        "led_bit": 53,
+        "pin": "J2.19"
+      },
+      {
+        "free_hole": "A6",
+        "hole": "B6",
+        "label": "GND",
+        "led_bit": 5,
+        "pin": "J3.1"
+      },
+      {
+        "free_hole": "A7",
+        "hole": "B7",
+        "label": "IO23",
+        "led_bit": 6,
+        "pin": "J3.2"
+      },
+      {
+        "free_hole": "A8",
+        "hole": "B8",
+        "label": "IO22",
+        "led_bit": 7,
+        "pin": "J3.3"
+      },
+      {
+        "free_hole": "A9",
+        "hole": "B9",
+        "label": "TX",
+        "led_bit": 8,
+        "pin": "J3.4"
+      },
+      {
+        "free_hole": "A10",
+        "hole": "B10",
+        "label": "RX",
+        "led_bit": 9,
+        "pin": "J3.5"
+      },
+      {
+        "free_hole": "A11",
+        "hole": "B11",
+        "label": "IO21",
+        "led_bit": 10,
+        "pin": "J3.6"
+      },
+      {
+        "free_hole": "A12",
+        "hole": "B12",
+        "label": "GND",
+        "led_bit": 11,
+        "pin": "J3.7"
+      },
+      {
+        "free_hole": "A13",
+        "hole": "B13",
+        "label": "IO19",
+        "led_bit": 12,
+        "pin": "J3.8"
+      },
+      {
+        "free_hole": "A14",
+        "hole": "B14",
+        "label": "IO18",
+        "led_bit": 13,
+        "pin": "J3.9"
+      },
+      {
+        "free_hole": "A15",
+        "hole": "B15",
+        "label": "IO5",
+        "led_bit": 14,
+        "pin": "J3.10"
+      },
+      {
+        "free_hole": "A16",
+        "hole": "B16",
+        "label": "IO17",
+        "led_bit": 15,
+        "pin": "J3.11"
+      },
+      {
+        "free_hole": "A17",
+        "hole": "B17",
+        "label": "IO16",
+        "led_bit": 16,
+        "pin": "J3.12"
+      },
+      {
+        "free_hole": "A18",
+        "hole": "B18",
+        "label": "IO4",
+        "led_bit": 17,
+        "pin": "J3.13"
+      },
+      {
+        "free_hole": "A19",
+        "hole": "B19",
+        "label": "IO0",
+        "led_bit": 18,
+        "pin": "J3.14"
+      },
+      {
+        "free_hole": "A20",
+        "hole": "B20",
+        "label": "IO2",
+        "led_bit": 19,
+        "pin": "J3.15"
+      },
+      {
+        "free_hole": "A21",
+        "hole": "B21",
+        "label": "IO15",
+        "led_bit": 20,
+        "pin": "J3.16"
+      },
+      {
+        "free_hole": "A22",
+        "hole": "B22",
+        "label": "D1",
+        "led_bit": 21,
+        "pin": "J3.17"
+      },
+      {
+        "free_hole": "A23",
+        "hole": "B23",
+        "label": "D0",
+        "led_bit": 22,
+        "pin": "J3.18"
+      },
+      {
+        "free_hole": "A24",
+        "hole": "B24",
+        "label": "CLK",
+        "led_bit": 23,
+        "pin": "J3.19"
+      }
+    ],
+    "pitch_mm": 2.54,
+    "preview_only": true,
+    "rows": "BJ",
+    "usb": "right"
+  },
+  "reference": {
+    "antenna_to_insert_mm": 10.56,
+    "center_mm": [
+      51.73,
+      58.27
+    ],
+    "edge_to_insert_mm": 11.91,
+    "first": 6,
+    "io0": {
+      "free_hole": "A19",
+      "hole": "B19",
+      "label": "IO0",
+      "led_bit": 18,
+      "pin": "J3.14"
+    },
+    "mask": "0x03ffff800ffffe0",
+    "rows": "BJ",
+    "usb": "right"
+  },
+  "scope": "Nominal BB400 and 38-pin DevKitC V4 only. No tolerance, RF, USB plug, spring contact, electrical continuity or enclosure qualification.",
+  "well_gauge_mm": [
+    0.8400000000000001,
+    0.8400000000000001,
+    4.7
+  ],
+  "z_study_mm": {
+    "collar": 2.5,
+    "insertion": 4.5,
+    "lower_face": 36.35,
+    "pcb": 1.6,
+    "post": 0.64,
+    "shoulder": 1.5,
+    "top": 32.35
+  }
+}

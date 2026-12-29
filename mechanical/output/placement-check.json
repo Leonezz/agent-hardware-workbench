@@ -1,0 +1,161 @@
+{
+  "CORE": {
+    "fitted": {
+      "base": {
+        "sha256": "7d9943452b9bdc73ade2b72946131d468843e4346118717678227d77ac29c131",
+        "kicad_sha256": "563e2e7e95c5350a133670da304431c8ee46c12c82ec5277e8a85969f794aaa3",
+        "board_profile": {
+          "edge_curves": 8,
+          "pcb_thickness_mm": 1.6,
+          "mounts": 4,
+          "plated_drills_including_alternate": 164,
+          "usb_stake_slots_and_posts": 0
+        },
+        "numbered_interface_holes_compared": 140,
+        "fitted_rows": 845,
+        "modeled_in_cad": 9,
+        "envelopes": 836,
+        "front": 303
+      },
+      "core": {
+        "sha256": "2e9efa8d3165607fbbcd5ef41798ee308bd27dce563ef755e8a4d270f2cf8317",
+        "kicad_sha256": "887bd1b87476a51eba20207f5ceadb45cd83b3210869839af587dea893de8a67",
+        "board_profile": {
+          "edge_curves": 8,
+          "pcb_thickness_mm": 1.6,
+          "mounts": 4,
+          "plated_drills_including_alternate": 28,
+          "usb_stake_slots_and_posts": 16
+        },
+        "numbered_interface_holes_compared": 28,
+        "fitted_rows": 208,
+        "modeled_in_cad": 8,
+        "envelopes": 200,
+        "front": 137
+      }
+    },
+    "checks": {
+      "component_pairs": 536130
+    },
+    "minimum_mm_and_reference": {
+      "wall_axis": [
+        2.68,
+        "base/R531"
+      ],
+      "shell_corner": [
+        2.68,
+        "base/R531"
+      ],
+      "base_to_floor": [
+        0.5,
+        "base/U31"
+      ],
+      "installed_pillar": [
+        2.325,
+        "base/R455"
+      ],
+      "base_to_upper_laminate": [
+        5.8,
+        "base/T1"
+      ],
+      "assembly_driver_from_above": [
+        1.225,
+        "base/R455"
+      ],
+      "upper_to_panel": [
+        3.7,
+        "core/T1"
+      ],
+      "upper_to_base_laminate": [
+        10.6,
+        "core/C75"
+      ]
+    },
+    "issues": [],
+    "ok": true
+  },
+  "IO": {
+    "fitted": {
+      "base": {
+        "sha256": "7d9943452b9bdc73ade2b72946131d468843e4346118717678227d77ac29c131",
+        "kicad_sha256": "563e2e7e95c5350a133670da304431c8ee46c12c82ec5277e8a85969f794aaa3",
+        "board_profile": {
+          "edge_curves": 8,
+          "pcb_thickness_mm": 1.6,
+          "mounts": 4,
+          "plated_drills_including_alternate": 164,
+          "usb_stake_slots_and_posts": 0
+        },
+        "numbered_interface_holes_compared": 136,
+        "fitted_rows": 845,
+        "modeled_in_cad": 9,
+        "envelopes": 836,
+        "front": 303
+      },
+      "io": {
+        "sha256": "e90ec60cff0d3f7327599ebe9cba9d1a45842bd3fa0d3bb09a3441f80cbe7044",
+        "kicad_sha256": "3ecd0980da45faa8de53041be75ac1e39c962017906535bbb45d6c1793f0ec4b",
+        "board_profile": {
+          "edge_curves": 8,
+          "pcb_thickness_mm": 1.6,
+          "mounts": 4,
+          "plated_drills_including_alternate": 34,
+          "usb_stake_slots_and_posts": 0
+        },
+        "numbered_interface_holes_compared": 34,
+        "fitted_rows": 244,
+        "modeled_in_cad": 6,
+        "envelopes": 238,
+        "front": 65
+      }
+    },
+    "checks": {
+      "component_pairs": 576201
+    },
+    "minimum_mm_and_reference": {
+      "wall_axis": [
+        2.68,
+        "base/R531"
+      ],
+      "shell_corner": [
+        2.68,
+        "base/R531"
+      ],
+      "base_to_floor": [
+        0.5,
+        "base/U31"
+      ],
+      "installed_pillar": [
+        2.325,
+        "base/R455"
+      ],
+      "base_to_upper_laminate": [
+        5.8,
+        "base/T1"
+      ],
+      "assembly_driver_from_above": [
+        1.225,
+        "base/R455"
+      ],
+      "upper_to_base_laminate": [
+        10.25,
+        "io/U1"
+      ],
+      "upper_to_panel": [
+        9.1,
+        "io/D173"
+      ]
+    },
+    "issues": [],
+    "ok": true
+  },
+  "description": "ECAD fitted package boxes in assembly coordinates vs. mechanical CAD, plus component box pairs. Common board selected per mating variant. Axial driver checks assume lid removed. No routing or physical sample certification.",
+  "script_hashes": {
+    "layout.py": "bd577ed430b57720694bd41850bd9e2d3083c77666d3fa6d8a73c5814592c526",
+    "components.py": "e37a2057a28bf011cc7e82ce4bcfdb8e212ec4fcebffbd47a55cc7638e7171cf",
+    "interface.json": "c9b4dbb347e79d0c693e6d5a8638fd173c0f8a641e86150cdcaad551f0b3d1f2",
+    "geometry.py": "ad2c97f67f1cdd81f936d09b7ae8467c9ff5e6b370a2f7f366661c37c811d44d",
+    "verify.py": "56742c1597fcba9b31478f02510adb95046974393e619a68f95497a5664395e9"
+  },
+  "nominal_fit_ok": true
+}

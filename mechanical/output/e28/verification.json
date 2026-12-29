@@ -1,0 +1,307 @@
+{
+  "revision": "G1-01 / E28-01",
+  "units": "mm, N, MPa",
+  "status": "CUSTOM CONCEPT / OFF-POWER ONLY / NOT RELEASED",
+  "axes": "CSV: top view global XY, +Y to operator. STEP: X,-Y,Z; N original, S neighbor translated by one pitch toward rear.",
+  "section": "u global tangential increment; v inward from each shell; z above table",
+  "source": "mechanical/interface.json + hardware/output/base/base.kicad_pcb",
+  "checked_board_pads": 112,
+  "checked_unordered_pin_pairs_per_face": 378,
+  "valid_mates": [
+    "N-S",
+    "E-W"
+  ],
+  "orientation_columns": [
+    "side",
+    "neighbor_side",
+    "clockwise_deg",
+    "result"
+  ],
+  "orientation": [
+    [
+      "N",
+      "S",
+      0,
+      "match"
+    ],
+    [
+      "N",
+      "E",
+      90,
+      "pilot-to-pilot"
+    ],
+    [
+      "N",
+      "N",
+      180,
+      "pilot-to-pilot"
+    ],
+    [
+      "N",
+      "W",
+      270,
+      "key-mismatch"
+    ],
+    [
+      "E",
+      "W",
+      0,
+      "match"
+    ],
+    [
+      "E",
+      "S",
+      90,
+      "key-mismatch"
+    ],
+    [
+      "E",
+      "E",
+      180,
+      "pilot-to-pilot"
+    ],
+    [
+      "E",
+      "N",
+      270,
+      "pilot-to-pilot"
+    ],
+    [
+      "S",
+      "N",
+      0,
+      "match"
+    ],
+    [
+      "S",
+      "W",
+      90,
+      "target-to-target"
+    ],
+    [
+      "S",
+      "S",
+      180,
+      "target-to-target"
+    ],
+    [
+      "S",
+      "E",
+      270,
+      "key-mismatch"
+    ],
+    [
+      "W",
+      "E",
+      0,
+      "match"
+    ],
+    [
+      "W",
+      "N",
+      90,
+      "key-mismatch"
+    ],
+    [
+      "W",
+      "W",
+      180,
+      "target-to-target"
+    ],
+    [
+      "W",
+      "S",
+      270,
+      "target-to-target"
+    ]
+  ],
+  "proposed_outward_magnetic_pole_for_both_discs": {
+    "N": "north",
+    "E": "north",
+    "S": "south",
+    "W": "south"
+  },
+  "minimum_nominal_clearance_lower_bound_mm": 0.45,
+  "link_measurement": "Exact BRep distances for each distinct repeated path including ideal solder/PTH. Coils enclosed in the insulating-clearance proxy and excluded from current path.",
+  "boundaries": [
+    "Face stroke uses the conservative seam stack, not a claimed hard-stop displacement.",
+    "Nominal sliding bands, closed spring ends and ideal solder. Measure actual resistance, fit, forces and compression set.",
+    "No guaranteed make/break sequence. Never mate or separate powered hardware.",
+    "No validated current, temperature, magnetic attraction, creepage, cable load, lifetime or 1000BASE-T channel rating."
+  ],
+  "budgets": {
+    "local_assumptions_mm_unless_named": {
+      "pad_axial": 0.03,
+      "button_height": 0.03,
+      "pod_end": 0.05,
+      "nose_axial": 0.03,
+      "lead_position": 0.05,
+      "lead_width": 0.01,
+      "pin_hole_registration": 0.04,
+      "finished_hole_d": 0.02,
+      "tip_d": 0.01,
+      "target_d": 0.02,
+      "barrel_d": 0.01,
+      "rear_position_radial": 0.04,
+      "button_flex_radial": 0.04,
+      "button_d": 0.02,
+      "button_bore_d": 0.02,
+      "feedthrough_d": 0.02,
+      "coil_k_fraction": 0.15,
+      "contact_concentricity": 0.02,
+      "guide_d": 0.01,
+      "button_pad_d": 0.01,
+      "wiper_free_d": 0.84,
+      "wiper_free_d_tolerance": 0.005,
+      "bore_d_tolerance": 0.005,
+      "spring_preload": 0.05,
+      "plunger_friction_N": 0.012,
+      "coil_wire_d": 0.002,
+      "button_k_min_N_mm": 0.14,
+      "button_k_max_N_mm": 0.22,
+      "gasket_max_N": 1.0,
+      "hold_factor": 1.5,
+      "bond_factor": 2.0
+    },
+    "positive_margins_mm": {
+      "GND_engaged": 0.5,
+      "GND_travel_spare": 0.1,
+      "STD_engaged": 0.34,
+      "STD_travel_spare": 0.26,
+      "DET_engaged": 0.2,
+      "DET_travel_spare": 0.4,
+      "solid_height_margin_at_full_travel": 0.408,
+      "tip_proud_at_full_detect_travel": 0.03,
+      "spring_radial_nominal": 0.0625,
+      "face_capture_radial": 0.14,
+      "target_gap": 0.23,
+      "potting_radial": 0.035,
+      "shaft_guide_radial": 0.02,
+      "sliding_band_min_squeeze": 0.005,
+      "crossing_web": 0.34,
+      "adjacent_crossing_web": 0.54,
+      "tail_fit_radial": 0.024731,
+      "tail_to_floor": 1.55,
+      "upper_board_nominal": 3.1,
+      "rear_min_squeeze": 0.12,
+      "hard_back_to_pod": 0.57,
+      "board_lowering_to_inner_wall": 0.06,
+      "rear_bore_radial": 0.04282,
+      "rear_pad_radial": 0.04782,
+      "rear_wrong_pin_gap": 0.451272
+    },
+    "front": {
+      "groups": {
+        "GND": {
+          "count": 6,
+          "stroke_mm": [
+            0.5,
+            0.9,
+            1.3
+          ],
+          "force_N": [
+            0.062559,
+            0.12719,
+            0.203662
+          ],
+          "open_projection_mm": 2.58,
+          "installed_coil_length_mm": 2.14
+        },
+        "STD": {
+          "count": 20,
+          "stroke_mm": [
+            0.34,
+            0.74,
+            1.14
+          ],
+          "force_N": [
+            0.05063,
+            0.113155,
+            0.187522
+          ],
+          "open_projection_mm": 2.42,
+          "installed_coil_length_mm": 2.3
+        },
+        "DET": {
+          "count": 2,
+          "stroke_mm": [
+            0.2,
+            0.6,
+            1.0
+          ],
+          "force_N": [
+            0.040192,
+            0.100875,
+            0.173399
+          ],
+          "open_projection_mm": 2.28,
+          "installed_coil_length_mm": 2.44
+        }
+      },
+      "total_force_N": [
+        1.468338,
+        3.227985,
+        5.319202
+      ],
+      "spring_k_N_mm": 0.087717,
+      "free_coil_length_mm": 3.59,
+      "wire_mm": 0.075,
+      "mean_d_mm": 0.62,
+      "active_turns": 14,
+      "end_turns": 2,
+      "preload_mm": 0.55,
+      "proposed_wiper_radial_squeeze_mm": [
+        0.005,
+        0.01,
+        0.015
+      ],
+      "assumed_shear_modulus_MPa": 74000.0,
+      "nominal_full_travel_Wahl_shear_MPa": 753.817785,
+      "hard_stop_seam_mm": 2.0,
+      "magnet_face_gap_nominal_mm": 2.44,
+      "qualification_gap_mm": 2.84,
+      "minimum_two_pair_magnet_force_N": 7.978803,
+      "sequence_margin_mm": {
+        "GND_first": -0.04,
+        "DET_last": -0.06
+      }
+    },
+    "rear": {
+      "button_free_length_mm": 1.98,
+      "button_installed_length_mm": 1.6,
+      "axial_stack_mm": 0.23,
+      "stroke_mm": [
+        0.12,
+        0.38,
+        0.64
+      ],
+      "diameter_volume_proxy_mm": 1.11436,
+      "squeeze_fraction": [
+        0.059701,
+        0.191919,
+        0.328205
+      ],
+      "hard_face_clearance_without_soft_nose_mm": -0.13,
+      "gasket_max_interference_mm": 0.26,
+      "gasket_max_strain": 0.313253,
+      "gasket_projected_area_upper_bound_mm2": 248.769702,
+      "gasket_pressure_screen_kPa": 4.019782,
+      "worst_offset_mm": 0.471548,
+      "barrel_button_min_geometric_overlap_mm2": 0.27828,
+      "load_per_contact_N": [
+        0.0168,
+        0.1408
+      ],
+      "max_reaction_at_board_and_cassette_N": 4.9424,
+      "minimum_unmated_retention_N": 9.8848,
+      "extraction_requirement": "Test each cassette to 2 x (rear max reaction + measured peak magnetic pull at minimum gap); also test off-axis peel."
+    }
+  },
+  "representative_insulator_checks": 80,
+  "step": {
+    "file": "G1-E28.step",
+    "solid_count": 462,
+    "bytes": 3106165,
+    "valid_readback": true
+  }
+}

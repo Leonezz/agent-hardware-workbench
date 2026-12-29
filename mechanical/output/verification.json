@@ -1,0 +1,753 @@
+{
+  "revision": "G1-01",
+  "inputs_sha256": {
+    "interface.json": "c9b4dbb347e79d0c693e6d5a8638fd173c0f8a641e86150cdcaad551f0b3d1f2",
+    "geometry.py": "ad2c97f67f1cdd81f936d09b7ae8467c9ff5e6b370a2f7f366661c37c811d44d",
+    "verify.py": "56742c1597fcba9b31478f02510adb95046974393e619a68f95497a5664395e9",
+    "build.py": "dfe99a7e3937bf1f93c0288d8f454c85f33e314ccb51e0d665062aa9e5d11271"
+  },
+  "edge_netlist": {
+    "validated": true,
+    "pin_count": {
+      "JR28": 28,
+      "F24": 24,
+      "E28": 28
+    }
+  },
+  "positive_clearances_mm": {
+    "pcb_wall_nominal": 1.8,
+    "pcb_wall_after_xy_budget": 1.4,
+    "base_solder_ceiling": 2.6,
+    "between_pcbs": 12.0,
+    "upper_to_cover": 9.9,
+    "post_radial_to_board_edge": 2.5,
+    "mount_radial_m25": 0.2,
+    "screw_to_shield_driver": 3.6901,
+    "driver_sweep_to_io_pocket": 6.675,
+    "guide_clearance_xy": 0.155,
+    "aperture_bond_land": 0.9,
+    "lip_clearance_min": 0.4,
+    "compression_stop_proud": 0.8,
+    "compression_stop_pair_radial": 1.0,
+    "guide_bore_depth_remaining": 0.15,
+    "pilot_lead_before_ground": 0.55,
+    "ground_compression_min": 0.5,
+    "ground_travel_remaining": 0.1,
+    "signal_compression_min": 0.34,
+    "signal_travel_remaining": 0.26,
+    "detect_compression_min": 0.2,
+    "detect_travel_remaining": 0.4,
+    "usb_recess": 0.4,
+    "usb_overmold_gap_nominal": 1.5,
+    "usb_recess_low_limit": 0.1,
+    "usb_overmold_min_budget": 1.2,
+    "usb_body_clearance_xy": 1.13,
+    "usb_after_position_budget": 0.73,
+    "plug_housing_gap": 10,
+    "plug_to_stop": 13.5,
+    "stop_to_fixed_body_at_full_travel": 5.35,
+    "stop_to_retainer_radial": 0.3,
+    "stop_to_plunger_radial": 0.6,
+    "stop_compliant_deflection": 0.15,
+    "stop_pad_remaining": 0.4,
+    "header_recess": 0.9,
+    "header_receptacle_to_cover": 1.2,
+    "jumper_block_clearance": 0.9,
+    "io_tray_to_pcb": 1.8,
+    "io_fit_xy": 0.4,
+    "io_insert_recess": 0.15,
+    "io_led_to_tray": 1.725,
+    "cap_to_aperture": 0.6,
+    "F24_coaxial_radial": 0.0818,
+    "F24_annulus": 0.275,
+    "JR28_coaxial_radial": 0.0818,
+    "JR28_annulus": 0.275,
+    "E28_coaxial_radial": 0.0818,
+    "E28_annulus": 0.275,
+    "J10_coaxial_radial": 0.1111,
+    "J10_annulus": 0.35,
+    "tail_to_base_floor": 1.7,
+    "feedthrough_radial": 0.07,
+    "feedthrough_web": 0.83
+  },
+  "spring_min_nominal_max_mm": {
+    "ground": [
+      0.5,
+      0.9,
+      1.3
+    ],
+    "signal": [
+      0.34,
+      0.74,
+      1.14
+    ],
+    "detect": [
+      0.2,
+      0.6,
+      1.0
+    ]
+  },
+  "contact_sequence_worst_case_margin_mm": {
+    "ground_before_signal": -0.04,
+    "signal_before_detect": -0.06
+  },
+  "rotation_test_rows": [
+    "wall",
+    "neighbor_wall",
+    "clockwise_deg",
+    "result"
+  ],
+  "rotation_tests": [
+    [
+      "N",
+      "S",
+      0,
+      "match"
+    ],
+    [
+      "N",
+      "E",
+      90,
+      "pilot-to-pilot"
+    ],
+    [
+      "N",
+      "N",
+      180,
+      "pilot-to-pilot"
+    ],
+    [
+      "N",
+      "W",
+      270,
+      "key-mismatch"
+    ],
+    [
+      "E",
+      "W",
+      0,
+      "match"
+    ],
+    [
+      "E",
+      "S",
+      90,
+      "key-mismatch"
+    ],
+    [
+      "E",
+      "E",
+      180,
+      "pilot-to-pilot"
+    ],
+    [
+      "E",
+      "N",
+      270,
+      "pilot-to-pilot"
+    ],
+    [
+      "S",
+      "N",
+      0,
+      "match"
+    ],
+    [
+      "S",
+      "W",
+      90,
+      "target-to-target"
+    ],
+    [
+      "S",
+      "S",
+      180,
+      "target-to-target"
+    ],
+    [
+      "S",
+      "E",
+      270,
+      "key-mismatch"
+    ],
+    [
+      "W",
+      "E",
+      0,
+      "match"
+    ],
+    [
+      "W",
+      "N",
+      90,
+      "key-mismatch"
+    ],
+    [
+      "W",
+      "W",
+      180,
+      "target-to-target"
+    ],
+    [
+      "W",
+      "S",
+      270,
+      "target-to-target"
+    ]
+  ],
+  "grid_test": {
+    "body_mm": 214.0,
+    "contacts_in_2x2": 112,
+    "rule": "Build two complete rows first, then bring them together normal to the seam."
+  },
+  "qualification_limits": [
+    "Nominal shape fits and selected arithmetic extremes only. No live mate or hot-plug.",
+    "The 3D printed inserts use nominal dimensions. Supplier springs, adhesion, force, metal shielding, contact longevity, thermal and SI qualification are outstanding.",
+    "Connector pairs represent the mating envelope. This is not a production release.",
+    "Stop pad thickness must be selected after measuring the actual switch. Verify force vs. travel, return, adhesion and long-term compression set.",
+    "The upper hardware and board outline are checked separately from the component placement envelopes."
+  ],
+  "print_meshes": {
+    "01_shell": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 7860
+    },
+    "06_bumper": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 1056
+    },
+    "11_core_cover": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 8944
+    },
+    "12_io_cover": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 39048
+    },
+    "E_cassette_spring": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 19836
+    },
+    "N_cassette_spring": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 19836
+    },
+    "S_cassette_target": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 17820
+    },
+    "W_cassette_target": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 17820
+    },
+    "core_stop_cap": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 9572
+    },
+    "core_stop_pad": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 500
+    },
+    "core_stop_retainer": {
+      "closed": true,
+      "consistent_normals": true,
+      "positive_volume": true,
+      "faces": 1512
+    }
+  },
+  "joints": {
+    "EW": {
+      "broadphase_hits": 23,
+      "overlaps_mm3": [],
+      "mated_contacts": 28,
+      "max_face_gap_mm": 0.0,
+      "stop_gap_mm": 0.0,
+      "tip_model": "At nominal compression, free travel checked separately"
+    },
+    "NS": {
+      "broadphase_hits": 23,
+      "overlaps_mm3": [],
+      "mated_contacts": 28,
+      "max_face_gap_mm": 0.0,
+      "stop_gap_mm": 0.0,
+      "tip_model": "At nominal compression, free travel checked separately"
+    }
+  },
+  "CORE": {
+    "components": 59,
+    "solids": 415,
+    "tested_pairs": 85905,
+    "stop_stroke": {
+      "columns_mm": [
+        "cap",
+        "actuator",
+        "pad_compression",
+        "remaining_to_hard_stop"
+      ],
+      "samples": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.4
+        ],
+        [
+          0.05,
+          0.05,
+          0.0,
+          0.35
+        ],
+        [
+          0.1,
+          0.1,
+          0.0,
+          0.3
+        ],
+        [
+          0.15,
+          0.15,
+          0.0,
+          0.25
+        ],
+        [
+          0.2,
+          0.2,
+          0.0,
+          0.2
+        ],
+        [
+          0.25,
+          0.25,
+          0.0,
+          0.15
+        ],
+        [
+          0.3,
+          0.25,
+          0.05,
+          0.1
+        ],
+        [
+          0.35,
+          0.25,
+          0.1,
+          0.05
+        ],
+        [
+          0.4,
+          0.25,
+          0.15,
+          0.0
+        ]
+      ],
+      "overlaps_mm3": [],
+      "selected_pad_range_estimate_mm": [
+        0.3,
+        0.8
+      ],
+      "fixed_pad_covers_full_tolerance": false,
+      "note": "Select a shim to match the measured free gap. No force or elastomer model."
+    },
+    "positive_bbox_pairs": 1027,
+    "insertion_samples": [
+      {
+        "group": "tray",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 0
+      },
+      {
+        "group": "base",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 1163
+      },
+      {
+        "group": "pillars",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 48
+      },
+      {
+        "group": "port_N",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_E",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_S",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_W",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "upper",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 499
+      },
+      {
+        "group": "ties",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 56
+      },
+      {
+        "group": "seal",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 112
+      },
+      {
+        "group": "controls+panel",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 109
+      },
+      {
+        "group": "screws",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 64
+      }
+    ],
+    "overlaps_mm3": [],
+    "threshold_mm3": 1e-05,
+    "step": {
+      "solids_after_import": 415,
+      "solids_before_export": 415,
+      "step_bytes": 3703287,
+      "brep_valid": true,
+      "envelope_with_keys_mm": [
+        109.65,
+        109.65,
+        32.5
+      ]
+    }
+  },
+  "IO": {
+    "components": 43,
+    "solids": 411,
+    "tested_pairs": 84255,
+    "positive_bbox_pairs": 1024,
+    "insertion_samples": [
+      {
+        "group": "tray",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 0
+      },
+      {
+        "group": "base",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 1131
+      },
+      {
+        "group": "pillars",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 48
+      },
+      {
+        "group": "port_N",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_E",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_S",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "port_W",
+        "delta_mm": [
+          0.15,
+          0.6,
+          1.5,
+          3.0,
+          5.0
+        ],
+        "checks": 97
+      },
+      {
+        "group": "upper",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 301
+      },
+      {
+        "group": "ties",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 56
+      },
+      {
+        "group": "seal",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 27
+      },
+      {
+        "group": "controls+panel",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 735
+      },
+      {
+        "group": "screws",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 64
+      },
+      {
+        "group": "insert",
+        "delta_mm": [
+          0.2,
+          0.75,
+          1.6,
+          3.0,
+          6.0,
+          10.0,
+          16.0,
+          24.0,
+          34.0
+        ],
+        "checks": 15
+      }
+    ],
+    "overlaps_mm3": [],
+    "threshold_mm3": 1e-05,
+    "step": {
+      "solids_after_import": 411,
+      "solids_before_export": 411,
+      "step_bytes": 6318263,
+      "brep_valid": true,
+      "envelope_with_keys_mm": [
+        109.65,
+        109.65,
+        32.5
+      ]
+    }
+  },
+  "nominal_fit_ok": true
+}

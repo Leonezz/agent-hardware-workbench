@@ -1,0 +1,54 @@
+{
+  "revision": "G1-01",
+  "units": "mm",
+  "datum": "Shell bounding box, top view. Origin at rear left on the table. X right, Y toward operator, Z up. All positions absolute unless noted.",
+  "grid": {"pitch": 108.0, "body": 106.0, "height": 32.5, "seam": 2.0, "outer_corner_r": 8.5, "allowed_rotation_deg": [0]},
+  "housing": {"foot": 0.8, "bottom_thickness": 2.0, "wall": 2.2, "cover_thickness": 2.0, "gasket": 0.6, "feet_d": 11.0, "post_d": 6.0, "spacer_d": 5.8},
+  "pcbs": {
+    "xy": [4.0, 4.0], "size": [98.0, 98.0], "corner_r": 4.5,
+    "base": {"z": 5.4, "thickness": 1.6},
+    "upper": {"z": 19.0, "thickness": 1.6},
+    "mounts": [[9.5, 9.5], [96.5, 9.5], [96.5, 96.5], [9.5, 96.5]],
+    "hole_d": 2.9, "keepout_r": 4.0, "screw": "M2.5",
+    "mated_height_between_faces": 12.0,
+    "through": {"E28":[0.8,1.35,0.45],"F24":[0.8,1.35,0.45],"JR28":[0.8,1.35,0.45],"J10":[1.0,1.7,0.55],"tail":0.90,"schema":"drill, pad diameter, representative square pin width"}
+  },
+  "slots": {
+    "F24": {"variant":"IO", "center":[53,18], "pin1":[42,17], "nx":12, "ny":2, "pitch":2, "keepout":[30,7]},
+    "JR28": {"variant":"CORE", "center":[53,88], "pin1":[40,87], "nx":14, "ny":2, "pitch":2, "keepout":[34,7]},
+    "population": "Fit only one pair per stack. Odd pins along rear row. Even pins along front row. Increasing global X, through both boards viewed from above."
+  },
+  "edge": {
+    "type":"E28", "pin_order":"Pins 1..14 top/outer row, 15..28 bottom/inner. N and S increase global X. E and W increase global Y. No mirroring between mates.",
+    "N":{"side":"spring","center":[53,0,11.5],"pad1":[40,6],"pad15":[40,8]},
+    "E":{"side":"spring","center":[106,53,11.5],"pad1":[100,40],"pad15":[98,40]},
+    "S":{"side":"target","center":[53,106,11.5],"pad1":[40,100],"pad15":[40,98]},
+    "W":{"side":"target","center":[0,53,11.5],"pad1":[6,40],"pad15":[8,40]},
+    "columns":14, "pitch":2.0, "rows_z":[12.5,10.5], "board_land_offset":[2,4], "keepout_tangent":[33,73], "keepout_inboard":8.0,
+    "cutout":[64.0,9.2], "cutout_r":2.2, "pod":[63.6,8.8], "magnet_offset":25.5, "magnet_d":6.0, "magnet_thickness":2.5,
+    "guide_z_sign":{"N":1,"S":1,"E":-1,"W":-1}, "guides":[[-17.6,0.65,2.8],[17.6,-0.65,2.2]], "guide_projection":3.15, "socket_depth":2.2, "guide_radial_play":0.17,
+    "spring_lip_projection":0.7, "target_lip_projection":0.5, "target_projection":0.32,
+    "stop_projection":1.5,"stop_d":6.8,
+    "target_d":1.55, "tip_d":0.5, "barrel_d":1.03, "feedthrough_d":1.17, "spring_free_projection":2.42, "max_compression":1.4,
+    "ground_pins":[1,4,7,10,15,18], "detect_pins":[13,14],
+    "mate": {"ground_extra":0.16, "detect_extra":-0.14, "off_power_only":true}
+  },
+  "core": {
+    "usb":{"host":[24,21],"power":[52,21],"body":[8.94,3.16,11.5],"foot":[12.0,5.0,2.1],"part":"ZDX-CFLS242JS05","height_tolerance":0.15,"mated_overmold_gap":1.90,"tongue_width":6.69,"plug_shell":[8.25,2.45],"plug_depth":4.75,"aperture":[11.2,5.8],"plug_keepout":[18,12],
+      "shield_slots":[[-4.1,-1.43,1.2,0.55],[4.1,-1.43,1.2,0.55],[-4.1,1.43,1.2,0.55],[4.1,1.43,1.2,0.55],[-3.77,0,0.85,0.4],[3.77,0,0.85,0.4]],
+      "posts":[[-5.5,0,0.75],[5.5,0,0.75]]},
+    "stop":{"center":[81,21],"cap_d":13,"aperture_d":14.2,"travel":0.40,
+      "part":"TS-1103S-C-K","body":[12,12,3.3],"plunger_d":6.8,"total_h":9.0,
+      "height_tolerance":0.20,"switch_travel":0.25,"contact_gap":0.00,
+      "flange_d":16.0,"flange_below_panel":0.85,"cap_play":0.20,
+      "pad_d":6.2,"pad_thick":0.55,"pad_recess_d":8.0,
+      "retainer_d":18.8,"retainer_id":16.6,"seat_id":8.8,"seat_t":0.80},
+    "status":{"N":[53,46],"E":[64,57],"S":[53,68],"W":[42,57],"lens_d":2.2}
+  },
+  "io": {
+    "header":{"center":[53,10.5],"count":10,"pitch":2.54,"body":[25.4,2.54,11.0],"aperture":[27.8,5.2],"pin_order":["GND","D0","D1","D2","D3","D4","D5","D6","D7","GND"]},
+    "breadboard":{"center":[53,57],"size":[84.0,54.3,8.5],"aperture":[84.8,55.1],"pitch":2.54,"columns":30,"terminal_rows":10,"rail_rows":4,"rail_groups":5,"rail_group_size":5},
+    "guide_leds":{"first_x":16.17,"rows_y":[25.5,88.5],"pitch":2.54,"columns":30,"lens_d":1.35}
+  },
+  "tolerance_budget": {"body_xy":0.15, "pitch_xy":0.1, "mate_gap":0.3, "tip_projection":0.05, "contact_true_position":0.10, "pcb_xy":0.10, "pcb_position":0.15, "board_thickness":0.10, "standoff_z":0.05, "panel_z":0.10}
+}
