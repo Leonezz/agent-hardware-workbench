@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bevel" x2=".2" y2="1">
+      <stop stop-color="#8c969c"/><stop offset=".23" stop-color="#4e5a63"/><stop offset="1" stop-color="#0a0e12"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".18" y1="0" x2=".78" y2="1">
+      <stop stop-color="#3c484f"/><stop offset=".75" stop-color="#182126"/><stop offset="1" stop-color="#12191d"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".4" y2="1">
+      <stop stop-color="#f6fbf8"/><stop offset="1" stop-color="#abb6bb"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#b0ffff"/><stop offset="1" stop-color="#2ac4c9"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="102" width="824" height="838" rx="194" fill="#101519"/>
+  <rect x="96" y="90" width="832" height="832" rx="195" fill="url(#bevel)"/>
+  <rect x="106" y="100" width="812" height="812" rx="187" fill="url(#face)"/>
+  <g transform="translate(0 6)" fill="none" stroke-linecap="round" stroke-width="83">
+    <path d="m243 541 83-157m24 261 188-355M486 731l207-391M671 720l110-207" stroke="#10161a" transform="translate(0 13)"/>
+    <path d="m243 541 83-157m24 261 188-355M486 731l207-391" stroke="url(#metal)"/>
+    <path d="M671 720l110-207" stroke="url(#cyan)"/>
+  </g>
+</svg>

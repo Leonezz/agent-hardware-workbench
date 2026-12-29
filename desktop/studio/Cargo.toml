@@ -1,0 +1,21 @@
+[package]
+name = "g1-studio"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+snapshot = ["gpui/test-support", "gpui_platform/test-support"]
+
+[dependencies]
+gpui = { version = "=0.3.0", default-features = false }
+# Without font-kit the macOS platform uses NoopTextSystem, even for GUI builds.
+gpui_platform = { version = "=0.3.0", features = ["runtime_shaders", "font-kit"] }
+g1-domain.workspace = true
+g1-runtime.workspace = true
+g1-host.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
