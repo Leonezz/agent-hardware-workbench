@@ -1,0 +1,18 @@
+[package]
+name = "g1-device"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+default = []
+sim = []
+
+[dependencies]
+g1-wire = { path = "../../protocol" }
+ed25519-dalek = { version = "2.2", default-features = false }
+sha2 = { version = "0.10", default-features = false }
+
+[dev-dependencies]
+getrandom = "0.3"
+serde_json = "1"

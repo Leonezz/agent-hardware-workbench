@@ -1,0 +1,36 @@
+[package]
+name = "g1-ch32v307"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Keep host tests and the GUI independent of device-only build tools.
+[workspace]
+resolver = "3"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+debug = 1
+panic = "abort"
+
+[features]
+default = []
+# 两板必须由测试夹具独立供电，只有管理 TX 得到允许。
+fixture-links = []
+# 额外启用本地 F24。跨板 MAIN/AUX 外送与交换机始终不放行。
+bench-io = ["fixture-links"]
+
+[dependencies]
+g1-wire = { path = "../../protocol" }
+g1-device = { path = "../device" }
+ch32-hal = { git = "https://github.com/ch32-rs/ch32-hal", rev = "5ef9b0bf640469a4cebba405c68a2cd621abbf8a", default-features = false, features = ["ch32v307vct6", "embassy", "rt", "highcode"] }
+qingke = "0.8.4"
+qingke-rt = "0.8.4"
+embassy-executor = { version = "0.10", features = ["platform-spin", "executor-thread"] }
+embassy-time = "0.5.1"
+embassy-usb = { version = "0.7", default-features = false, features = ["device"] }
+embassy-futures = "0.1"
+portable-atomic = { version = "1", features = ["critical-section"] }
+critical-section = "1"

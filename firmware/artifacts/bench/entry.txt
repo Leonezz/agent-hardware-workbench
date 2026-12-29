@@ -1,0 +1,80 @@
+入口 0x00000000 → 0x000004d8，gp=0x20000cd4，sp=0x20010000
+入口 0x00010000 → 0x00010800，gp=0x20000ffc，sp=0x20010000
+入口 0x00010000 → 0x00010800，gp=0x20000ffc，sp=0x20010000
+NB v1 在内存闪存上通过 518 块，试运行、回退及确认均通过。
+已核对公钥与签名。boot=53688 B，app=124392 B，版本=1，内部闪存镜像=262144 B，NOR 槽 A=124392 B
+
+g1-app-1.elf:	file format elf32-littleriscv
+
+Disassembly of section .init:
+
+00010000 <_start>:
+   10000: 0010006f     	j	0x10800 <handle_reset>
+
+g1-app-2.elf:	file format elf32-littleriscv
+
+Disassembly of section .init:
+
+00010000 <_start>:
+   10000: 0010006f     	j	0x10800 <handle_reset>
+
+g1-boot.elf:	file format elf32-littleriscv
+
+Disassembly of section .init:
+
+00000000 <_start>:
+       0: 4d80006f     	j	0x4d8 <handle_reset>
+
+g1-app-1.elf:	file format elf32-littleriscv
+
+Disassembly of section .text:
+
+00010800 <handle_reset>:
+   10800: 1fff0197     	auipc	gp, 0x1fff0
+   10804: 7fc18193     	addi	gp, gp, 0x7fc
+
+00010808 <.Lpcrel_hi1>:
+   10808: 1ffff117     	auipc	sp, 0x1ffff
+   1080c: 7f810113     	addi	sp, sp, 0x7f8
+
+00010810 <.Lpcrel_hi2>:
+   10810: fffff517     	auipc	a0, 0xfffff
+   10814: 7f450513     	addi	a0, a0, 0x7f4
+
+00010818 <.Lpcrel_hi3>:
+
+g1-app-2.elf:	file format elf32-littleriscv
+
+Disassembly of section .text:
+
+00010800 <handle_reset>:
+   10800: 1fff0197     	auipc	gp, 0x1fff0
+   10804: 7fc18193     	addi	gp, gp, 0x7fc
+
+00010808 <.Lpcrel_hi1>:
+   10808: 1ffff117     	auipc	sp, 0x1ffff
+   1080c: 7f810113     	addi	sp, sp, 0x7f8
+
+00010810 <.Lpcrel_hi2>:
+   10810: fffff517     	auipc	a0, 0xfffff
+   10814: 7f450513     	addi	a0, a0, 0x7f4
+
+00010818 <.Lpcrel_hi3>:
+
+g1-boot.elf:	file format elf32-littleriscv
+
+Disassembly of section .text:
+
+000004d8 <handle_reset>:
+     4d8: 20000197     	auipc	gp, 0x20000
+     4dc: 7fc18193     	addi	gp, gp, 0x7fc
+
+000004e0 <.Lpcrel_hi1>:
+     4e0: 20010117     	auipc	sp, 0x20010
+     4e4: b2010113     	addi	sp, sp, -0x4e0
+
+000004e8 <.Lpcrel_hi2>:
+     4e8: 00000517     	auipc	a0, 0x0
+     4ec: b1c50513     	addi	a0, a0, -0x4e4
+
+000004f0 <.Lpcrel_hi3>:

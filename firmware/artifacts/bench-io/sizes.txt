@@ -1,0 +1,4 @@
+   text	   data	    bss	    dec	    hex	filename
+ 134218	     32	  16828	 151078	  24e26	g1-app-1.elf
+ 134272	     32	  16828	 151132	  24e5c	g1-app-2.elf
+  53654	     28	   4440	  58122	   e30a	g1-boot.elf

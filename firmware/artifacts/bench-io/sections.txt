@@ -1,0 +1,54 @@
+
+g1-app-1.elf:	file format elf32-littleriscv
+
+Sections:
+Idx Name              Size     VMA      LMA      Type
+  0                   00000000 00000000 00000000 
+  1 .init             00000004 00010000 00010000 TEXT
+  2 .highcode         000007fc 20000000 00010004 TEXT
+  3 .text             0001f0ee 00010800 00010800 TEXT
+  4 .rodata           0000135c 0002f8f0 0002f8f0 DATA
+  5 .data             00000020 200007fc 00030c4c DATA
+  6 .bss              000041bc 20000820 20000820 BSS
+  7 .eh_frame         00003f2c 00000000 00000000 
+  8 .comment          0000009a 00000000 00000000 
+  9 .riscv.attributes 00000036 00000000 00000000 
+ 10 .symtab           00028d60 00000000 00000000 
+ 11 .shstrtab         00000069 00000000 00000000 
+ 12 .strtab           0000b7aa 00000000 00000000 
+
+g1-app-2.elf:	file format elf32-littleriscv
+
+Sections:
+Idx Name              Size     VMA      LMA      Type
+  0                   00000000 00000000 00000000 
+  1 .init             00000004 00010000 00010000 TEXT
+  2 .highcode         000007fc 20000000 00010004 TEXT
+  3 .text             0001f124 00010800 00010800 TEXT
+  4 .rodata           0000135c 0002f928 0002f928 DATA
+  5 .data             00000020 200007fc 00030c84 DATA
+  6 .bss              000041bc 20000820 20000820 BSS
+  7 .eh_frame         00003f18 00000000 00000000 
+  8 .comment          0000009a 00000000 00000000 
+  9 .riscv.attributes 00000036 00000000 00000000 
+ 10 .symtab           00028d90 00000000 00000000 
+ 11 .shstrtab         00000069 00000000 00000000 
+ 12 .strtab           0000b7c1 00000000 00000000 
+
+g1-boot.elf:	file format elf32-littleriscv
+
+Sections:
+Idx Name              Size     VMA      LMA      Type
+  0                   00000000 00000000 00000000 
+  1 .init             00000004 00000000 00000000 TEXT
+  2 .highcode         000004d4 20000000 00000004 TEXT
+  3 .text             0000c882 000004d8 000004d8 TEXT
+  4 .rodata           0000043c 0000cd60 0000cd60 DATA
+  5 .data             0000001c 200004d4 0000d19c DATA
+  6 .bss              00001158 200004f0 200004f0 BSS
+  7 .eh_frame         0000145c 00000000 00000000 
+  8 .comment          0000009a 00000000 00000000 
+  9 .riscv.attributes 00000036 00000000 00000000 
+ 10 .symtab           00011d50 00000000 00000000 
+ 11 .shstrtab         00000069 00000000 00000000 
+ 12 .strtab           0000397f 00000000 00000000 
